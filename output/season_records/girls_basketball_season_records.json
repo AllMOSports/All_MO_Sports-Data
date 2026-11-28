@@ -2,7 +2,7 @@
   "sport": "girls_basketball",
   "schema": "NOPCT",
   "source_url": "https://www.mshsaa.org/Activities/SeasonRecords.aspx?alg=6",
-  "scraped_at": "2026-11-27T19:45:08+00:00",
+  "scraped_at": "2026-11-28T18:36:47+00:00",
   "teams": [
     {
       "school": "Greenwood",
@@ -2741,6 +2741,24 @@
       "games_played": 2
     },
     {
+      "school": "Van Buren",
+      "mshsaa_school_id": 482,
+      "classification_code": 2,
+      "classification_label": "2",
+      "district": 2,
+      "points_for": 112,
+      "points_against": 102,
+      "ppg": 56,
+      "oppg": 51,
+      "mov": 5,
+      "wins": 1,
+      "losses": 1,
+      "ties": 0,
+      "mshsaa_points": null,
+      "win_pct": 50.0,
+      "games_played": 2
+    },
+    {
       "school": "Greenville",
       "mshsaa_school_id": 307,
       "classification_code": 2,
@@ -3515,24 +3533,6 @@
       "games_played": 1
     },
     {
-      "school": "Hurley",
-      "mshsaa_school_id": 324,
-      "classification_code": 1,
-      "classification_label": "1",
-      "district": 5,
-      "points_for": 67,
-      "points_against": 109,
-      "ppg": 33.5,
-      "oppg": 54.5,
-      "mov": -21,
-      "wins": 0,
-      "losses": 2,
-      "ties": 0,
-      "mshsaa_points": null,
-      "win_pct": 0.0,
-      "games_played": 2
-    },
-    {
       "school": "Verona",
       "mshsaa_school_id": 484,
       "classification_code": 1,
@@ -3549,6 +3549,24 @@
       "mshsaa_points": null,
       "win_pct": 0.0,
       "games_played": 1
+    },
+    {
+      "school": "Hurley",
+      "mshsaa_school_id": 324,
+      "classification_code": 1,
+      "classification_label": "1",
+      "district": 5,
+      "points_for": 67,
+      "points_against": 109,
+      "ppg": 33.5,
+      "oppg": 54.5,
+      "mov": -21,
+      "wins": 0,
+      "losses": 2,
+      "ties": 0,
+      "mshsaa_points": null,
+      "win_pct": 0.0,
+      "games_played": 2
     },
     {
       "school": "Greenfield",
@@ -4037,24 +4055,6 @@
       "games_played": 2
     },
     {
-      "school": "Van Buren",
-      "mshsaa_school_id": 482,
-      "classification_code": 2,
-      "classification_label": "2",
-      "district": 2,
-      "points_for": 48,
-      "points_against": 53,
-      "ppg": 48,
-      "oppg": 53,
-      "mov": -5,
-      "wins": 0,
-      "losses": 1,
-      "ties": 0,
-      "mshsaa_points": null,
-      "win_pct": 0.0,
-      "games_played": 1
-    },
-    {
       "school": "Charleston",
       "mshsaa_school_id": 259,
       "classification_code": 2,
@@ -4235,24 +4235,6 @@
       "games_played": 1
     },
     {
-      "school": "Richland",
-      "mshsaa_school_id": 181,
-      "classification_code": 2,
-      "classification_label": "2",
-      "district": 9,
-      "points_for": 45,
-      "points_against": 55,
-      "ppg": 45,
-      "oppg": 55,
-      "mov": -10,
-      "wins": 0,
-      "losses": 1,
-      "ties": 0,
-      "mshsaa_points": null,
-      "win_pct": 0.0,
-      "games_played": 1
-    },
-    {
       "school": "Laquey",
       "mshsaa_school_id": 581,
       "classification_code": 2,
@@ -4263,6 +4245,24 @@
       "ppg": 21,
       "oppg": 55,
       "mov": -34,
+      "wins": 0,
+      "losses": 1,
+      "ties": 0,
+      "mshsaa_points": null,
+      "win_pct": 0.0,
+      "games_played": 1
+    },
+    {
+      "school": "Richland",
+      "mshsaa_school_id": 181,
+      "classification_code": 2,
+      "classification_label": "2",
+      "district": 9,
+      "points_for": 45,
+      "points_against": 55,
+      "ppg": 45,
+      "oppg": 55,
+      "mov": -10,
       "wins": 0,
       "losses": 1,
       "ties": 0,
