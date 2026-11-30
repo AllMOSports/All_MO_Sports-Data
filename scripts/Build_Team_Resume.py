@@ -452,8 +452,11 @@ def build_sport(cfg, slugs):
     print(f"  {len(rows)} teams, {counted} counted games, through {through}, skipped {dict(skipped)}")
     print(f"  {jumps} head-to-head jump(s)")
     for cls, c in sorted(cutoffs.items()):
-        top = next(r for r in rows if r["classification"] == cls)
-        print(f"  Class {cls}: Contender OVR {c['contender_ovr']}  |  #1 WAC {top['school']} {top['wac']:+.2f}")
+        top = next((r for r in rows if r["classification"] == cls and r["wac"] is not None), None)
+        if top:
+            print(f"  Class {cls}: Contender OVR {c['contender_ovr']}  |  #1 WAC {top['school']} {top['wac']:+.2f}")
+        else:
+            print(f"  Class {cls}: Contender OVR {c['contender_ovr']}  |  #1 WAC n/a (no counted games yet)")
     return payload
 
 
