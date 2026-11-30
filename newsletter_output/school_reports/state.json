@@ -12,6 +12,12 @@
     "kind": "nth_wins",
     "sport": "football",
     "headline": "St. Vincent football's 9 wins are its second-most since 2010"
+   },
+   {
+    "week_end": "2026-11-29",
+    "kind": "preseason",
+    "sport": "girls_basketball",
+    "headline": "St. Vincent girls basketball opens after a #5 finish in Class 3"
    }
   ],
   "st-vincent:football": [
@@ -69,6 +75,12 @@
     "kind": "history",
     "sport": "boys_basketball",
     "headline": "This week in 2024: St. James boys basketball beat Hermann 45\u201341"
+   },
+   {
+    "week_end": "2026-11-29",
+    "kind": "preseason",
+    "sport": "boys_basketball",
+    "headline": "St. James boys basketball opens after a #23 finish in Class 4"
    }
   ],
   "adrian:all|blair-oaks:all|crest-ridge:all|el-dorado-springs:all|sherwood:all|st-james:all|summit-christian-academy:all|versailles:all|warsaw:all|windsor:all": [
@@ -83,13 +95,52 @@
     "kind": "most_wins",
     "sport": "girls_volleyball",
     "headline": "Warsaw girls volleyball has its most wins in our records (23, back to 2012)"
+   },
+   {
+    "week_end": "2026-11-29",
+    "kind": "nth_wins",
+    "sport": "football",
+    "headline": "Versailles football's 6 wins are its second-most since 2010"
+   }
+  ],
+  "knob-noster:all": [
+   {
+    "week_end": "2026-11-29",
+    "kind": "history",
+    "sport": "boys_basketball",
+    "headline": "This week in 2023: Knob Noster boys basketball beat Cole Camp 49\u201330"
+   }
+  ],
+  "grain-valley:all": [
+   {
+    "week_end": "2026-11-29",
+    "kind": "wrapup",
+    "sport": "football",
+    "headline": "Grain Valley football wraps up at 10-3"
+   }
+  ],
+  "jackson:all": [
+   {
+    "week_end": "2026-11-29",
+    "kind": "unbeaten",
+    "sport": "football",
+    "headline": "Jackson football is still unbeaten at 13-0"
+   }
+  ],
+  "hannibal:all": [
+   {
+    "week_end": "2026-11-29",
+    "kind": "wrapup",
+    "sport": "football",
+    "headline": "Hannibal football wraps up at 7-6"
    }
   ]
  },
  "last_sent": {
   "st-vincent:all": [
    "2026-11-15",
-   "2026-11-22"
+   "2026-11-22",
+   "2026-11-29"
   ],
   "st-vincent:football": [
    "2026-11-15"
@@ -113,11 +164,25 @@
    "2026-11-15"
   ],
   "st-james:all": [
-   "2026-11-15"
+   "2026-11-15",
+   "2026-11-29"
   ],
   "adrian:all|blair-oaks:all|crest-ridge:all|el-dorado-springs:all|sherwood:all|st-james:all|summit-christian-academy:all|versailles:all|warsaw:all|windsor:all": [
    "2026-11-15",
-   "2026-11-22"
+   "2026-11-22",
+   "2026-11-29"
+  ],
+  "knob-noster:all": [
+   "2026-11-29"
+  ],
+  "grain-valley:all": [
+   "2026-11-29"
+  ],
+  "jackson:all": [
+   "2026-11-29"
+  ],
+  "hannibal:all": [
+   "2026-11-29"
   ]
  }
 }
