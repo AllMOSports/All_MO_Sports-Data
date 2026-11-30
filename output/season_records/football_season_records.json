@@ -2,7 +2,7 @@
   "sport": "football",
   "schema": "POINTS",
   "source_url": "https://www.mshsaa.org/Activities/SeasonRecords.aspx?alg=19",
-  "scraped_at": "2026-11-29T18:57:40+00:00",
+  "scraped_at": "2026-11-30T23:50:24+00:00",
   "teams": [
     {
       "school": "Lockwood",
@@ -653,6 +653,24 @@
       "games_played": 11
     },
     {
+      "school": "Kirkwood",
+      "mshsaa_school_id": 95,
+      "classification_code": 6,
+      "classification_label": "6",
+      "district": 2,
+      "points_for": 358,
+      "points_against": 174,
+      "ppg": 32.55,
+      "oppg": 15.82,
+      "mov": 16.73,
+      "wins": 9,
+      "losses": 2,
+      "ties": 0,
+      "mshsaa_points": 43.8,
+      "win_pct": 81.82,
+      "games_played": 11
+    },
+    {
       "school": "Pattonville",
       "mshsaa_school_id": 165,
       "classification_code": 6,
@@ -743,24 +761,6 @@
       "games_played": 10
     },
     {
-      "school": "Kirkwood",
-      "mshsaa_school_id": 95,
-      "classification_code": 6,
-      "classification_label": "6",
-      "district": 2,
-      "points_for": 345,
-      "points_against": 174,
-      "ppg": 31.36,
-      "oppg": 15.82,
-      "mov": 15.55,
-      "wins": 8,
-      "losses": 2,
-      "ties": 1,
-      "mshsaa_points": 41.17,
-      "win_pct": 77.27,
-      "games_played": 11
-    },
-    {
       "school": "Thayer",
       "mshsaa_school_id": 471,
       "classification_code": 1,
@@ -828,7 +828,7 @@
       "wins": 10,
       "losses": 3,
       "ties": 0,
-      "mshsaa_points": 47.0,
+      "mshsaa_points": 47.06,
       "win_pct": 76.92,
       "games_played": 13
     },
@@ -2376,7 +2376,7 @@
       "wins": 6,
       "losses": 4,
       "ties": 0,
-      "mshsaa_points": 33.18,
+      "mshsaa_points": 33.25,
       "win_pct": 60.0,
       "games_played": 10
     },
@@ -2412,7 +2412,7 @@
       "wins": 7,
       "losses": 5,
       "ties": 0,
-      "mshsaa_points": 38.29,
+      "mshsaa_points": 38.35,
       "win_pct": 58.33,
       "games_played": 12
     },
@@ -3222,7 +3222,7 @@
       "wins": 5,
       "losses": 5,
       "ties": 0,
-      "mshsaa_points": 38.27,
+      "mshsaa_points": 38.33,
       "win_pct": 50.0,
       "games_played": 10
     },
@@ -3582,7 +3582,7 @@
       "wins": 5,
       "losses": 6,
       "ties": 0,
-      "mshsaa_points": 28.24,
+      "mshsaa_points": 28.29,
       "win_pct": 45.45,
       "games_played": 11
     },
@@ -3600,7 +3600,7 @@
       "wins": 5,
       "losses": 6,
       "ties": 0,
-      "mshsaa_points": 29.32,
+      "mshsaa_points": 29.38,
       "win_pct": 45.45,
       "games_played": 11
     },
@@ -4212,7 +4212,7 @@
       "wins": 3,
       "losses": 6,
       "ties": 1,
-      "mshsaa_points": 30.17,
+      "mshsaa_points": 30.23,
       "win_pct": 35.0,
       "games_played": 10
     },
@@ -4788,7 +4788,7 @@
       "wins": 3,
       "losses": 7,
       "ties": 0,
-      "mshsaa_points": 26.23,
+      "mshsaa_points": 26.29,
       "win_pct": 30.0,
       "games_played": 10
     },
@@ -5472,7 +5472,7 @@
       "wins": 2,
       "losses": 9,
       "ties": 0,
-      "mshsaa_points": 23.86,
+      "mshsaa_points": 23.92,
       "win_pct": 18.18,
       "games_played": 11
     },
