@@ -10,7 +10,7 @@
   "lat": 38.399286000000004,
   "lon": -94.348194,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "ADRIAN SR. HIGH, ADRIAN",
   "score": 11.0
  },
@@ -18,7 +18,7 @@
   "lat": 37.109837,
   "lon": -89.906876,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "ADVANCE HIGH, ADVANCE",
   "score": 11.0
  },
@@ -75,7 +75,7 @@
   "lat": 39.894059,
   "lon": -92.478926,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "ATLANTA HIGH, ATLANTA",
   "score": 11.0
  },
@@ -97,7 +97,7 @@
   "lat": 36.525759,
   "lon": -92.154544,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "BAKERSFIELD HIGH, BAKERSFIELD",
   "score": 11.0
  },
@@ -105,7 +105,7 @@
   "lat": 38.365464,
   "lon": -94.14315400000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "BALLARD HIGH, BUTLER",
   "score": 9.0
  },
@@ -148,7 +148,7 @@
   "lat": 38.287346,
   "lon": -91.726855,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "BELLE HIGH, BELLE",
   "score": 11.0
  },
@@ -205,7 +205,7 @@
   "lat": 37.772112,
   "lon": -90.61775200000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "BISMARCK R-V HIGH, BISMARCK",
   "score": 10.0
  },
@@ -227,7 +227,7 @@
   "lat": 36.503124,
   "lon": -93.386857,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "BLUE EYE HIGH, BLUE EYE",
   "score": 11.0
  },
@@ -256,7 +256,7 @@
   "lat": 38.940625000000004,
   "lon": -92.769816,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "BOONVILLE HIGH, BOONVILLE",
   "score": 11.0
  },
@@ -278,7 +278,7 @@
   "lat": 36.7872,
   "lon": -92.907205,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "BRADLEYVILLE HIGH, BRADLEYVILLE",
   "score": 11.0
  },
@@ -335,7 +335,7 @@
   "lat": 39.424722,
   "lon": -93.115036,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "BRUNSWICK HIGH, BRUNSWICK",
   "score": 11.0
  },
@@ -343,7 +343,7 @@
   "lat": 39.79131,
   "lon": -92.878488,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "BUCKLIN HIGH, BUCKLIN",
   "score": 11.0
  },
@@ -358,7 +358,7 @@
   "lat": 38.788906000000004,
   "lon": -92.792244,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "BUNCETON HIGH, BUNCETON",
   "score": 11.0
  },
@@ -366,7 +366,7 @@
   "lat": 37.457794,
   "lon": -91.210809,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "BUNKER HIGH, BUNKER",
   "score": 11.0
  },
@@ -388,7 +388,7 @@
   "lat": 40.438859,
   "lon": -93.77366,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "CAINSVILLE HIGH, CAINSVILLE",
   "score": 11.0
  },
@@ -410,7 +410,7 @@
   "lat": 38.013131,
   "lon": -92.72897900000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "CAMDENTON HIGH, CAMDENTON",
   "score": 11.0
  },
@@ -439,7 +439,7 @@
   "lat": 38.562824,
   "lon": -92.220391,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "CAPITAL CITY HIGH SCHOOL, JEFFERSON CITY",
   "score": 9.0
  },
@@ -545,7 +545,7 @@
   "lat": 36.92343,
   "lon": -93.057787,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "CHADWICK HIGH, CHADWICK",
   "score": 11.0
  },
@@ -581,7 +581,7 @@
   "lat": 38.592394,
   "lon": -93.85508200000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "CHILHOWEE HIGH, CHILHOWEE",
   "score": 11.0
  },
@@ -589,7 +589,7 @@
   "lat": 39.820958000000005,
   "lon": -93.555941,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "CHILLICOTHE HIGH, CHILLICOTHE",
   "score": 11.0
  },
@@ -618,7 +618,7 @@
   "lat": 36.455667,
   "lon": -89.966734,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "CLARKTON HIGH, CLARKTON",
   "score": 11.0
  },
@@ -626,7 +626,7 @@
   "lat": 38.649756000000004,
   "lon": -90.34674600000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "CLAYTON HIGH, CLAYTON",
   "score": 11.0
  },
@@ -634,7 +634,7 @@
   "lat": 37.167092000000004,
   "lon": -90.676381,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "CLEARWATER HIGH, PIEDMONT",
   "score": 9.0
  },
@@ -698,7 +698,7 @@
   "lat": 38.977470000000004,
   "lon": -93.57134400000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "CONCORDIA HIGH, CONCORDIA",
   "score": 11.0
  },
@@ -713,7 +713,7 @@
   "lat": 37.501682,
   "lon": -92.836265,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "CONWAY HIGH SCHOOLS, CONWAY",
   "score": 10.5
  },
@@ -721,7 +721,7 @@
   "lat": 36.045276,
   "lon": -89.806388,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "COOTER HIGH, COOTER",
   "score": 11.0
  },
@@ -729,7 +729,7 @@
   "lat": 38.54652,
   "lon": -90.343771,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "COR JESU ACADEMY, SAINT LOUIS",
   "score": 6.0
  },
@@ -737,7 +737,7 @@
   "lat": 36.54092,
   "lon": -91.309396,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "COUCH HIGH, MYRTLE",
   "score": 9.0
  },
@@ -745,7 +745,7 @@
   "lat": 36.89406,
   "lon": -93.569799,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "CRANE HIGH, CRANE",
   "score": 11.0
  },
@@ -760,7 +760,7 @@
   "lat": 39.06718,
   "lon": -94.588878,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "CRISTO REY KANSAS CITY, KANSAS CITY",
   "score": 5.0
  },
@@ -775,7 +775,7 @@
   "lat": 38.65293,
   "lon": -90.283991,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "CROSSROADS COLLEGE PREPARATORY SCHOOL, SAINT LOUIS",
   "score": 6.0
  },
@@ -797,7 +797,7 @@
   "lat": 38.053995,
   "lon": -91.404944,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "CUBA HIGH, CUBA",
   "score": 11.0
  },
@@ -805,7 +805,7 @@
   "lat": 37.481668,
   "lon": -93.674344,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "DADEVILLE SR. HIGH, DADEVILLE",
   "score": 11.0
  },
@@ -834,7 +834,7 @@
   "lat": 37.200121,
   "lon": -89.736967,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "DELTA HIGH, DELTA",
   "score": 11.0
  },
@@ -842,7 +842,7 @@
   "lat": 36.190948,
   "lon": -89.88660300000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "DELTA C-7 HIGH, DEERING",
   "score": 13.0
  },
@@ -892,7 +892,7 @@
   "lat": 38.479143,
   "lon": -94.60474,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "DREXEL HIGH, DREXEL",
   "score": 11.0
  },
@@ -956,7 +956,7 @@
   "lat": 37.239262000000004,
   "lon": -90.963151,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "ELLINGTON HIGH SCHOOL, ELLINGTON",
   "score": 11.0
  },
@@ -971,7 +971,7 @@
   "lat": 37.145705,
   "lon": -91.36358800000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "EMINENCE HIGH, EMINENCE",
   "score": 11.0
  },
@@ -986,7 +986,7 @@
   "lat": 38.515477000000004,
   "lon": -90.62871700000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "EUREKA SR. HIGH, EUREKA",
   "score": 11.0
  },
@@ -994,7 +994,7 @@
   "lat": 37.346417,
   "lon": -93.69899600000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "EVERTON HIGH, EVERTON",
   "score": 11.0
  },
@@ -1064,7 +1064,7 @@
   "lat": 38.439605,
   "lon": -91.99364,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "FATIMA HIGH, WESTPHALIA",
   "score": 9.0
  },
@@ -1121,7 +1121,7 @@
   "lat": 38.747552,
   "lon": -90.645281,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "FRANCIS HOWELL CENTRAL HIGH, ST CHARLES",
   "score": 9.0
  },
@@ -1150,7 +1150,7 @@
   "lat": 39.131057,
   "lon": -94.507006,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "FRONTIER STEM HIGH SCHOOL, KANSAS CITY",
   "score": 9.0
  },
@@ -1200,7 +1200,7 @@
   "lat": 36.811885000000004,
   "lon": -93.47210700000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "GALENA HIGH, GALENA",
   "score": 11.0
  },
@@ -1229,7 +1229,7 @@
   "lat": 36.451003,
   "lon": -89.920742,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "GIDEON HIGH, GIDEON",
   "score": 11.0
  },
@@ -1237,7 +1237,7 @@
   "lat": 40.134971,
   "lon": -93.872659,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "GILMAN CITY HIGH, GILMAN CITY",
   "score": 11.0
  },
@@ -1294,7 +1294,7 @@
   "lat": 40.270288,
   "lon": -92.95017,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "GREEN CITY HIGH, GREEN CITY",
   "score": 11.0
  },
@@ -1302,7 +1302,7 @@
   "lat": 38.621227000000005,
   "lon": -93.413004,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "GREEN RIDGE HIGH, GREEN RIDGE",
   "score": 11.0
  },
@@ -1317,7 +1317,7 @@
   "lat": 37.133008000000004,
   "lon": -90.44688500000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "GREENVILLE HIGH, GREENVILLE",
   "score": 11.0
  },
@@ -1332,7 +1332,7 @@
   "lat": 40.127092000000005,
   "lon": -93.388728,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "GRUNDY CO. HIGH, GALT",
   "score": 9.0
  },
@@ -1347,7 +1347,7 @@
   "lat": 39.607252,
   "lon": -93.3435,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "HALE HIGH, HALE",
   "score": 11.0
  },
@@ -1362,7 +1362,7 @@
   "lat": 39.118844,
   "lon": -92.22694700000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "HALLSVILLE HIGH, HALLSVILLE",
   "score": 11.0
  },
@@ -1405,7 +1405,7 @@
   "lat": 37.252465,
   "lon": -92.516306,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "HARTVILLE HIGH, HARTVILLE",
   "score": 11.0
  },
@@ -1427,7 +1427,7 @@
   "lat": 38.776104000000004,
   "lon": -90.235529,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "HAZELWOOD EAST HIGH, ST LOUIS",
   "score": 9.0
  },
@@ -1456,7 +1456,7 @@
   "lat": 38.686836,
   "lon": -91.44422,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "HERMANN HIGH, HERMANN",
   "score": 11.0
  },
@@ -1464,7 +1464,7 @@
   "lat": 37.940422,
   "lon": -93.312263,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "HERMITAGE HIGH, HERMITAGE",
   "score": 11.0
  },
@@ -1486,7 +1486,7 @@
   "lat": 40.033738,
   "lon": -91.734539,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "HIGHLAND JR.-SR. HIGH, LEWISTOWN",
   "score": 9.0
  },
@@ -1515,7 +1515,7 @@
   "lat": 36.403412,
   "lon": -90.025515,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "HOLCOMB HIGH, HOLCOMB",
   "score": 11.0
  },
@@ -1534,13 +1534,10 @@
   "addr": "2112 STATE HWY BB|HOLLISTER|65672"
  },
  "holt": {
-  "lat": 39.984790000000004,
-  "lon": -95.13846600000001,
-  "source": "nces",
-  "v": 2,
-  "match": "SOUTH HOLT HIGH, OREGON",
-  "score": 8.5,
-  "note": "close call vs EMIL E. HOLT SR. HIGH (WENTZVILLE)"
+  "lat": 38.802,
+  "lon": -90.8534,
+  "source": "zip_center",
+  "note": "NCES match SOUTH HOLT HIGH (OREGON) is not in WENTZVILLE"
  },
  "houston": {
   "lat": 37.329420725082,
@@ -1560,7 +1557,7 @@
   "lat": 38.093413,
   "lon": -94.58314200000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "HUME HIGH, HUME",
   "score": 11.0
  },
@@ -1568,7 +1565,7 @@
   "lat": 36.932968,
   "lon": -93.503575,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "HURLEY HIGH, HURLEY",
   "score": 11.0
  },
@@ -1583,7 +1580,7 @@
   "lat": 38.699108,
   "lon": -90.312231,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "INCARNATE WORD ACADEMY, SAINT LOUIS",
   "score": 6.0
  },
@@ -1616,16 +1613,15 @@
   "addr": "609 UNION|JEFFERSON CITY|65101"
  },
  "jefferson-conception": {
-  "lat": null,
-  "lon": null,
-  "source": "missing",
-  "note": "no NCES match"
+  "lat": 40.2583,
+  "lon": -94.6879,
+  "source": "override"
  },
  "jefferson-festus": {
   "lat": 38.159439,
   "lon": -90.34703900000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "JEFFERSON HIGH SCHOOL, FESTUS",
   "score": 14.0
  },
@@ -1675,7 +1671,7 @@
   "lat": 39.445809000000004,
   "lon": -92.930181,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "KEYTESVILLE HIGH, KEYTESVILLE",
   "score": 11.0
  },
@@ -1690,7 +1686,7 @@
   "lat": 40.05458,
   "lon": -94.521112,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "KING CITY HIGH, KING CITY",
   "score": 11.0
  },
@@ -1698,7 +1694,7 @@
   "lat": 38.068041,
   "lon": -90.745143,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "KINGSTON HIGH, CADET",
   "score": 9.0
  },
@@ -1706,7 +1702,7 @@
   "lat": 38.740163,
   "lon": -94.070426,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "KINGSVILLE HIGH, KINGSVILLE",
   "score": 11.0
  },
@@ -1788,10 +1784,12 @@
   "addr": "807A W 31ST|HIGGINSVILLE|64037"
  },
  "lafayette-st-joseph": {
-  "lat": 39.7965,
-  "lon": -94.8443,
-  "source": "zip_center",
-  "note": "Census could not place the street address"
+  "lat": 39.783295,
+  "lon": -94.85462,
+  "source": "nces",
+  "v": 3,
+  "match": "LAFAYETTE HIGH, ST JOSEPH",
+  "score": 14.0
  },
  "lafayette-wildwood": {
   "lat": 38.596886253509,
@@ -1804,7 +1802,7 @@
   "lat": 38.20516,
   "lon": -93.746633,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "LAKELAND HIGH, DEEPWATER",
   "score": 9.0
  },
@@ -1819,7 +1817,7 @@
   "lat": 37.762327,
   "lon": -92.312944,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "Laquey R-V High, Laquey",
   "score": 10.0
  },
@@ -1827,7 +1825,7 @@
   "lat": 39.560063,
   "lon": -94.330276,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "Lathrop High School, Lathrop",
   "score": 11.0
  },
@@ -1877,7 +1875,7 @@
   "lat": 37.25828,
   "lon": -89.925807,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "LEOPOLD HIGH, LEOPOLD",
   "score": 11.0
  },
@@ -1885,7 +1883,7 @@
   "lat": 37.454648,
   "lon": -90.84872,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "LESTERVILLE HIGH SCHOOL, LESTERVILLE",
   "score": 11.0
  },
@@ -1977,7 +1975,7 @@
   "lat": 39.966604000000004,
   "lon": -93.11922,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "LINN CO. HIGH, PURDIN",
   "score": 9.0
  },
@@ -1992,7 +1990,7 @@
   "lat": 37.123933,
   "lon": -93.117633,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "LOGAN-ROGERSVILLE HIGH, ROGERSVILLE",
   "score": 9.0
  },
@@ -2035,7 +2033,7 @@
   "lat": 38.791167,
   "lon": -90.591282,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "LUTHERAN HIGH SCHOOL OF ST CHARLES COUNTY, SAINT PETERS",
   "score": 8.0
  },
@@ -2043,7 +2041,7 @@
   "lat": 36.581887,
   "lon": -92.672444,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "LUTIE HIGH, THEODOSIA",
   "score": 9.0
  },
@@ -2065,7 +2063,7 @@
   "lat": 39.7706,
   "lon": -92.748776,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "MACON CO. HIGH, NEW CAMBRIA",
   "score": 9.0
  },
@@ -2087,7 +2085,7 @@
   "lat": 37.111814,
   "lon": -92.58573200000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "MANSFIELD HIGH, MANSFIELD",
   "score": 11.0
  },
@@ -2130,7 +2128,7 @@
   "lat": 39.515750000000004,
   "lon": -91.51257,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "MARK TWAIN JR. HIGH, CENTER",
   "score": 9.0
  },
@@ -2201,7 +2199,7 @@
   "lat": 36.643433,
   "lon": -94.42608,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "MCDONALD COUNTY HIGH, ANDERSON",
   "score": 9.0
  },
@@ -2223,7 +2221,7 @@
   "lat": 39.788556,
   "lon": -93.30278700000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "MEADVILLE HIGH, MEADVILLE",
   "score": 11.0
  },
@@ -2238,7 +2236,7 @@
   "lat": 40.511738,
   "lon": -93.528597,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "MERCER HIGH, MERCER",
   "score": 11.0
  },
@@ -2260,7 +2258,7 @@
   "lat": 38.334941,
   "lon": -94.531344,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "MIAMI HIGH, AMORET",
   "score": 14.0
  },
@@ -2282,7 +2280,7 @@
   "lat": 38.635299,
   "lon": -94.53901,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "MIDWAY HIGH, CLEVELAND",
   "score": 9.0
  },
@@ -2338,7 +2336,7 @@
   "lat": 39.657032,
   "lon": -91.729968,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "MONROE CITY R-I HIGH, MONROE CITY",
   "score": 10.0
  },
@@ -2381,7 +2379,7 @@
   "lat": 36.572103,
   "lon": -90.604388,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "Naylor High School, Naylor",
   "score": 11.0
  },
@@ -2389,7 +2387,7 @@
   "lat": 36.562788000000005,
   "lon": -90.509555,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "NEELYVILLE HIGH, NEELYVILLE",
   "score": 11.0
  },
@@ -2401,10 +2399,9 @@
   "addr": "511 NEOSHO BLVD|NEOSHO|64850"
  },
  "nerinx-hall": {
-  "lat": null,
-  "lon": null,
-  "source": "missing",
-  "note": "no NCES match"
+  "lat": 38.5899,
+  "lon": -90.3414,
+  "source": "override"
  },
  "nevada": {
   "lat": 37.843087237344,
@@ -2458,7 +2455,7 @@
   "lat": 37.920246,
   "lon": -91.89960500000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "NEWBURG HIGH, NEWBURG",
   "score": 11.0
  },
@@ -2466,7 +2463,7 @@
   "lat": 40.379395,
   "lon": -93.335063,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "NEWTOWN-HARRIS HIGH, NEWTOWN",
   "score": 9.0
  },
@@ -2488,7 +2485,7 @@
   "lat": 39.299257000000004,
   "lon": -93.672577,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "NORBORNE HIGH, NORBORNE",
   "score": 11.0
  },
@@ -2503,7 +2500,7 @@
   "lat": 40.039309,
   "lon": -94.876841,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "NORTH ANDREW HIGH, ROSENDALE",
   "score": 9.0
  },
@@ -2511,7 +2508,7 @@
   "lat": 38.960889,
   "lon": -91.919375,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "NORTH CALLAWAY HIGH, KINGDOM CITY",
   "score": 9.0
  },
@@ -2519,7 +2516,7 @@
   "lat": 37.908055000000004,
   "lon": -90.52433,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "NORTH CO. SR. HIGH, BONNE TERRE",
   "score": 9.0
  },
@@ -2527,7 +2524,7 @@
   "lat": 40.471056000000004,
   "lon": -93.985893,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "NORTH HARRISON HIGH, EAGLEVILLE",
   "score": 9.0
  },
@@ -2549,7 +2546,7 @@
   "lat": 36.350165000000004,
   "lon": -89.823272,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "NORTH PEMISCOT SR. HIGH, WARDELL",
   "score": 9.0
  },
@@ -2571,7 +2568,7 @@
   "lat": 39.839330000000004,
   "lon": -92.03344700000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "NORTH SHELBY HIGH, SHELBYVILLE",
   "score": 9.0
  },
@@ -2593,7 +2590,7 @@
   "lat": 40.351085000000005,
   "lon": -94.669397,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "NORTHEAST NODAWAY HIGH, RAVENWOOD",
   "score": 9.0
  },
@@ -2605,12 +2602,10 @@
   "addr": "216 E LESLIE AVE|WALKER|64790"
  },
  "northland-christian": {
-  "lat": 39.377466,
-  "lon": -94.307081,
-  "source": "nces",
-  "v": 2,
-  "match": "NORTHLAND CHRISTIAN SCHOOL, KEARNEY",
-  "score": 6.0
+  "lat": 39.2898,
+  "lon": -94.5669,
+  "source": "zip_center",
+  "note": "NCES match NORTHLAND CHRISTIAN SCHOOL (KEARNEY) is not in Kansas City"
  },
  "northwest-cedar-hill": {
   "lat": 38.368785828878,
@@ -2630,7 +2625,7 @@
   "lat": 39.587422000000004,
   "lon": -93.13072100000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "NORTHWESTERN HIGH, MENDON",
   "score": 14.0
  },
@@ -2652,17 +2647,14 @@
   "lat": 38.935255,
   "lon": -94.595555,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "NOTRE DAME DE SION HIGH SCHOOL, KANSAS CITY",
   "score": 9.0
  },
  "notre-dame-st-louis": {
-  "lat": 38.640651,
-  "lon": -90.230789,
-  "source": "nces",
-  "v": 2,
-  "match": "GRAND CENTER ARTS ACADEMY HIGH, ST. LOUIS",
-  "score": 5.0
+  "lat": 38.524138,
+  "lon": -90.272626,
+  "source": "override"
  },
  "novinger": {
   "lat": 40.233442083223,
@@ -2710,7 +2702,7 @@
   "lat": 37.088085,
   "lon": -89.652078,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "ORAN HIGH SCHOOL, ORAN",
   "score": 11.0
  },
@@ -2739,7 +2731,7 @@
   "lat": 39.751817,
   "lon": -94.357473,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "OSBORN HIGH, OSBORN",
   "score": 11.0
  },
@@ -2754,7 +2746,7 @@
   "lat": 38.704722000000004,
   "lon": -93.002947,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "OTTERVILLE HIGH, OTTERVILLE",
   "score": 11.0
  },
@@ -2769,7 +2761,7 @@
   "lat": 37.031745,
   "lon": -93.218181,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "OZARK HIGH, OZARK",
   "score": 11.0
  },
@@ -2854,7 +2846,7 @@
   "lat": 40.074715000000005,
   "lon": -94.10949600000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "PATTONSBURG HIGH, PATTONSBURG",
   "score": 11.0
  },
@@ -2890,7 +2882,7 @@
   "lat": 36.948619,
   "lon": -93.998943,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "PIERCE CITY HIGH, PIERCE CITY",
   "score": 11.0
  },
@@ -2898,7 +2890,7 @@
   "lat": 38.875229000000004,
   "lon": -92.907268,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "PILOT GROVE HIGH, PILOT GROVE",
   "score": 11.0
  },
@@ -2906,7 +2898,7 @@
   "lat": 37.502583,
   "lon": -92.22241600000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "PLATO HIGH, PLATO",
   "score": 11.0
  },
@@ -2928,7 +2920,7 @@
   "lat": 38.786789,
   "lon": -94.25354800000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "PLEASANT HILL HIGH, PLEASANT HILL",
   "score": 11.0
  },
@@ -2999,7 +2991,7 @@
   "lat": 36.814765,
   "lon": -93.919413,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "PURDY HIGH, PURDY",
   "score": 11.0
  },
@@ -3056,7 +3048,7 @@
   "lat": 38.102812,
   "lon": -94.365705,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "RICH HILL HIGH, RICH HILL",
   "score": 11.0
  },
@@ -3085,7 +3077,7 @@
   "lat": 36.553226,
   "lon": -89.824644,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "RISCO HIGH, RISCO",
   "score": 11.0
  },
@@ -3128,7 +3120,7 @@
   "lat": 38.517832,
   "lon": -90.49379400000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "ROCKWOOD SUMMIT SR. HIGH, FENTON",
   "score": 9.0
  },
@@ -3150,7 +3142,7 @@
   "lat": 38.64197,
   "lon": -90.253411,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "ROSATI-KAIN HIGH SCHOOL, SAINT LOUIS",
   "score": 9.0
  },
@@ -3158,7 +3150,7 @@
   "lat": 38.92309,
   "lon": -94.50676,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "RUSKIN HIGH SCHOOL, KANSAS CITY",
   "score": 9.0
  },
@@ -3180,7 +3172,7 @@
   "lat": 37.645277,
   "lon": -91.552229,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SALEM SR. HIGH, SALEM",
   "score": 11.0
  },
@@ -3195,7 +3187,7 @@
   "lat": 39.097398,
   "lon": -93.550788,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SANTA FE HIGH, ALMA",
   "score": 9.0
  },
@@ -3217,7 +3209,7 @@
   "lat": 37.42613,
   "lon": -89.631811,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SAXONY LUTHERAN HIGH SCHOOL, JACKSON",
   "score": 9.0
  },
@@ -3225,7 +3217,7 @@
   "lat": 36.616097,
   "lon": -93.238141,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SCHOOL OF THE OZARKS, POINT LOOKOUT",
   "score": 6.0
  },
@@ -3233,7 +3225,7 @@
   "lat": 40.422217,
   "lon": -92.565269,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SCHUYLER CO. HIGH, QUEEN CITY",
   "score": 9.0
  },
@@ -3241,7 +3233,7 @@
   "lat": 40.47213,
   "lon": -92.17801,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SCOTLAND CO. HIGH, MEMPHIS",
   "score": 9.0
  },
@@ -3270,7 +3262,7 @@
   "lat": 36.126972,
   "lon": -90.161685,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SENATH-HORNERSVILLE HIGH SCHOO, SENATH",
   "score": 8.5
  },
@@ -3278,7 +3270,7 @@
   "lat": 36.837882,
   "lon": -94.606329,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SENECA HIGH, SENECA",
   "score": 11.0
  },
@@ -3293,7 +3285,7 @@
   "lat": 37.662081,
   "lon": -94.28991,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SHELDON HIGH, SHELDON",
   "score": 11.0
  },
@@ -3315,7 +3307,7 @@
   "lat": 39.126742,
   "lon": -91.06063300000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SILEX HIGH, SILEX",
   "score": 11.0
  },
@@ -3344,7 +3336,7 @@
   "lat": 38.672401,
   "lon": -93.25760600000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SMITH-COTTON HIGH SCHOOL, SEDALIA",
   "score": 9.0,
   "note": "close call vs SMITH COTTON JUNIOR HIGH SCHL (SEDALIA)"
@@ -3374,7 +3366,7 @@
   "lat": 38.687384,
   "lon": -91.891909,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SOUTH CALLAWAY HIGH, MOKANE",
   "score": 9.0
  },
@@ -3382,7 +3374,7 @@
   "lat": 40.281314,
   "lon": -94.01783900000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SOUTH HARRISON HIGH, BETHANY",
   "score": 9.0
  },
@@ -3453,7 +3445,7 @@
   "lat": 36.588035,
   "lon": -93.95758500000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SOUTHWEST HIGH, WASHBURN",
   "score": 14.0
  },
@@ -3461,7 +3453,7 @@
   "lat": 37.004699,
   "lon": -93.066283,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SPARTA HIGH, SPARTA",
   "score": 11.0
  },
@@ -3469,7 +3461,7 @@
   "lat": 36.862568,
   "lon": -93.298204,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SPOKANE HIGH, SPOKANE",
   "score": 11.0
  },
@@ -3498,7 +3490,7 @@
   "lat": 38.336278,
   "lon": -90.97799,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "ST. CLAIR JR. HIGH, ST CLAIR",
   "score": 9.0
  },
@@ -3513,7 +3505,7 @@
   "lat": 38.25517,
   "lon": -92.26720300000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "ST. ELIZABETH HIGH, ST ELIZABETH",
   "score": 9.0
  },
@@ -3542,7 +3534,7 @@
   "lat": 38.62438,
   "lon": -90.408791,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "ST JOSEPH'S ACADEMY, SAINT LOUIS",
   "score": 6.0
  },
@@ -3591,7 +3583,7 @@
   "lat": 39.02586,
   "lon": -94.588971,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "ST TERESA'S ACADEMY, KANSAS CITY",
   "score": 6.0
  },
@@ -3634,7 +3626,7 @@
   "lat": 37.936502000000004,
   "lon": -91.327669,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "STEELVILLE HIGH, STEELVILLE",
   "score": 11.0
  },
@@ -3649,7 +3641,7 @@
   "lat": 37.680784,
   "lon": -93.802177,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "STOCKTON HIGH, STOCKTON",
   "score": 11.0
  },
@@ -3692,7 +3684,7 @@
   "lat": 37.182447,
   "lon": -91.658743,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SUMMERSVILLE HIGH, SUMMERSVILLE",
   "score": 11.0
  },
@@ -3714,7 +3706,7 @@
   "lat": 38.963757,
   "lon": -93.40409600000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "SWEET SPRINGS HIGH, SWEET SPRINGS",
   "score": 11.0
  },
@@ -3729,7 +3721,7 @@
   "lat": 40.437973,
   "lon": -95.38977700000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "TARKIO JH AND HIGH SCHOOL, TARKIO",
   "score": 10.0
  },
@@ -3765,7 +3757,7 @@
   "lat": 39.587246,
   "lon": -93.476419,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "TINA-AVALON HIGH, TINA",
   "score": 9.0
  },
@@ -3787,7 +3779,7 @@
   "lat": 39.974575,
   "lon": -93.809292,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "TRI-COUNTY HIGH, JAMESPORT",
   "score": 9.0
  },
@@ -3809,7 +3801,7 @@
   "lat": 38.236868,
   "lon": -92.45988100000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "TUSCUMBIA HIGH, TUSCUMBIA",
   "score": 11.0
  },
@@ -3817,7 +3809,7 @@
   "lat": 36.676353,
   "lon": -90.244091,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "TWIN RIVERS HIGH, BROSELEY",
   "score": 9.0
  },
@@ -3853,7 +3845,7 @@
   "lat": 38.57705,
   "lon": -90.388021,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "URSULINE ACADEMY, SAINT LOUIS",
   "score": 6.0
  },
@@ -3868,7 +3860,7 @@
   "lat": 37.777357,
   "lon": -90.780213,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "VALLEY HIGH, CALEDONIA",
   "score": 9.0,
   "note": "close call vs ARCADIA VALLEY HIGH (IRONTON)"
@@ -3884,7 +3876,7 @@
   "lat": 37.000258,
   "lon": -91.013738,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "VAN BUREN HIGH, VAN BUREN",
   "score": 11.0
  },
@@ -3920,7 +3912,7 @@
   "lat": 36.961024,
   "lon": -93.79376,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "VERONA HIGH, VERONA",
   "score": 11.0
  },
@@ -3942,7 +3934,7 @@
   "lat": 37.717287,
   "lon": -91.135126,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "Viburnum High, Viburnum",
   "score": 11.0
  },
@@ -3950,7 +3942,7 @@
   "lat": 38.18571,
   "lon": -91.94288300000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "VIENNA HIGH, VIENNA",
   "score": 11.0
  },
@@ -3958,7 +3950,7 @@
   "lat": 38.643563,
   "lon": -90.416416,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "VILLA DUCHESNE SCHOOL, SAINT LOUIS",
   "score": 6.0
  },
@@ -3966,7 +3958,7 @@
   "lat": 38.6368,
   "lon": -90.440211,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "VISITATION ACADEMY, SAINT LOUIS",
   "score": 6.0
  },
@@ -3974,7 +3966,7 @@
   "lat": 37.41286,
   "lon": -93.547287,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "WALNUT GROVE HIGH, WALNUT GROVE",
   "score": 11.0
  },
@@ -3996,7 +3988,7 @@
   "lat": 38.219844,
   "lon": -93.33556200000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "WARSAW HIGH SCHOOL, WARSAW",
   "score": 11.0
  },
@@ -4018,7 +4010,7 @@
   "lat": 37.894906,
   "lon": -93.543706,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "WEAUBLEAU HIGH, WEAUBLEAU",
   "score": 11.0
  },
@@ -4040,7 +4032,7 @@
   "lat": 39.130071,
   "lon": -93.98158500000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "WELLINGTON-NAPOLEON HIGH, WELLINGTON",
   "score": 9.0
  },
@@ -4062,7 +4054,7 @@
   "lat": 40.442341,
   "lon": -95.051202,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "WEST NODAWAY HIGH, BURLINGTON JCT",
   "score": 9.0
  },
@@ -4091,7 +4083,7 @@
   "lat": 39.429954,
   "lon": -92.54185100000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "WESTRAN HIGH, HUNTSVILLE",
   "score": 9.0
  },
@@ -4099,7 +4091,7 @@
   "lat": 37.941848,
   "lon": -93.402302,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "WHEATLAND HIGH, WHEATLAND",
   "score": 11.0
  },
@@ -4107,7 +4099,7 @@
   "lat": 36.762528,
   "lon": -94.050245,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "WHEATON HIGH, WHEATON",
   "score": 11.0
  },
@@ -4171,7 +4163,7 @@
   "lat": 37.005481,
   "lon": -91.320798,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "WINONA HIGH, WINONA",
   "score": 11.0
  },
@@ -4179,7 +4171,7 @@
   "lat": 39.871329,
   "lon": -94.14384,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "WINSTON HIGH, WINSTON",
   "score": 11.0
  },
@@ -4187,7 +4179,7 @@
   "lat": 37.311081,
   "lon": -90.013367,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "WOODLAND HIGH, Marble Hill",
   "score": 9.0
  },
@@ -4202,7 +4194,7 @@
   "lat": 38.818994,
   "lon": -91.03528200000001,
   "source": "nces",
-  "v": 2,
+  "v": 3,
   "match": "WRIGHT CITY HIGH, WRIGHT CITY",
   "score": 11.0
  },
