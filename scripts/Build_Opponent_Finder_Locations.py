@@ -115,7 +115,7 @@ TOKEN_MAP = {'st': 'saint', 'mt': 'mount', 'ft': 'fort', 'n': 'north', 's': 'sou
 NOT_HS = ('MIDDLE', 'ELEM', 'PRIMARY', 'INTERMEDIATE', 'ALTERNATIVE', 'VIRTUAL', 'ONLINE', 'EARLY',
           'PRESCHOOL', 'KINDERGARTEN', 'CAREER', 'TECHNICAL', 'VOCATIONAL', 'JUVENILE', 'DETENTION', 'TREATMENT',
           'AMISH', 'MENNONITE', 'PAROCHIAL', 'MONTESSORI', 'GRADE SCHOOL')
-MATCH_VERSION = 2            # bump to force every NCES match to be redone
+MATCH_VERSION = 3            # bump to force every NCES match to be redone
 MIN_SCORE = 5
 
 
@@ -233,6 +233,17 @@ def load_nces():
     return recs
 
 
+def _city(c):
+    c = (c or '').lower().replace('.', '').replace('saint ', 'st ').replace(' jct', ' junction')
+    return re.sub(r'\s+', ' ', c).strip()
+
+
+def same_city(a, b):
+    """'conception' ~ 'conception junction', 'st louis' ~ 'saint louis'"""
+    a, b = _city(a), _city(b)
+    return a == b or b.startswith(a + ' ') or a.startswith(b + ' ')
+
+
 def match_nces(name, nces):
     """Best NCES record for an MSHSAA school name -> (record, score, note) or (None, 0, reason)."""
     base, city_hint = split_city(name.split(' with ')[0])
@@ -243,7 +254,7 @@ def match_nces(name, nces):
     cands = []
     for r in nces:
         named = want <= r['tok']
-        town = (base_l == r['city_l'] or (city_hint and city_hint == r['city_l']))
+        town = base_l == r['city_l']          # school named for its town ("Adrian")
         if not named and not town:
             continue
         sc = 0.0
@@ -254,7 +265,7 @@ def match_nces(name, nces):
         if any(w in r['up'] for w in NOT_HS):
             sc -= 6
         if city_hint:
-            if city_hint != r['city_l']:
+            if not same_city(city_hint, r['city_l']):
                 continue                 # 'Notre Dame (Cape Girardeau)' must be in Cape Girardeau
             sc += 5
         elif base_l == r['city_l']:
@@ -408,6 +419,9 @@ def build_locations():
         for s in need_nces:
             rec, sc, note = match_nces(display_name(s), nces)
             a = addrs.get(s)
+            if rec and a is not None and a.get('city') and not same_city(a['city'], rec['city']):
+                note = f'NCES match {rec["name"]} ({rec["city"]}) is not in {a["city"]}'
+                rec = None
             if rec:
                 loc[s] = {'lat': rec['lat'], 'lon': rec['lon'], 'source': 'nces', 'v': MATCH_VERSION,
                           'match': f'{rec["name"]}, {rec["city"]}', 'score': round(sc, 1)}
@@ -415,7 +429,8 @@ def build_locations():
                     loc[s]['note'] = note
             elif a is not None and a.get('zip_lat') and a.get('zip_lon'):
                 loc[s] = {'lat': float(a['zip_lat']), 'lon': float(a['zip_lon']), 'source': 'zip_center',
-                          'note': 'address is a PO Box / rural route' if PO_BOX.search(a['street']) else 'Census could not place the street address'}
+                          'note': note if note.startswith('NCES match') else (
+                              'address is a PO Box / rural route' if PO_BOX.search(a['street']) else 'Census could not place the street address')}
             elif s in fb_by_slug:
                 c = fb_by_slug[s]
                 loc[s] = {'lat': c['lat'], 'lon': c['lon'], 'source': 'zip_center', 'note': note}
