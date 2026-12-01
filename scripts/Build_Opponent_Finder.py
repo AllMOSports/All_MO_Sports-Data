@@ -13,7 +13,6 @@ Per team (keyed by school slug):
         team score = league_avg + team_off - opp_def      margin = team_ovr - opp_ovr
   * current class (official where published, otherwise the projected 2026-27 class)
   * weighted-rating rank within class and statewide
-  * football only: 2026 regular-season record and class (for the district points estimate)
 
 Head-to-head history for every pair of schools that has met (all seasons we have):
     "h2h": {"slugA|slugB": [games, A_wins, B_wins, ties, last_season, last_date, A_score, B_score]}
@@ -464,11 +463,6 @@ def main():
         class_sizes = {}
         for t in teams.values():
             class_sizes[t['c']] = class_sizes.get(t['c'], 0) + 1
-        if sport == 'football':
-            recs = football_records()
-            for s, t in teams.items():
-                if s in recs:
-                    t['rec'] = recs[s]
         h2h, records = build_h2h(sport)
         hist = build_history(sport)
         for sl, t in teams.items():
