@@ -1,0 +1,52 @@
+name: Build Opponent Finder
+
+# Two jobs:
+#   data      - every night (or by hand): program ratings, classes, head-to-head -> output/opponent_finder/<sport>.json
+#   locations - by hand only (and automatically if drive_times.json doesn't exist yet): school
+#               locations + OSRM drive times. Re-run it after adding schools or fixing coord_overrides.json.
+on:
+  workflow_dispatch:
+    inputs:
+      rebuild_locations:
+        description: "Also rebuild school locations + drive times"
+        type: boolean
+        default: false
+  schedule:
+    - cron: '20 12 * * *'      # ~6:20-7:20 AM Central backup; trigger from cron-job.org like the other jobs
+
+permissions:
+  contents: write
+
+concurrency:
+  group: opponent-finder
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests openpyxl dbfread
+
+      - name: Locations + drive times
+        if: ${{ inputs.rebuild_locations || hashFiles('output/opponent_finder/drive_times.json') == '' }}
+        run: python scripts/Build_Opponent_Finder_Locations.py
+
+      - name: Sport data
+        run: python scripts/Build_Opponent_Finder.py output/opponent_finder
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add output/opponent_finder
+          git diff --cached --quiet || git commit -m "Opponent Finder data $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash
+          git push
