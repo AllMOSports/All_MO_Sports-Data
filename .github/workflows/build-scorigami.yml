@@ -32,6 +32,9 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Install Pillow (for the graphics)
+        run: pip install pillow
+
       # Seasons are keyed by start year: basketball 2026 = 2026-27.
       # Bump these each new season.
       - name: Build scorigami data and email the report
@@ -48,7 +51,7 @@ jobs:
             --football-season 2026 --basketball-season 2026 $EMAIL_FLAG
 
       # Committing matters for the email: the next run compares against these files
-      # to find what is new.
+      # to find what is new. Graphics land in output/scorigami/graphics/.
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
