@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T19:28:02",
+ "generated": "2026-11-30T19:36:11",
  "day": "2026-11-30",
  "right_now": {
   "module": "playoffs"
@@ -8,7 +8,7 @@
   "round": "State final",
   "date": "2026-12-04",
   "simulations": 10000,
-  "updated": "2026-11-30T14:12:11",
+  "updated": "2026-12-01T01:33:45",
   "classes": [
    {
     "class": 1,
@@ -18,16 +18,16 @@
       "slug": "thayer",
       "record": "6-3",
       "state_final": ">99%",
-      "state_title": "76%",
-      "state_title_raw": 0.7592
+      "state_title": "86%",
+      "state_title_raw": 0.8562
      },
      {
       "name": "Salisbury",
       "slug": "salisbury",
       "record": "9-0",
       "state_final": ">99%",
-      "state_title": "24%",
-      "state_title_raw": 0.2408
+      "state_title": "14%",
+      "state_title_raw": 0.1438
      }
     ],
     "alive": 2
@@ -40,16 +40,16 @@
       "slug": "lamar",
       "record": "9-0",
       "state_final": ">99%",
-      "state_title": "86%",
-      "state_title_raw": 0.8593
+      "state_title": "89%",
+      "state_title_raw": 0.8872
      },
      {
       "name": "Centralia",
       "slug": "centralia",
       "record": "9-0",
       "state_final": ">99%",
-      "state_title": "14%",
-      "state_title_raw": 0.1407
+      "state_title": "11%",
+      "state_title_raw": 0.1128
      }
     ],
     "alive": 2
@@ -63,7 +63,7 @@
       "record": "7-2",
       "state_final": ">99%",
       "state_title": "98%",
-      "state_title_raw": 0.9778
+      "state_title_raw": 0.9786
      },
      {
       "name": "St. Pius X (Festus)",
@@ -71,7 +71,7 @@
       "record": "6-3",
       "state_final": ">99%",
       "state_title": "2%",
-      "state_title_raw": 0.0222
+      "state_title_raw": 0.0214
      }
     ],
     "alive": 2
@@ -85,7 +85,7 @@
       "record": "9-0",
       "state_final": ">99%",
       "state_title": "99%",
-      "state_title_raw": 0.9931
+      "state_title_raw": 0.9918
      },
      {
       "name": "Lift for Life Academy Charter",
@@ -93,7 +93,7 @@
       "record": "3-6",
       "state_final": ">99%",
       "state_title": "1%",
-      "state_title_raw": 0.0069
+      "state_title_raw": 0.0082
      }
     ],
     "alive": 2
@@ -106,16 +106,16 @@
       "slug": "helias-catholic",
       "record": "9-0",
       "state_final": ">99%",
-      "state_title": "59%",
-      "state_title_raw": 0.5947
+      "state_title": "54%",
+      "state_title_raw": 0.5383
      },
      {
       "name": "Cardinal Ritter",
       "slug": "cardinal-ritter",
       "record": "4-5",
       "state_final": ">99%",
-      "state_title": "41%",
-      "state_title_raw": 0.4053
+      "state_title": "46%",
+      "state_title_raw": 0.4617
      }
     ],
     "alive": 2
@@ -128,16 +128,16 @@
       "slug": "jackson",
       "record": "9-0",
       "state_final": ">99%",
-      "state_title": "65%",
-      "state_title_raw": 0.6488
+      "state_title": "57%",
+      "state_title_raw": 0.5682
      },
      {
       "name": "Rockhurst",
       "slug": "rockhurst",
       "record": "5-4",
       "state_final": ">99%",
-      "state_title": "35%",
-      "state_title_raw": 0.3512
+      "state_title": "43%",
+      "state_title_raw": 0.4318
      }
     ],
     "alive": 2
