@@ -5,9 +5,14 @@ work for schools that are new or whose location changed, so re-runs are quick.
 
 1. LOCATIONS for every school in output/schools.json, in this order:
      a. output/opponent_finder/coord_overrides.json   {"slug": [lat, lon]}   (your manual fixes win)
-     b. football-ratings-2026/school_coords.json      (the bracket optimizer's Census street
-        geocodes; its ZIP-center fallbacks are only used if NCES has nothing better)
-     c. NCES EDGE school geocodes (public + private school files, Missouri only), matched by name
+     b. street addresses, geocoded with the Census batch geocoder (same as the bracket optimizer):
+          football-ratings-2026/football_school_addresses.csv
+          football-ratings-2026/basketball_school_addresses.csv
+          output/opponent_finder/extra_school_addresses.csv   (add any school here: team,street,city,zip)
+        Later files win when two list the same school.
+     c. football-ratings-2026/school_coords.json      (the bracket optimizer's existing Census geocodes)
+     d. NCES EDGE school geocodes (public + private school files, Missouri only), matched by name
+     e. the ZIP-code center from an address file (PO Boxes / rural routes the Census can't place)
    -> output/opponent_finder/school_locations.json
    -> output/opponent_finder/school_locations_review.csv   (every school, with how it was located;
       sort by 'check' to see which ones to eyeball; fix any by adding them to coord_overrides.json)
@@ -37,6 +42,12 @@ RAW = 'https://raw.githubusercontent.com/AllMOSports/{repo}/main/{path}'
 NCES_FILES = [
     'https://nces.ed.gov/programs/edge/data/EDGE_GEOCODE_PUBLICSCH_2425.zip',
     'https://nces.ed.gov/programs/edge/data/EDGE_GEOCODE_PRIVATESCH_2324.zip',
+]
+CENSUS_BATCH = 'https://geocoding.geo.census.gov/geocoder/locations/addressbatch'
+ADDRESS_FILES = [
+    ('football-ratings-2026', 'football_school_addresses.csv'),
+    ('football-ratings-2026', 'basketball_school_addresses.csv'),
+    (None, os.path.join(OUT, 'extra_school_addresses.csv')),
 ]
 LOC_PATH = os.path.join(OUT, 'school_locations.json')
 OVERRIDES_PATH = os.path.join(OUT, 'coord_overrides.json')
@@ -102,7 +113,10 @@ TOKEN_MAP = {'st': 'saint', 'mt': 'mount', 'ft': 'fort', 'n': 'north', 's': 'sou
              'w': 'west', 'co': 'county', 'cty': 'county', 'acad': 'academy', 'chr': 'christian',
              'prep': 'preparatory', 'r': 'r'}
 NOT_HS = ('MIDDLE', 'ELEM', 'PRIMARY', 'INTERMEDIATE', 'ALTERNATIVE', 'VIRTUAL', 'ONLINE', 'EARLY',
-          'PRESCHOOL', 'KINDERGARTEN', 'CAREER', 'TECHNICAL', 'VOCATIONAL', 'JUVENILE', 'DETENTION', 'TREATMENT')
+          'PRESCHOOL', 'KINDERGARTEN', 'CAREER', 'TECHNICAL', 'VOCATIONAL', 'JUVENILE', 'DETENTION', 'TREATMENT',
+          'AMISH', 'MENNONITE', 'PAROCHIAL', 'MONTESSORI', 'GRADE SCHOOL')
+MATCH_VERSION = 2            # bump to force every NCES match to be redone
+MIN_SCORE = 5
 
 
 def tokens(s):
@@ -132,26 +146,53 @@ def _col(header, *names):
     return None
 
 
+NEED_COLS = (('NAME', 'SCH_NAME', 'SCHNAM'), ('STATE', 'LSTATE', 'STABR'),
+             ('LAT', 'LATCOD', 'LATITUDE'), ('LON', 'LONCOD', 'LONGITUDE'))
+
+
+def _has_cols(header):
+    return all(_col(header, *names) is not None for names in NEED_COLS)
+
+
+def _text_rows(raw):
+    txt = raw.decode('utf-8-sig', errors='replace')
+    first = txt.split('\n', 1)[0]
+    delim = max(['|', '\t', ',', ';'], key=first.count)   # NCES text files are usually pipe- or tab-delimited
+    return list(csv.reader(io.StringIO(txt), delimiter=delim))
+
+
 def _rows_from_zip(content):
+    """Return the rows of the first data file in the zip that has name/state/lat/lon columns."""
     z = zipfile.ZipFile(io.BytesIO(content))
-    names = z.namelist()
+    names = sorted(z.namelist(), key=lambda n: -z.getinfo(n).file_size)   # biggest first
+    tried = []
     for n in names:
-        if n.lower().endswith(('.csv', '.txt')):
-            txt = z.read(n).decode('latin-1')
-            return list(csv.reader(io.StringIO(txt)))
-    for n in names:
-        if n.lower().endswith('.xlsx'):
-            import openpyxl
-            wb = openpyxl.load_workbook(io.BytesIO(z.read(n)), read_only=True)
-            return [list(r) for r in wb.worksheets[0].iter_rows(values_only=True)]
-    for n in names:
-        if n.lower().endswith('.dbf'):
-            import dbfread, tempfile
-            with tempfile.NamedTemporaryFile(suffix='.dbf', delete=False) as tf:
-                tf.write(z.read(n))
-            t = dbfread.DBF(tf.name, encoding='latin-1')
-            return [t.field_names] + [list(r.values()) for r in t]
-    raise RuntimeError(f'no csv/xlsx/dbf in zip: {names[:10]}')
+        low = n.lower()
+        try:
+            if low.endswith(('.csv', '.txt', '.tab')):
+                rows = _text_rows(z.read(n))
+            elif low.endswith('.xlsx'):
+                import openpyxl
+                wb = openpyxl.load_workbook(io.BytesIO(z.read(n)), read_only=True)
+                rows = [list(r) for r in wb.worksheets[0].iter_rows(values_only=True)]
+            elif low.endswith('.dbf'):
+                import dbfread, tempfile
+                with tempfile.NamedTemporaryFile(suffix='.dbf', delete=False) as tf:
+                    tf.write(z.read(n))
+                t = dbfread.DBF(tf.name, encoding='latin-1')
+                rows = [t.field_names] + [list(r.values()) for r in t]
+            else:
+                continue
+        except Exception as e:
+            tried.append(f'{n} ({e})')
+            continue
+        # the header may not be the first row (title rows in some spreadsheets)
+        for i, row in enumerate(rows[:10]):
+            if _has_cols(row):
+                log(f'  using {n} ({len(rows) - i - 1} rows)')
+                return rows[i:]
+        tried.append(f'{n} (columns: {[c for c in (rows[0] if rows else [])][:12]})')
+    raise RuntimeError('no file with NAME/STATE/LAT/LON columns; tried: ' + '; '.join(tried))
 
 
 def load_nces():
@@ -213,7 +254,9 @@ def match_nces(name, nces):
         if any(w in r['up'] for w in NOT_HS):
             sc -= 6
         if city_hint:
-            sc += 5 if city_hint == r['city_l'] else -3
+            if city_hint != r['city_l']:
+                continue                 # 'Notre Dame (Cape Girardeau)' must be in Cape Girardeau
+            sc += 5
         elif base_l == r['city_l']:
             sc += 2
         if not named:
@@ -223,13 +266,83 @@ def match_nces(name, nces):
         return None, 0, 'no NCES match'
     cands.sort(key=lambda x: -x[0])
     best_sc, best = cands[0]
-    if best_sc < 2:
+    if best_sc < MIN_SCORE:
         return None, best_sc, f'weak match only ({best["name"]}, {best["city"]})'
     note = ''
     if len(cands) > 1 and cands[1][0] >= best_sc - 1 and (
             abs(cands[1][1]['lat'] - best['lat']) + abs(cands[1][1]['lon'] - best['lon']) > 0.05):
         note = f'close call vs {cands[1][1]["name"]} ({cands[1][1]["city"]})'
     return best, best_sc, note
+
+
+# ------------------------------------------------------------------ street addresses
+PO_BOX = re.compile(r'\b(P\.?\s*O\.?\s*BOX|BOX\s+\d|RR\s*\d|RURAL ROUTE|HC\s*\d)', re.I)
+
+
+def load_addresses():
+    """slug -> address row (street, city, zip, zip_lat, zip_lon) from every address file that exists."""
+    out, unmatched = {}, []
+    for repo, path in ADDRESS_FILES:
+        try:
+            if repo is None:
+                if not os.path.exists(path):
+                    continue
+                txt = open(path, encoding='utf-8-sig').read()
+            else:
+                txt = fetch_raw(repo, path, as_json=False)
+        except Exception as e:
+            log(f'  (no {path}: {e})')
+            continue
+        n = 0
+        for r in csv.DictReader(io.StringIO(txt)):
+            r = {k.strip().lower(): (v or '').strip() for k, v in r.items() if k}
+            name = r.get('team') or r.get('school') or ''
+            s = r.get('slug') or slug_of(name)
+            if not s or s not in SCH:
+                if name:
+                    unmatched.append(name)
+                continue
+            if not r.get('street') or not r.get('city'):
+                continue
+            out[s] = r
+            n += 1
+        log(f'  {path}: {n} schools')
+    if unmatched:
+        log(f'  {len(unmatched)} address rows did not match a school slug: {unmatched[:15]}')
+    return out
+
+
+def addr_key(a):
+    return f"{a['street']}|{a['city']}|{a.get('zip', '')}".upper()
+
+
+def census_geocode(rows):
+    """{slug: address row} -> {slug: (lat, lon, matched_address)} for addresses the Census can place."""
+    found = {}
+    items = list(rows.items())
+    for start in range(0, len(items), 1000):
+        batch = items[start:start + 1000]
+        buf = io.StringIO()
+        w = csv.writer(buf)
+        for i, (s, a) in enumerate(batch):
+            w.writerow([i, a['street'], a['city'], a.get('state') or 'MO', a.get('zip', '')])
+        text = ''
+        for attempt in range(3):
+            try:
+                r = requests.post(CENSUS_BATCH, files={'addressFile': ('addr.csv', buf.getvalue(), 'text/csv')},
+                                  data={'benchmark': 'Public_AR_Current'}, timeout=300)
+                r.raise_for_status()
+                text = r.text
+                break
+            except Exception as e:
+                log(f'  Census geocoder attempt {attempt + 1} failed: {e}')
+                time.sleep(10)
+        for row in csv.reader(io.StringIO(text)):
+            if len(row) >= 6 and row[0].isdigit() and row[2] == 'Match' and row[5]:
+                s = batch[int(row[0])][0]
+                lon, lat = map(float, row[5].split(','))
+                found[s] = (lat, lon, row[4])
+    return found
 
 
 # ------------------------------------------------------------------ locations
@@ -247,29 +360,62 @@ def build_locations():
         if s and s not in fb_by_slug:
             fb_by_slug[s] = c
 
+    log('Address files:')
+    addrs = load_addresses()
+    # geocode addresses we haven't geocoded before (cached by address in school_locations.json)
+    to_geocode = {}
+    for s, a in addrs.items():
+        if s in overrides:
+            continue
+        p = prev.get(s, {})
+        if p.get('source') == 'census' and p.get('addr') == addr_key(a):
+            continue
+        if PO_BOX.search(a['street']):
+            continue
+        to_geocode[s] = a
+    geo = {}
+    if to_geocode:
+        log(f'Geocoding {len(to_geocode)} street addresses with the Census batch geocoder...')
+        geo = census_geocode(to_geocode)
+        log(f'  {len(geo)} matched')
+
     loc = {}
     need_nces = []
     for s in SCH:
+        a = addrs.get(s)
+        p = prev.get(s, {})
         if s in overrides:
             lat, lon = overrides[s]
             loc[s] = {'lat': lat, 'lon': lon, 'source': 'override'}
+        elif s in geo:
+            lat, lon, m = geo[s]
+            loc[s] = {'lat': lat, 'lon': lon, 'source': 'census', 'match': m, 'addr': addr_key(a)}
+        elif a is not None and p.get('source') == 'census' and p.get('addr') == addr_key(a):
+            loc[s] = p                                   # geocoded on an earlier run
         elif s in fb_by_slug and fb_by_slug[s].get('source') in ('census', 'override'):
-            c = fb_by_slug[s]
+            c = fb_by_slug[s]                            # the bracket optimizer's street geocode
             loc[s] = {'lat': c['lat'], 'lon': c['lon'], 'source': 'census', 'match': c.get('matched', '')}
-        elif s in prev and prev[s].get('source', '').startswith('nces'):
-            loc[s] = prev[s]                         # already matched on an earlier run
+        elif p.get('source', '').startswith('nces') and p.get('v') == MATCH_VERSION:
+            loc[s] = p                                   # already matched on an earlier run
         else:
             need_nces.append(s)
     if need_nces:
         log(f'{len(need_nces)} schools need an NCES location')
         nces = load_nces()
+        if len(nces) < 1000:
+            log(f'! Only {len(nces)} Missouri NCES records loaded (expected ~3,000); skipping NCES matching this run')
+            nces = []
         for s in need_nces:
-            rec, sc, note = match_nces(display_name(s), nces) if nces else (None, 0, 'NCES unavailable')
+            rec, sc, note = match_nces(display_name(s), nces)
+            a = addrs.get(s)
             if rec:
-                loc[s] = {'lat': rec['lat'], 'lon': rec['lon'], 'source': 'nces',
+                loc[s] = {'lat': rec['lat'], 'lon': rec['lon'], 'source': 'nces', 'v': MATCH_VERSION,
                           'match': f'{rec["name"]}, {rec["city"]}', 'score': round(sc, 1)}
                 if note:
                     loc[s]['note'] = note
+            elif a is not None and a.get('zip_lat') and a.get('zip_lon'):
+                loc[s] = {'lat': float(a['zip_lat']), 'lon': float(a['zip_lon']), 'source': 'zip_center',
+                          'note': 'address is a PO Box / rural route' if PO_BOX.search(a['street']) else 'Census could not place the street address'}
             elif s in fb_by_slug:
                 c = fb_by_slug[s]
                 loc[s] = {'lat': c['lat'], 'lon': c['lon'], 'source': 'zip_center', 'note': note}
