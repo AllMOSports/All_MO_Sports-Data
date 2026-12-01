@@ -1,0 +1,412 @@
+"""All MO Sports - Opponent Finder school locations + drive times.
+
+Run this from GitHub Actions (it needs the NCES and OSRM websites). It only does real
+work for schools that are new or whose location changed, so re-runs are quick.
+
+1. LOCATIONS for every school in output/schools.json, in this order:
+     a. output/opponent_finder/coord_overrides.json   {"slug": [lat, lon]}   (your manual fixes win)
+     b. football-ratings-2026/school_coords.json      (the bracket optimizer's Census street
+        geocodes; its ZIP-center fallbacks are only used if NCES has nothing better)
+     c. NCES EDGE school geocodes (public + private school files, Missouri only), matched by name
+   -> output/opponent_finder/school_locations.json
+   -> output/opponent_finder/school_locations_review.csv   (every school, with how it was located;
+      sort by 'check' to see which ones to eyeball; fix any by adding them to coord_overrides.json)
+
+2. DRIVE TIMES from OSRM (same router as the bracket optimizer) for every pair of schools
+   within ~170 straight-line miles, scaled by the drive-time factor from calibration.csv
+   (your Google Maps checks), kept up to MAX_MINUTES.
+   -> output/opponent_finder/drive_times.json
+        {"factor": f, "max_minutes": 150, "s": [slugs...], "d": {"slug": [[index, minutes], ...]}}
+   Raw OSRM seconds are cached in output/opponent_finder/drive_cache.json.
+
+Usage (from the All_MO_Sports-Data repo root):
+    pip install requests openpyxl dbfread
+    python scripts/Build_Opponent_Finder_Locations.py
+Set OSRM_URL to use your own OSRM server (default: the public demo server).
+"""
+import csv, io, json, math, os, re, statistics, sys, time, zipfile
+
+import requests
+
+OUT = 'output/opponent_finder'
+MAX_MINUTES = 150            # keep pairs up to 2.5 h (the page caps the slider at 2.5 h)
+PREFILTER_MILES = 170        # straight-line distance worth asking OSRM about
+OSRM_URL = os.environ.get('OSRM_URL', 'https://router.project-osrm.org').rstrip('/')
+OSRM_CHUNK = 50
+RAW = 'https://raw.githubusercontent.com/AllMOSports/{repo}/main/{path}'
+NCES_FILES = [
+    'https://nces.ed.gov/programs/edge/data/EDGE_GEOCODE_PUBLICSCH_2425.zip',
+    'https://nces.ed.gov/programs/edge/data/EDGE_GEOCODE_PRIVATESCH_2324.zip',
+]
+LOC_PATH = os.path.join(OUT, 'school_locations.json')
+OVERRIDES_PATH = os.path.join(OUT, 'coord_overrides.json')
+CACHE_PATH = os.path.join(OUT, 'drive_cache.json')
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+def load_json(p, default=None):
+    try:
+        with open(p, encoding='utf-8') as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+def save_json(p, obj, compact=False):
+    with open(p, 'w', encoding='utf-8') as f:
+        if compact:
+            json.dump(obj, f, separators=(',', ':'))
+        else:
+            json.dump(obj, f, indent=1)
+
+
+def fetch_raw(repo, path, as_json=True):
+    r = requests.get(RAW.format(repo=repo, path=path), timeout=90)
+    r.raise_for_status()
+    return r.json() if as_json else r.text
+
+
+# ------------------------------------------------------------------ schools
+SCH = json.load(open('output/schools.json', encoding='utf-8'))['schools']
+SLUG = {}
+for slug, v in SCH.items():
+    for k in ('mshsaa_name', 'name'):
+        if v.get(k):
+            SLUG[v[k].lower()] = slug
+for name, slug in (load_json('school_aliases.json', {}) or {}).items():
+    SLUG[name.lower()] = slug
+
+
+def slug_of(name):
+    low = (name or '').strip().lower()
+    for cand in (low, low.split(' with ')[0].strip()):
+        if cand in SLUG:
+            return SLUG[cand]
+        s = re.sub(r'[^a-z0-9]+', '-', re.sub(r"[.'()]", '', cand.replace('&', 'and'))).strip('-')
+        if s in SCH:
+            return s
+    return None
+
+
+def display_name(slug):
+    v = SCH[slug]
+    return v.get('mshsaa_name') or v.get('name') or slug
+
+
+# ------------------------------------------------------------------ NCES matching
+STOP = {'high', 'school', 'senior', 'sr', 'junior', 'jr', 'hs', 'the', 'campus', 'h', 's'}
+TOKEN_MAP = {'st': 'saint', 'mt': 'mount', 'ft': 'fort', 'n': 'north', 's': 'south', 'e': 'east',
+             'w': 'west', 'co': 'county', 'cty': 'county', 'acad': 'academy', 'chr': 'christian',
+             'prep': 'preparatory', 'r': 'r'}
+NOT_HS = ('MIDDLE', 'ELEM', 'PRIMARY', 'INTERMEDIATE', 'ALTERNATIVE', 'VIRTUAL', 'ONLINE', 'EARLY',
+          'PRESCHOOL', 'KINDERGARTEN', 'CAREER', 'TECHNICAL', 'VOCATIONAL', 'JUVENILE', 'DETENTION', 'TREATMENT')
+
+
+def tokens(s):
+    s = (s or '').lower().replace('&', ' and ')
+    s = re.sub(r"[^a-z0-9 ]+", ' ', s)
+    out = []
+    for t in s.split():
+        t = TOKEN_MAP.get(t, t)
+        if t not in STOP:
+            out.append(t)
+    return out
+
+
+def split_city(name):
+    """'Central (Springfield)' -> ('Central', 'springfield')"""
+    m = re.match(r'^(.*?)\s*\(([^)]+)\)\s*$', name or '')
+    if m:
+        return m.group(1), m.group(2).strip().lower()
+    return name, None
+
+
+def _col(header, *names):
+    up = [h.upper().strip() if isinstance(h, str) else '' for h in header]
+    for n in names:
+        if n in up:
+            return up.index(n)
+    return None
+
+
+def _rows_from_zip(content):
+    z = zipfile.ZipFile(io.BytesIO(content))
+    names = z.namelist()
+    for n in names:
+        if n.lower().endswith(('.csv', '.txt')):
+            txt = z.read(n).decode('latin-1')
+            return list(csv.reader(io.StringIO(txt)))
+    for n in names:
+        if n.lower().endswith('.xlsx'):
+            import openpyxl
+            wb = openpyxl.load_workbook(io.BytesIO(z.read(n)), read_only=True)
+            return [list(r) for r in wb.worksheets[0].iter_rows(values_only=True)]
+    for n in names:
+        if n.lower().endswith('.dbf'):
+            import dbfread, tempfile
+            with tempfile.NamedTemporaryFile(suffix='.dbf', delete=False) as tf:
+                tf.write(z.read(n))
+            t = dbfread.DBF(tf.name, encoding='latin-1')
+            return [t.field_names] + [list(r.values()) for r in t]
+    raise RuntimeError(f'no csv/xlsx/dbf in zip: {names[:10]}')
+
+
+def load_nces():
+    recs = []
+    for url in NCES_FILES:
+        try:
+            log(f'Downloading {url} ...')
+            r = requests.get(url, timeout=300)
+            r.raise_for_status()
+            rows = _rows_from_zip(r.content)
+        except Exception as e:
+            log(f'  ! could not read {url}: {e}')
+            continue
+        h = rows[0]
+        ci = {k: _col(h, *v) for k, v in {
+            'name': ('NAME', 'SCH_NAME', 'SCHNAM'), 'street': ('STREET', 'LSTREET1'),
+            'city': ('CITY', 'LCITY'), 'state': ('STATE', 'LSTATE', 'STABR'),
+            'lat': ('LAT', 'LATCOD', 'LATITUDE'), 'lon': ('LON', 'LONCOD', 'LONGITUDE')}.items()}
+        if None in (ci['name'], ci['state'], ci['lat'], ci['lon']):
+            log(f'  ! unexpected columns in {url}: {h[:20]}')
+            continue
+        n0 = len(recs)
+        for row in rows[1:]:
+            try:
+                if str(row[ci['state']]).strip().upper() != 'MO':
+                    continue
+                recs.append({'name': str(row[ci['name']]).strip(),
+                             'city': str(row[ci['city']]).strip() if ci['city'] is not None else '',
+                             'street': str(row[ci['street']]).strip() if ci['street'] is not None else '',
+                             'lat': float(row[ci['lat']]), 'lon': float(row[ci['lon']])})
+            except (TypeError, ValueError, IndexError):
+                continue
+        log(f'  {len(recs) - n0} Missouri schools')
+    for r in recs:
+        r['tok'] = set(tokens(r['name']))
+        r['up'] = r['name'].upper()
+        r['city_l'] = r['city'].lower()
+    return recs
+
+
+def match_nces(name, nces):
+    """Best NCES record for an MSHSAA school name -> (record, score, note) or (None, 0, reason)."""
+    base, city_hint = split_city(name.split(' with ')[0])
+    want = set(tokens(base))
+    if not want:
+        return None, 0, 'no name tokens'
+    base_l = ' '.join(tokens(base))
+    cands = []
+    for r in nces:
+        named = want <= r['tok']
+        town = (base_l == r['city_l'] or (city_hint and city_hint == r['city_l']))
+        if not named and not town:
+            continue
+        sc = 0.0
+        if named:
+            sc += 6 - 0.5 * len(r['tok'] - want)
+        if 'HIGH' in r['up'] or 'SR.' in r['up'] or ' HS' in r['up'] or 'SECONDARY' in r['up']:
+            sc += 3
+        if any(w in r['up'] for w in NOT_HS):
+            sc -= 6
+        if city_hint:
+            sc += 5 if city_hint == r['city_l'] else -3
+        elif base_l == r['city_l']:
+            sc += 2
+        if not named:
+            sc -= 3          # same town, but the name doesn't say so
+        cands.append((sc, r))
+    if not cands:
+        return None, 0, 'no NCES match'
+    cands.sort(key=lambda x: -x[0])
+    best_sc, best = cands[0]
+    if best_sc < 2:
+        return None, best_sc, f'weak match only ({best["name"]}, {best["city"]})'
+    note = ''
+    if len(cands) > 1 and cands[1][0] >= best_sc - 1 and (
+            abs(cands[1][1]['lat'] - best['lat']) + abs(cands[1][1]['lon'] - best['lon']) > 0.05):
+        note = f'close call vs {cands[1][1]["name"]} ({cands[1][1]["city"]})'
+    return best, best_sc, note
+
+
+# ------------------------------------------------------------------ locations
+def build_locations():
+    prev = load_json(LOC_PATH, {}) or {}
+    overrides = load_json(OVERRIDES_PATH, {}) or {}
+    try:
+        fb = fetch_raw('football-ratings-2026', 'school_coords.json')
+    except Exception as e:
+        log(f'! could not load football school_coords.json: {e}')
+        fb = {}
+    fb_by_slug = {}
+    for team, c in fb.items():
+        s = slug_of(team)
+        if s and s not in fb_by_slug:
+            fb_by_slug[s] = c
+
+    loc = {}
+    need_nces = []
+    for s in SCH:
+        if s in overrides:
+            lat, lon = overrides[s]
+            loc[s] = {'lat': lat, 'lon': lon, 'source': 'override'}
+        elif s in fb_by_slug and fb_by_slug[s].get('source') in ('census', 'override'):
+            c = fb_by_slug[s]
+            loc[s] = {'lat': c['lat'], 'lon': c['lon'], 'source': 'census', 'match': c.get('matched', '')}
+        elif s in prev and prev[s].get('source', '').startswith('nces'):
+            loc[s] = prev[s]                         # already matched on an earlier run
+        else:
+            need_nces.append(s)
+    if need_nces:
+        log(f'{len(need_nces)} schools need an NCES location')
+        nces = load_nces()
+        for s in need_nces:
+            rec, sc, note = match_nces(display_name(s), nces) if nces else (None, 0, 'NCES unavailable')
+            if rec:
+                loc[s] = {'lat': rec['lat'], 'lon': rec['lon'], 'source': 'nces',
+                          'match': f'{rec["name"]}, {rec["city"]}', 'score': round(sc, 1)}
+                if note:
+                    loc[s]['note'] = note
+            elif s in fb_by_slug:
+                c = fb_by_slug[s]
+                loc[s] = {'lat': c['lat'], 'lon': c['lon'], 'source': 'zip_center', 'note': note}
+            else:
+                loc[s] = {'lat': None, 'lon': None, 'source': 'missing', 'note': note}
+    save_json(LOC_PATH, dict(sorted(loc.items())))
+
+    with open(os.path.join(OUT, 'school_locations_review.csv'), 'w', newline='', encoding='utf-8') as f:
+        w = csv.writer(f)
+        w.writerow(['check', 'slug', 'school', 'source', 'matched_to', 'lat', 'lon', 'note', 'google_maps'])
+        for s, v in sorted(loc.items()):
+            check = ''
+            if v['source'] == 'missing':
+                check = '1 MISSING'
+            elif v['source'] == 'zip_center':
+                check = '2 ZIP CENTER'
+            elif v['source'] == 'nces' and (v.get('note') or v.get('score', 9) < 6):
+                check = '3 CHECK'
+            gm = f'https://www.google.com/maps?q={v["lat"]},{v["lon"]}' if v['lat'] is not None else ''
+            w.writerow([check, s, display_name(s), v['source'], v.get('match', ''), v['lat'], v['lon'],
+                        v.get('note', ''), gm])
+    counts = {}
+    for v in loc.values():
+        counts[v['source']] = counts.get(v['source'], 0) + 1
+    log(f'Locations: {counts}')
+    return loc
+
+
+# ------------------------------------------------------------------ drive times
+def miles(a, b):
+    la1, lo1, la2, lo2 = map(math.radians, (a['lat'], a['lon'], b['lat'], b['lon']))
+    h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+    return 3958.8 * 2 * math.asin(math.sqrt(h))
+
+
+def osrm_table(points, src_idx, dst_idx):
+    pts = ';'.join(f'{lon:.5f},{lat:.5f}' for lat, lon in points)
+    url = (f'{OSRM_URL}/table/v1/driving/{pts}?annotations=duration'
+           f'&sources={";".join(map(str, src_idx))}&destinations={";".join(map(str, dst_idx))}')
+    for attempt in range(6):
+        try:
+            r = requests.get(url, timeout=180)
+            if r.status_code == 429:
+                raise RuntimeError('rate limited (429)')
+            r.raise_for_status()
+            js = r.json()
+            if js.get('code') != 'Ok':
+                raise RuntimeError(js.get('message', js.get('code')))
+            return js['durations']
+        except Exception as e:
+            wait = 15 * (attempt + 1)
+            log(f'  OSRM attempt {attempt + 1} failed ({e}); retrying in {wait}s')
+            time.sleep(wait)
+    sys.exit(f'Could not get drive times from {OSRM_URL}')
+
+
+def ckey(c):
+    return f'{c["lat"]:.5f},{c["lon"]:.5f}'
+
+
+def build_drive_times(loc):
+    have = sorted(s for s, v in loc.items() if v['lat'] is not None)
+    cache = load_json(CACHE_PATH, {}) or {}        # "latlon|latlon" -> seconds (direction a->b)
+    want = []
+    for i, a in enumerate(have):
+        for b in have[i + 1:]:
+            if miles(loc[a], loc[b]) <= PREFILTER_MILES:
+                want.append((a, b))
+    missing = [(a, b) for a, b in want
+               if f'{ckey(loc[a])}|{ckey(loc[b])}' not in cache or f'{ckey(loc[b])}|{ckey(loc[a])}' not in cache]
+    want_set = set(want) | {(b, a) for a, b in want}
+    log(f'Drive times: {len(want)} nearby pairs, {len(missing)} not cached yet')
+    if missing:
+        need = sorted({s for p in missing for s in p})
+        chunks = [need[i:i + OSRM_CHUNK] for i in range(0, len(need), OSRM_CHUNK)]
+        miss_set = set(missing) | {(b, a) for a, b in missing}
+        todo = [(A, B) for ai, A in enumerate(chunks) for B in chunks[ai:]
+                if any((a, b) in miss_set for a in A for b in B)]
+        log(f'  {len(todo)} OSRM requests')
+        for n, (A, B) in enumerate(todo, 1):
+            pts_t = A + [t for t in B if t not in A]
+            points = [(loc[t]['lat'], loc[t]['lon']) for t in pts_t]
+            for src, dst in ((A, B), (B, A)) if A is not B else ((A, A),):
+                dur = osrm_table(points, [pts_t.index(t) for t in src], [pts_t.index(t) for t in dst])
+                for i, a in enumerate(src):
+                    for j, b in enumerate(dst):
+                        if (a, b) in want_set and dur[i][j] is not None:   # keep the cache to nearby pairs
+                            cache[f'{ckey(loc[a])}|{ckey(loc[b])}'] = round(dur[i][j], 1)
+            if n % 10 == 0:
+                log(f'  {n}/{len(todo)}')
+                save_json(CACHE_PATH, cache, compact=True)
+            time.sleep(2)
+        save_json(CACHE_PATH, cache, compact=True)
+
+    factor = calibration_factor(loc, cache)
+    idx = {s: i for i, s in enumerate(have)}
+    d = {s: [] for s in have}
+    for a, b in want:
+        k1, k2 = f'{ckey(loc[a])}|{ckey(loc[b])}', f'{ckey(loc[b])}|{ckey(loc[a])}'
+        if k1 not in cache or k2 not in cache:
+            continue
+        m = round(max(cache[k1], cache[k2]) / 60 * factor)   # slower direction, like the bracket optimizer
+        if m <= MAX_MINUTES:
+            d[a].append([idx[b], m])
+            d[b].append([idx[a], m])
+    for s in d:
+        d[s].sort(key=lambda x: x[1])
+    save_json(os.path.join(OUT, 'drive_times.json'),
+              {'factor': factor, 'max_minutes': MAX_MINUTES, 's': have, 'd': d}, compact=True)
+    log(f'Wrote drive_times.json: {len(have)} schools, {sum(len(v) for v in d.values()) // 2} pairs within {MAX_MINUTES} min')
+
+
+def calibration_factor(loc, cache):
+    """Median of (Google Maps minutes / OSRM minutes) over the pairs in calibration.csv."""
+    try:
+        txt = fetch_raw('football-ratings-2026', 'calibration.csv', as_json=False)
+    except Exception as e:
+        log(f'  no calibration.csv ({e}); factor 1.0')
+        return 1.0
+    ratios = []
+    for r in csv.DictReader(io.StringIO(txt)):
+        if not (r.get('minutes') or '').strip():
+            continue
+        a, b = slug_of(r['team_a']), slug_of(r['team_b'])
+        if not a or not b or loc.get(a, {}).get('lat') is None or loc.get(b, {}).get('lat') is None:
+            continue
+        k1, k2 = f'{ckey(loc[a])}|{ckey(loc[b])}', f'{ckey(loc[b])}|{ckey(loc[a])}'
+        if k1 in cache and k2 in cache:
+            ratios.append(float(r['minutes']) / (max(cache[k1], cache[k2]) / 60))
+    if not ratios:
+        log('  calibration: no usable pairs; factor 1.0')
+        return 1.0
+    f = round(statistics.median(ratios), 3)
+    log(f'  calibration: {len(ratios)} pairs, factor {f} (range {min(ratios):.2f}-{max(ratios):.2f})')
+    return f
+
+
+if __name__ == '__main__':
+    os.makedirs(OUT, exist_ok=True)
+    build_drive_times(build_locations())
