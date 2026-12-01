@@ -1,0 +1,3530 @@
+{
+ "academie-lafayette": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "adrian": {
+  "lat": 38.4125,
+  "lon": -94.3683,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "advance": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "affton": {
+  "lat": 38.560109852547,
+  "lon": -90.321948173428,
+  "source": "census",
+  "match": "8309 MACKENZIE RD, SAINT LOUIS, MO, 63123"
+ },
+ "albany": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "alton": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "appleton-city": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "arcadia-valley": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "archie": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "ash-grove": {
+  "lat": 37.313689232287,
+  "lon": -93.578239103343,
+  "source": "census",
+  "match": "100 N MAPLE LN, ASH GROVE, MO, 65604"
+ },
+ "atlanta": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "aurora": {
+  "lat": 36.954872756069,
+  "lon": -93.726285716017,
+  "source": "census",
+  "match": "305 W PROSPECT ST, AURORA, MO, 65605"
+ },
+ "ava": {
+  "lat": 36.953713320196,
+  "lon": -92.657081045929,
+  "source": "census",
+  "match": "507 VALLEY AVE, AVA, MO, 65608"
+ },
+ "bakersfield": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "ballard": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "barstow": {
+  "lat": 38.918218,
+  "lon": -94.60505500000001,
+  "source": "nces",
+  "match": "THE BARSTOW SCHOOL, KANSAS CITY",
+  "score": 6.0
+ },
+ "battle": {
+  "lat": 38.968631975026,
+  "lon": -92.220991378138,
+  "source": "census",
+  "match": "7575 E SAINT CHARLES RD, COLUMBIA, MO, 65202"
+ },
+ "bayless": {
+  "lat": 38.552206773577,
+  "lon": -90.300071251014,
+  "source": "census",
+  "match": "4532 WEBER RD, SAINT LOUIS, MO, 63123"
+ },
+ "believe-acad-charter": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "bell-city": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "belle": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "belton": {
+  "lat": 38.815362198845,
+  "lon": -94.546913816029,
+  "source": "census",
+  "match": "801 W NORTH AVE, BELTON, MO, 64012"
+ },
+ "benton": {
+  "lat": 39.713376757059,
+  "lon": -94.855165748182,
+  "source": "census",
+  "match": "5655 S 4TH ST, SAINT JOSEPH, MO, 64504"
+ },
+ "bernie": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "bevier": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "billings": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "bishop-dubourg": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "bishop-leblond": {
+  "lat": 39.777678,
+  "lon": -94.807242,
+  "source": "nces",
+  "match": "BISHOP LEBLOND HIGH SCHOOL, SAINT JOSEPH",
+  "score": 9.0
+ },
+ "bismarck": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "blair-oaks": {
+  "lat": 38.492706892151,
+  "lon": -92.173432885607,
+  "source": "census",
+  "match": "6124 FALCON LN, JEFFERSON CITY, MO, 65101"
+ },
+ "bloomfield": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "blue-eye": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "blue-springs": {
+  "lat": 39.027988103424,
+  "lon": -94.285913488458,
+  "source": "census",
+  "match": "2000 NW ASHTON DR, BLUE SPRINGS, MO, 64015"
+ },
+ "blue-springs-south": {
+  "lat": 39.004840341947,
+  "lon": -94.254042847856,
+  "source": "census",
+  "match": "1200 SE ADAMS DAIRY PKWY, BLUE SPRINGS, MO, 64014"
+ },
+ "bolivar": {
+  "lat": 37.623354255815,
+  "lon": -93.392771063007,
+  "source": "census",
+  "match": "1401 N POMME DE TERRE AVE, BOLIVAR, MO, 65613"
+ },
+ "boonville": {
+  "lat": 38.9536,
+  "lon": -92.745,
+  "source": "zip_center",
+  "note": "weak match only (SS PETER & PAUL SCHOOL, BOONVILLE)"
+ },
+ "bourbon": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "bowling-green": {
+  "lat": 39.337016136774,
+  "lon": -91.200545609592,
+  "source": "census",
+  "match": "700 W ADAMS ST, BOWLING GREEN, MO, 63334"
+ },
+ "bradleyville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "branson": {
+  "lat": 36.700543883135,
+  "lon": -93.236984301427,
+  "source": "census",
+  "match": "935 BUCHANAN RD, BRANSON, MO, 65616"
+ },
+ "brashear": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "braymer": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "brentwood": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (ST MARY MAGDALEN SCHOOL, BRENTWOOD)"
+ },
+ "bronaugh": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "brookfield": {
+  "lat": 39.785235866443,
+  "lon": -93.098675098468,
+  "source": "census",
+  "match": "124 S PERSHING RD, BROOKFIELD, MO, 64628"
+ },
+ "brunswick": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "brunswick-with-northwestern-mendon,-keytesville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "bucklin": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "buffalo": {
+  "lat": 37.644035253807,
+  "lon": -93.094992438841,
+  "source": "census",
+  "match": "500 W MAIN ST, BUFFALO, MO, 65622"
+ },
+ "bunceton": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (ZION LUTHERAN SCHOOL, BUNCETON)"
+ },
+ "bunker": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "butler": {
+  "lat": 38.252267731459,
+  "lon": -94.336048539225,
+  "source": "census",
+  "match": "420 S FULTON ST, BUTLER, MO, 64730"
+ },
+ "cabool": {
+  "lat": 37.121574549876,
+  "lon": -92.102812874924,
+  "source": "census",
+  "match": "725 MAIN ST, CABOOL, MO, 65689"
+ },
+ "cainsville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "california": {
+  "lat": 38.635518046226,
+  "lon": -92.591338360476,
+  "source": "census",
+  "match": "1501 W BUCHANAN ST, CALIFORNIA, MO, 65018"
+ },
+ "calvary-lutheran": {
+  "lat": 38.53293,
+  "lon": -92.180801,
+  "source": "nces",
+  "match": "CALVARY LUTHERAN HIGH SCHOOL, JEFFERSON CITY",
+  "score": 9.0
+ },
+ "camdenton": {
+  "lat": 38.0185,
+  "lon": -92.7677,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "cameron": {
+  "lat": 39.72834231113,
+  "lon": -94.240524907012,
+  "source": "census",
+  "match": "1220 PARK AVE, CAMERON, MO, 64429"
+ },
+ "campbell": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (ST TERESA SCHOOL, CAMPBELL)"
+ },
+ "canton": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (CEDAR FALLS SCHOOL, CANTON)"
+ },
+ "capital-city": {
+  "lat": 38.5773,
+  "lon": -92.2443,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "cardinal-ritter": {
+  "lat": 38.641949558529,
+  "lon": -90.234503090173,
+  "source": "census",
+  "match": "701 N SPRING AVE, SAINT LOUIS, MO, 63108"
+ },
+ "carl-junction": {
+  "lat": 37.175773242431,
+  "lon": -94.567683809137,
+  "source": "census",
+  "match": "206 S RONEY ST, CARL JUNCTION, MO, 64834"
+ },
+ "carrollton": {
+  "lat": 39.368207687022,
+  "lon": -93.492503923856,
+  "source": "census",
+  "match": "300 E 9TH ST, CARROLLTON, MO, 64633"
+ },
+ "carthage": {
+  "lat": 37.147306362187,
+  "lon": -94.301195809064,
+  "source": "census",
+  "match": "2600 S RIVER ST, CARTHAGE, MO, 64836"
+ },
+ "caruthersville": {
+  "lat": 36.179405910717,
+  "lon": -89.663965435705,
+  "source": "census",
+  "match": "1708 S WARD AVE, CARUTHERSVILLE, MO, 63830"
+ },
+ "cassville": {
+  "lat": 36.684925177501,
+  "lon": -93.864984250399,
+  "source": "census",
+  "match": "1501 MAIN ST, CASSVILLE, MO, 65625"
+ },
+ "center": {
+  "lat": 38.968914677436,
+  "lon": -94.581309981066,
+  "source": "census",
+  "match": "8715 HOLMES RD, KANSAS CITY, MO, 64131"
+ },
+ "central-cape-girardeau": {
+  "lat": 37.279484877308,
+  "lon": -89.565935888942,
+  "source": "census",
+  "match": "1000 S SILVER SPRINGS RD, CAPE GIRARDEAU, MO, 63703"
+ },
+ "central-kansas-city": {
+  "lat": 39.067519366926,
+  "lon": -94.543658316286,
+  "source": "census",
+  "match": "3221 INDIANA AVE, KANSAS CITY, MO, 64128"
+ },
+ "central-new-madrid-county": {
+  "lat": 36.581258252813,
+  "lon": -89.555827942475,
+  "source": "census",
+  "match": "310 US HWY 61, NEW MADRID, MO, 63869"
+ },
+ "central-park-hills": {
+  "lat": 37.844507370562,
+  "lon": -90.522745185369,
+  "source": "census",
+  "match": "116 REBEL DR, PARK HILLS, MO, 63601"
+ },
+ "central-springfield": {
+  "lat": 37.17062,
+  "lon": -93.221531,
+  "source": "nces",
+  "match": "SPRINGFIELD CATHOLIC HIGH SCHOOL, SPRINGFIELD",
+  "score": 5.0
+ },
+ "central-st-joseph": {
+  "lat": 39.765856245111,
+  "lon": -94.828358406278,
+  "source": "census",
+  "match": "2602 EDMOND ST, SAINT JOSEPH, MO, 64501"
+ },
+ "centralia": {
+  "lat": 39.201114512346,
+  "lon": -92.13420560511,
+  "source": "census",
+  "match": "849 S JEFFERSON ST, CENTRALIA, MO, 65240"
+ },
+ "chadwick": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "chaffee": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (ST AMBROSE SCHOOL, CHAFFEE)"
+ },
+ "chaminade-college-prep": {
+  "lat": 38.650410583127,
+  "lon": -90.405478461012,
+  "source": "census",
+  "match": "425 S LINDBERGH BLVD, FRONTENAC, MO, 63131"
+ },
+ "chamois": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "charleston": {
+  "lat": 36.914698031495,
+  "lon": -89.337464533712,
+  "source": "census",
+  "match": "606 S THORN ST, CHARLESTON, MO, 63834"
+ },
+ "chilhowee": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "chillicothe": {
+  "lat": 39.7966,
+  "lon": -93.5509,
+  "source": "zip_center",
+  "note": "weak match only (BISHOP HOGAN MEMORIAL SCHOOL, CHILLICOTHE)"
+ },
+ "christian-brothers-college": {
+  "lat": 38.639509317326,
+  "lon": -90.459454952312,
+  "source": "census",
+  "match": "1850 DE LA SALLE DR, SAINT LOUIS, MO, 63141"
+ },
+ "christian-fellowship-sr": {
+  "lat": 38.954460000000005,
+  "lon": -92.402981,
+  "source": "nces",
+  "match": "CHRISTIAN FELLOWSHIP SCHOOL, COLUMBIA",
+  "score": 6.0
+ },
+ "clark-county": {
+  "lat": 40.420580895423,
+  "lon": -91.728441142275,
+  "source": "census",
+  "match": "680 W MAIN ST, KAHOKA, MO, 63445"
+ },
+ "clarkton": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "clayton": {
+  "lat": 38.644484,
+  "lon": -90.306043,
+  "source": "nces",
+  "match": "THE ST MICHAEL SCHOOL OF CLAYTON, SAINT LOUIS",
+  "score": 4.5
+ },
+ "clearwater": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "clever": {
+  "lat": 37.030270744626,
+  "lon": -93.473214738847,
+  "source": "census",
+  "match": "103 S PUBLIC AVE, CLEVER, MO, 65631"
+ },
+ "climax-springs": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "clinton": {
+  "lat": 38.358459804406,
+  "lon": -93.774441425824,
+  "source": "census",
+  "match": "1106 S 2ND ST, CLINTON, MO, 64735"
+ },
+ "clopton": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "cole-camp": {
+  "lat": 38.456730787794,
+  "lon": -93.209177632927,
+  "source": "census",
+  "match": "500 S KEENEY ST, COLE CAMP, MO, 65325"
+ },
+ "collegiate-school-of-med-bio-science": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "columbia-independent": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "community": {
+  "lat": 38.644896,
+  "lon": -90.36278,
+  "source": "nces",
+  "match": "COMMUNITY SCHOOL, SAINT LOUIS",
+  "score": 6.0,
+  "note": "close call vs CHRIST COMMUNITY LUTHERAN SCHOOL (KIRKWOOD)"
+ },
+ "concordia": {
+  "lat": 38.987489000000004,
+  "lon": -93.56563,
+  "source": "nces",
+  "match": "ST PAUL LUTHERAN HIGH SCHOOL, CONCORDIA",
+  "score": 2.0
+ },
+ "confluence-prep-academy-charter": {
+  "lat": 38.6306890947,
+  "lon": -90.201542948279,
+  "source": "census",
+  "match": "310 N 15TH ST, SAINT LOUIS, MO, 63103"
+ },
+ "conway": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "cooter": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "cor-jesu-academy": {
+  "lat": 38.54652,
+  "lon": -90.343771,
+  "source": "nces",
+  "match": "COR JESU ACADEMY, SAINT LOUIS",
+  "score": 6.0
+ },
+ "couch": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "crane": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "crest-ridge": {
+  "lat": 38.750149794103,
+  "lon": -93.840080406377,
+  "source": "census",
+  "match": "92 SW STATE HWY 58, CENTERVIEW, MO, 64019"
+ },
+ "cristo-rey": {
+  "lat": 39.06718,
+  "lon": -94.58887800000001,
+  "source": "nces",
+  "match": "CRISTO REY KANSAS CITY, KANSAS CITY",
+  "score": 5.0
+ },
+ "crocker": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "crossroads-college-preparatory": {
+  "lat": 38.652930000000005,
+  "lon": -90.283991,
+  "source": "nces",
+  "match": "CROSSROADS COLLEGE PREPARATORY SCHOOL, SAINT LOUIS",
+  "score": 6.0
+ },
+ "crossroads-prep-charter": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "crystal-city": {
+  "lat": 38.230783687113,
+  "lon": -90.378389593545,
+  "source": "census",
+  "match": "1100 MISSISSIPPI AVE, CRYSTAL CITY, MO, 63019"
+ },
+ "cuba": {
+  "lat": 38.0926,
+  "lon": -91.4081,
+  "source": "zip_center",
+  "note": "weak match only (HOLY CROSS SCHOOL, CUBA)"
+ },
+ "dadeville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "de-smet-jesuit": {
+  "lat": 38.66036027725,
+  "lon": -90.443357485041,
+  "source": "census",
+  "match": "233 N NEW BALLAS RD, CREVE COEUR, MO, 63141"
+ },
+ "dekalb": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "delasalle-charter-kc": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "delta": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "delta-deering": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "desoto": {
+  "lat": 38.135631344885,
+  "lon": -90.575387885601,
+  "source": "census",
+  "match": "815 AMVETS DR, DE SOTO, MO, 63020"
+ },
+ "dexter": {
+  "lat": 36.789012708208,
+  "lon": -89.975415513219,
+  "source": "census",
+  "match": "1101 W GRANT ST, DEXTER, MO, 63841"
+ },
+ "diamond": {
+  "lat": 36.992042741489,
+  "lon": -94.314902253035,
+  "source": "census",
+  "match": "401 S MAIN ST, DIAMOND, MO, 64840"
+ },
+ "dixon": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "doniphan": {
+  "lat": 36.6216849108,
+  "lon": -90.818390759671,
+  "source": "census",
+  "match": "5 BALL PARK RD, DONIPHAN, MO, 63935"
+ },
+ "dora": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "drexel": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "duchesne": {
+  "lat": 38.797831724506,
+  "lon": -90.50168787098,
+  "source": "census",
+  "match": "2550 ELM ST, SAINT CHARLES, MO, 63301"
+ },
+ "east-buchanan": {
+  "lat": 39.609072495044,
+  "lon": -94.595524436568,
+  "source": "census",
+  "match": "100 SMITH ST, GOWER, MO, 64454"
+ },
+ "east-carter": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "east-kansas-city": {
+  "lat": 39.089050223928,
+  "lon": -94.520001634009,
+  "source": "census",
+  "match": "1924 VAN BRUNT BLVD, KANSAS CITY, MO, 64127"
+ },
+ "east-newton": {
+  "lat": 36.877506894543,
+  "lon": -94.230468569742,
+  "source": "census",
+  "match": "22876 STATE HWY 86, GRANBY, MO, 64844"
+ },
+ "east-prairie": {
+  "lat": 36.777229720321,
+  "lon": -89.379945989328,
+  "source": "census",
+  "match": "210 E WASHINGTON ST, EAST PRAIRIE, MO, 63845"
+ },
+ "el-dorado-springs": {
+  "lat": 37.868622735885,
+  "lon": -94.019261272605,
+  "source": "census",
+  "match": "901 S GRAND AVE, EL DORADO SPRINGS, MO, 64744"
+ },
+ "eldon": {
+  "lat": 38.350056912008,
+  "lon": -92.58221762772,
+  "source": "census",
+  "match": "101 S PINE ST, ELDON, MO, 65026"
+ },
+ "ellington": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "elsberry": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "eminence": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "eugene": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (OUR LADY OF THE SNOWS SCHOOL, EUGENE)"
+ },
+ "eureka": {
+  "lat": 38.5128,
+  "lon": -90.6306,
+  "source": "zip_center",
+  "note": "weak match only (MOST SACRED HEART SCHOOL, EUREKA)"
+ },
+ "everton": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "ewing-marion-kauffman": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "excelsior-springs": {
+  "lat": 39.348959325138,
+  "lon": -94.244505268983,
+  "source": "census",
+  "match": "612 TIGER DR, EXCELSIOR SPRINGS, MO, 64024"
+ },
+ "exeter": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "fair-grove": {
+  "lat": 37.384720593905,
+  "lon": -93.151247905274,
+  "source": "census",
+  "match": "40 N MAIN ST, FAIR GROVE, MO, 65648"
+ },
+ "fair-play": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "faith-christian-academy": {
+  "lat": 39.312628000000004,
+  "lon": -94.631134,
+  "source": "nces",
+  "match": "FAITH CHRISTIAN ACADEMY, KANSAS CITY",
+  "score": 6.0
+ },
+ "farmington": {
+  "lat": 37.780829500905,
+  "lon": -90.43619127699,
+  "source": "census",
+  "match": "1 BLACK KNIGHT DR, FARMINGTON, MO, 63640"
+ },
+ "father-tolton": {
+  "lat": 38.891112638173,
+  "lon": -92.287373685618,
+  "source": "census",
+  "match": "3351 E GANS RD, COLUMBIA, MO, 65201"
+ },
+ "father-tolton-regional-catholic": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "fatima": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "fayette": {
+  "lat": 39.139632147113,
+  "lon": -92.689131449411,
+  "source": "census",
+  "match": "510 S CLEVELAND AVE, FAYETTE, MO, 65248"
+ },
+ "festus": {
+  "lat": 38.223977916777,
+  "lon": -90.414081187738,
+  "source": "census",
+  "match": "501 WESTWIND DR, FESTUS, MO, 63028"
+ },
+ "fordland": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (WEBSTER CO PAROCHIAL #6, FORDLAND)"
+ },
+ "forsyth": {
+  "lat": 36.695379102146,
+  "lon": -93.116539003337,
+  "source": "census",
+  "match": "178 PANTHER ST, FORSYTH, MO, 65653"
+ },
+ "fort-osage": {
+  "lat": 39.136799261849,
+  "lon": -94.280554878054,
+  "source": "census",
+  "match": "25102 US HWY 24, INDEPENDENCE, MO, 64056"
+ },
+ "fox": {
+  "lat": 38.448346653789,
+  "lon": -90.369738968236,
+  "source": "census",
+  "match": "751 JEFFCO BLVD, ARNOLD, MO, 63010"
+ },
+ "francis-howell": {
+  "lat": 38.701177315761,
+  "lon": -90.716843388913,
+  "source": "census",
+  "match": "7001 S HWY 94, SAINT CHARLES, MO, 63304"
+ },
+ "francis-howell-central": {
+  "lat": 38.7378,
+  "lon": -90.6234,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "francis-howell-north": {
+  "lat": 38.762425099722,
+  "lon": -90.558166700046,
+  "source": "census",
+  "match": "2549 HACKMANN RD, SAINT CHARLES, MO, 63303"
+ },
+ "fredericktown": {
+  "lat": 37.566266471423,
+  "lon": -90.271938143489,
+  "source": "census",
+  "match": "805 STATE HWY 72, FREDERICKTOWN, MO, 63645"
+ },
+ "frontier-school-of-excellence-charter": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "frontier-stem": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "ft-zumwalt-east": {
+  "lat": 38.788492699202,
+  "lon": -90.583903506668,
+  "source": "census",
+  "match": "600 FIRST EXECUTIVE AVE, SAINT PETERS, MO, 63376"
+ },
+ "ft-zumwalt-north": {
+  "lat": 38.821400629901,
+  "lon": -90.672166850161,
+  "source": "census",
+  "match": "1230 TOM GINNEVER AVE, O FALLON, MO, 63366"
+ },
+ "ft-zumwalt-south": {
+  "lat": 38.787742586569,
+  "lon": -90.669316783017,
+  "source": "census",
+  "match": "8050 MEXICO RD, SAINT PETERS, MO, 63376"
+ },
+ "ft-zumwalt-west": {
+  "lat": 38.788927640912,
+  "lon": -90.728468597644,
+  "source": "census",
+  "match": "1251 TURTLE CREEK DR, O FALLON, MO, 63366"
+ },
+ "fulton": {
+  "lat": 38.873240684753,
+  "lon": -91.943636435267,
+  "source": "census",
+  "match": "1 HORNET DR, FULTON, MO, 65251"
+ },
+ "gainesville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "galena": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "gallatin": {
+  "lat": 39.910438181719,
+  "lon": -93.970814105143,
+  "source": "census",
+  "match": "602 OLIVE ST, GALLATIN, MO, 64640"
+ },
+ "gateway": {
+  "lat": 38.620800173023,
+  "lon": -90.268908521165,
+  "source": "census",
+  "match": "5101 MCREE AVE, SAINT LOUIS, MO, 63110"
+ },
+ "gateway-science-charter": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "gideon": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "gilman-city": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "glasgow": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (ST MARY SCHOOL, GLASGOW)"
+ },
+ "glendale": {
+  "lat": 37.162563001567,
+  "lon": -93.226461908654,
+  "source": "census",
+  "match": "2727 S INGRAM MILL RD, SPRINGFIELD, MO, 65804"
+ },
+ "gloria-deo-academy": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "golden-city": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "grain-valley": {
+  "lat": 39.010462201374,
+  "lon": -94.204393575859,
+  "source": "census",
+  "match": "551 SW EAGLES PKWY, GRAIN VALLEY, MO, 64029"
+ },
+ "grandview": {
+  "lat": 38.886468570617,
+  "lon": -94.514967935213,
+  "source": "census",
+  "match": "2300 HIGH GROVE RD, GRANDVIEW, MO, 64030"
+ },
+ "grandview-hillsboro": {
+  "lat": 38.216084302835,
+  "lon": -90.661782668121,
+  "source": "census",
+  "match": "11470 STATE HWY C, HILLSBORO, MO, 63050"
+ },
+ "green-city": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "green-ridge": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "greenfield": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "greenville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "greenwood": {
+  "lat": 37.202372000000004,
+  "lon": -93.27952400000001,
+  "source": "nces",
+  "match": "GREENWOOD LABORATORY SCHOOL, SPRINGFIELD",
+  "score": 5.5
+ },
+ "grundy-county": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "guadalupe-centers-charter": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "hale": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "halfway": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "hallsville": {
+  "lat": 39.1054,
+  "lon": -92.2239,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "hancock": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "hannibal": {
+  "lat": 39.72125737479,
+  "lon": -91.391886212328,
+  "source": "census",
+  "match": "4500 MCMASTERS AVE, HANNIBAL, MO, 63401"
+ },
+ "hardin-central": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "harrisburg": {
+  "lat": 39.135614520711,
+  "lon": -92.462416149069,
+  "source": "census",
+  "match": "801 S HARRIS ST, HARRISBURG, MO, 65256"
+ },
+ "harrisonville": {
+  "lat": 38.657079408016,
+  "lon": -94.336094388931,
+  "source": "census",
+  "match": "1504 E ELM ST, HARRISONVILLE, MO, 64701"
+ },
+ "hartville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "hayti": {
+  "lat": 36.23838544528,
+  "lon": -89.747894136268,
+  "source": "census",
+  "match": "500 N 4TH ST, HAYTI, MO, 63851"
+ },
+ "hazelwood-central": {
+  "lat": 38.831328130509,
+  "lon": -90.31330493278,
+  "source": "census",
+  "match": "15875 NEW HALLS FERRY RD, FLORISSANT, MO, 63031"
+ },
+ "hazelwood-east": {
+  "lat": 38.8045,
+  "lon": -90.1783,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "hazelwood-west": {
+  "lat": 38.784736351922,
+  "lon": -90.379856479159,
+  "source": "census",
+  "match": "1 WILDCAT LN, HAZELWOOD, MO, 63042"
+ },
+ "helias-catholic": {
+  "lat": 38.568204591721,
+  "lon": -92.192558001191,
+  "source": "census",
+  "match": "1305 SWIFTS HWY, JEFFERSON CITY, MO, 65109"
+ },
+ "herculaneum": {
+  "lat": 38.267582688077,
+  "lon": -90.380257004652,
+  "source": "census",
+  "match": "1 BLACKCAT DR, HERCULANEUM, MO, 63048"
+ },
+ "hermann": {
+  "lat": 38.5876,
+  "lon": -91.4991,
+  "source": "zip_center",
+  "note": "weak match only (ST GEORGE CATHOLIC SCHOOL, HERMANN)"
+ },
+ "hermitage": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "hickman": {
+  "lat": 38.963097076566,
+  "lon": -92.333804309311,
+  "source": "census",
+  "match": "1104 N PROVIDENCE RD, COLUMBIA, MO, 65203"
+ },
+ "higbee": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "highland": {
+  "lat": 40.0867,
+  "lon": -91.8157,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "hillcrest": {
+  "lat": 37.257564606243,
+  "lon": -93.296901890715,
+  "source": "census",
+  "match": "3319 N GRANT AVE, SPRINGFIELD, MO, 65803"
+ },
+ "hillsboro": {
+  "lat": 38.238382030283,
+  "lon": -90.563477091,
+  "source": "census",
+  "match": "123 LEON HALL PKWY, HILLSBORO, MO, 63050"
+ },
+ "hogan-prep-academy-charter": {
+  "lat": 39.011505347603,
+  "lon": -94.571685132331,
+  "source": "census",
+  "match": "1331 E MEYER BLVD, KANSAS CITY, MO, 64131"
+ },
+ "holcomb": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "holden": {
+  "lat": 38.703484514281,
+  "lon": -93.990525415395,
+  "source": "census",
+  "match": "1901 S MAIN ST, HOLDEN, MO, 64040"
+ },
+ "hollister": {
+  "lat": 36.621524597444,
+  "lon": -93.190504146668,
+  "source": "census",
+  "match": "2112 STATE HWY BB, HOLLISTER, MO, 65672"
+ },
+ "holt": {
+  "lat": 38.802,
+  "lon": -90.8534,
+  "source": "zip_center",
+  "note": "weak match only (NORTHERN HILLS CHRISTIAN ACADEMY, HOLT)"
+ },
+ "houston": {
+  "lat": 37.329420725082,
+  "lon": -91.957594634909,
+  "source": "census",
+  "match": "206 W SPRUCE ST, HOUSTON, MO, 65483"
+ },
+ "humansville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "hume": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "hurley": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "iberia": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "incarnate-word-academy": {
+  "lat": 38.699108,
+  "lon": -90.312231,
+  "source": "nces",
+  "match": "INCARNATE WORD ACADEMY, SAINT LOUIS",
+  "score": 6.0
+ },
+ "jackson": {
+  "lat": 37.379715547501,
+  "lon": -89.669461411559,
+  "source": "census",
+  "match": "315 S MISSOURI ST, JACKSON, MO, 63755"
+ },
+ "jamestown": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "jasper": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "jefferson-city": {
+  "lat": 38.562396933605,
+  "lon": -92.177241404092,
+  "source": "census",
+  "match": "609 UNION ST, JEFFERSON CITY, MO, 65101"
+ },
+ "jefferson-conception": {
+  "lat": 38.54056,
+  "lon": -90.395211,
+  "source": "nces",
+  "match": "THOMAS JEFFERSON SCHOOL, SAINT LOUIS",
+  "score": 2.5,
+  "note": "close call vs THOMAS JEFFERSON INDEPENDENT DAY SCHOOL (JOPLIN)"
+ },
+ "jefferson-festus": {
+  "lat": 38.201010000000004,
+  "lon": -90.393111,
+  "source": "nces",
+  "match": "ST PIUS X CATHOLIC HIGH SCHOOL, FESTUS",
+  "score": 5.0
+ },
+ "jennings": {
+  "lat": 38.727917804908,
+  "lon": -90.256479941587,
+  "source": "census",
+  "match": "8850 COZENS AVE, JENNINGS, MO, 63136"
+ },
+ "john-burroughs": {
+  "lat": 38.644800386773,
+  "lon": -90.366855830651,
+  "source": "census",
+  "match": "755 S PRICE RD, SAINT LOUIS, MO, 63124"
+ },
+ "joplin": {
+  "lat": 37.09089135372,
+  "lon": -94.476918842974,
+  "source": "census",
+  "match": "101 N RANGE LINE RD, JOPLIN, MO, 64801"
+ },
+ "kearney": {
+  "lat": 39.353260444433,
+  "lon": -94.352386310674,
+  "source": "census",
+  "match": "715 E 19TH ST, KEARNEY, MO, 64060"
+ },
+ "kelly": {
+  "lat": 37.0424444427,
+  "lon": -89.470203629675,
+  "source": "census",
+  "match": "4035 STATE HWY 77, BENTON, MO, 63736"
+ },
+ "kennett": {
+  "lat": 36.238866789996,
+  "lon": -90.07042132733,
+  "source": "census",
+  "match": "1400 W WASHINGTON ST, KENNETT, MO, 63857"
+ },
+ "keytesville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "kickapoo": {
+  "lat": 37.147397244882,
+  "lon": -93.291272186155,
+  "source": "census",
+  "match": "3710 S JEFFERSON AVE, SPRINGFIELD, MO, 65807"
+ },
+ "king-city": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "kingston": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "kingsville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "kipp-kc-legacy": {
+  "lat": 39.090842029485,
+  "lon": -94.551210760494,
+  "source": "census",
+  "match": "2700 E 18TH ST, KANSAS CITY, MO, 64127"
+ },
+ "kipp-st-louis-sr": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "kirksville": {
+  "lat": 40.185149226534,
+  "lon": -92.567382961782,
+  "source": "census",
+  "match": "1300 S COTTAGE GROVE AVE, KIRKSVILLE, MO, 63501"
+ },
+ "kirkwood": {
+  "lat": 38.589129198876,
+  "lon": -90.421508089915,
+  "source": "census",
+  "match": "801 W ESSEX AVE, KIRKWOOD, MO, 63122"
+ },
+ "knob-noster": {
+  "lat": 38.761785919322,
+  "lon": -93.561330090549,
+  "source": "census",
+  "match": "504 S WASHINGTON AVE, KNOB NOSTER, MO, 65336"
+ },
+ "knox-county": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "koshkonong": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "la-monte": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (SHOW-ME CHRISTIAN SCHOOL, LA MONTE)"
+ },
+ "la-plata": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "ladue-horton-watkins": {
+  "lat": 38.639680982461,
+  "lon": -90.395912591627,
+  "source": "census",
+  "match": "1201 WARSON RD, SAINT LOUIS, MO, 63124"
+ },
+ "lafayette-county": {
+  "lat": 39.064493721458,
+  "lon": -93.728978058872,
+  "source": "census",
+  "match": "807A W 31ST ST, HIGGINSVILLE, MO, 64037"
+ },
+ "lafayette-st-joseph": {
+  "lat": 38.775222,
+  "lon": -90.80260200000001,
+  "source": "nces",
+  "match": "LAFAYETTE ACADEMY, LAKE SAINT LOUIS",
+  "score": 2.5
+ },
+ "lafayette-wildwood": {
+  "lat": 38.596886253509,
+  "lon": -90.63877889173,
+  "source": "census",
+  "match": "17050 CLAYTON RD, WILDWOOD, MO, 63011"
+ },
+ "lakeland": {
+  "lat": 37.205890000000004,
+  "lon": -93.295241,
+  "source": "nces",
+  "match": "LAKELAND REGIONAL SCHOOL, SPRINGFIELD",
+  "score": 5.5
+ },
+ "lamar": {
+  "lat": 37.499490394444,
+  "lon": -94.277559660657,
+  "source": "census",
+  "match": "202 W 7TH ST, LAMAR, MO, 64759"
+ },
+ "laquey": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "lathrop": {
+  "lat": 39.5177,
+  "lon": -94.3093,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "lawson": {
+  "lat": 39.440269051286,
+  "lon": -94.200284481096,
+  "source": "census",
+  "match": "600 BOB GILL RD, LAWSON, MO, 64062"
+ },
+ "lebanon": {
+  "lat": 37.691575786412,
+  "lon": -92.677630330933,
+  "source": "census",
+  "match": "777 BRICE ST, LEBANON, MO, 65536"
+ },
+ "lees-summit": {
+  "lat": 38.903178342139,
+  "lon": -94.366873851784,
+  "source": "census",
+  "match": "400 SE BLUE PKWY, LEES SUMMIT, MO, 64063"
+ },
+ "lees-summit-north": {
+  "lat": 38.928816093416,
+  "lon": -94.379549478899,
+  "source": "census",
+  "match": "901 NE DOUGLAS ST, LEES SUMMIT, MO, 64086"
+ },
+ "lees-summit-west": {
+  "lat": 38.87250448298,
+  "lon": -94.397602716245,
+  "source": "census",
+  "match": "2600 SW WARD RD, LEES SUMMIT, MO, 64082"
+ },
+ "leeton": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "leopold": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "lesterville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "lexington": {
+  "lat": 39.174968389068,
+  "lon": -93.866699760935,
+  "source": "census",
+  "match": "2309 AULL LN, LEXINGTON, MO, 64067"
+ },
+ "liberal": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "liberty": {
+  "lat": 39.241652968516,
+  "lon": -94.448973997228,
+  "source": "census",
+  "match": "200 W BLUE JAY DR, LIBERTY, MO, 64068"
+ },
+ "liberty-mountain-view": {
+  "lat": 36.991295641485,
+  "lon": -91.701052208113,
+  "source": "census",
+  "match": "502 S ELM ST, MOUNTAIN VIEW, MO, 65548"
+ },
+ "liberty-north": {
+  "lat": 39.285737363242,
+  "lon": -94.429877509586,
+  "source": "census",
+  "match": "1000 NE 104TH ST, LIBERTY, MO, 64068"
+ },
+ "liberty-wentzville": {
+  "lat": 38.759246388455,
+  "lon": -90.784724388309,
+  "source": "census",
+  "match": "2275 SOMMERS RD, LAKE ST LOUIS, MO, 63367"
+ },
+ "licking": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "lift-for-life-academy-charter": {
+  "lat": 38.608705508601,
+  "lon": -90.199824701266,
+  "source": "census",
+  "match": "1731 S BROADWAY, SAINT LOUIS, MO, 63104"
+ },
+ "lincoln": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "lincoln-college-prep": {
+  "lat": 39.086883453587,
+  "lon": -94.561141668994,
+  "source": "census",
+  "match": "2111 WOODLAND AVE, KANSAS CITY, MO, 64108"
+ },
+ "lindbergh": {
+  "lat": 38.528017958937,
+  "lon": -90.374415195415,
+  "source": "census",
+  "match": "5000 S LINDBERGH BLVD, SAINT LOUIS, MO, 63126"
+ },
+ "linn": {
+  "lat": 38.475512512603,
+  "lon": -91.837109456258,
+  "source": "census",
+  "match": "1212 E MAIN ST, LINN, MO, 65051"
+ },
+ "linn-county": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "lockwood": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (IMMANUEL LUTHERAN SCHOOL, LOCKWOOD)"
+ },
+ "logan-rogersville": {
+  "lat": 37.131,
+  "lon": -93.0964,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "lone-jack": {
+  "lat": 38.866079080071,
+  "lon": -94.173421753352,
+  "source": "census",
+  "match": "313 S BYNUM RD, LONE JACK, MO, 64070"
+ },
+ "louisiana": {
+  "lat": 39.432780353555,
+  "lon": -91.07129669176,
+  "source": "census",
+  "match": "3321 GEORGIA ST, LOUISIANA, MO, 63353"
+ },
+ "lutheran-kansas-city": {
+  "lat": 38.902939,
+  "lon": -94.592051,
+  "source": "nces",
+  "match": "LUTHERAN HIGH SCHOOL OF KANSAS CITY, KANSAS CITY",
+  "score": 12.5
+ },
+ "lutheran-north": {
+  "lat": 38.715932871909,
+  "lon": -90.282357431987,
+  "source": "census",
+  "match": "5401 LUCAS & HUNT RD, SAINT LOUIS, MO, 63121"
+ },
+ "lutheran-south": {
+  "lat": 38.547223343346,
+  "lon": -90.332894212609,
+  "source": "census",
+  "match": "9515 TESSON FERRY RD, SAINT LOUIS, MO, 63123"
+ },
+ "lutheran-st-charles": {
+  "lat": 38.791167,
+  "lon": -90.591282,
+  "source": "nces",
+  "match": "LUTHERAN HIGH SCHOOL OF ST CHARLES COUNTY, SAINT PETERS",
+  "score": 8.0
+ },
+ "lutie": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "macks-creek": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "macon": {
+  "lat": 39.745581773121,
+  "lon": -92.465369223871,
+  "source": "census",
+  "match": "702 N MISSOURI ST, MACON, MO, 63552"
+ },
+ "macon-county": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "madison": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "malden": {
+  "lat": 36.567459004153,
+  "lon": -89.973016693506,
+  "source": "census",
+  "match": "505 BURKHART ST, MALDEN, MO, 63863"
+ },
+ "mansfield": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "maplewood-richmond-hts": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "marceline": {
+  "lat": 39.715181746682,
+  "lon": -92.945228506358,
+  "source": "census",
+  "match": "314 E SANTA FE AVE, MARCELINE, MO, 64658"
+ },
+ "marion-c-early": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "marion-county": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "marionville": {
+  "lat": 37.016456858158,
+  "lon": -93.628181270841,
+  "source": "census",
+  "match": "17725 STATE HWY 14, MARIONVILLE, MO, 65705"
+ },
+ "mark-twain": {
+  "lat": 39.5154,
+  "lon": -91.5398,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "marquand-zion": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "marquette": {
+  "lat": 38.623421136481,
+  "lon": -90.581072921453,
+  "source": "census",
+  "match": "2351 CLARKSON RD, CHESTERFIELD, MO, 63017"
+ },
+ "marshall": {
+  "lat": 39.113460415926,
+  "lon": -93.208774287956,
+  "source": "census",
+  "match": "805 S MIAMI AVE, MARSHALL, MO, 65340"
+ },
+ "marshfield": {
+  "lat": 37.337198285907,
+  "lon": -92.902784179974,
+  "source": "census",
+  "match": "370 STATE HWY DD, MARSHFIELD, MO, 65706"
+ },
+ "maryville": {
+  "lat": 40.33156185977,
+  "lon": -94.88337749702,
+  "source": "census",
+  "match": "1503 S MUNN AVE, MARYVILLE, MO, 64468"
+ },
+ "maysville": {
+  "lat": 39.889599287234,
+  "lon": -94.364297365692,
+  "source": "census",
+  "match": "601 W MAIN ST, MAYSVILLE, MO, 64469"
+ },
+ "mcauley-catholic": {
+  "lat": 37.08129,
+  "lon": -94.517171,
+  "source": "nces",
+  "match": "MCAULEY CATHOLIC HIGH SCHOOL, JOPLIN",
+  "score": 9.0
+ },
+ "mccluer": {
+  "lat": 38.771747602932,
+  "lon": -90.315858518839,
+  "source": "census",
+  "match": "1896 S NEW FLORISSANT RD, FLORISSANT, MO, 63031"
+ },
+ "mccluer-north": {
+  "lat": 38.789957463759,
+  "lon": -90.30155183752,
+  "source": "census",
+  "match": "705 WATERFORD DR, FLORISSANT, MO, 63033"
+ },
+ "mcdonald-county": {
+  "lat": 36.6506,
+  "lon": -94.4436,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "mckinley-classical-leadership": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "meadow-heights": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "meadville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "mehlville": {
+  "lat": 38.513576454526,
+  "lon": -90.31558671982,
+  "source": "census",
+  "match": "3200 LEMAY FERRY RD, SAINT LOUIS, MO, 63125"
+ },
+ "mercer": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (POVERTY RIDGE AMISH SCHOOL, MERCER)"
+ },
+ "metro": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "mexico": {
+  "lat": 39.177145500678,
+  "lon": -91.890044115715,
+  "source": "census",
+  "match": "639 N WADE ST, MEXICO, MO, 65265"
+ },
+ "miami-amoret": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "micds": {
+  "lat": 38.655015602321,
+  "lon": -90.395465661626,
+  "source": "census",
+  "match": "101 N WARSON RD, SAINT LOUIS, MO, 63124"
+ },
+ "mid-buchanan": {
+  "lat": 39.631955016257,
+  "lon": -94.812181133335,
+  "source": "census",
+  "match": "3221 SE STATE RTE H, FAUCETT, MO, 64448"
+ },
+ "midway": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "milan": {
+  "lat": 40.199983267183,
+  "lon": -93.125450703498,
+  "source": "census",
+  "match": "373 S MARKET ST, MILAN, MO, 63556"
+ },
+ "miller": {
+  "lat": 37.220273785517,
+  "lon": -93.843018828474,
+  "source": "census",
+  "match": "110 W 6TH ST, MILLER, MO, 65707"
+ },
+ "miller-career-academy": {
+  "lat": 38.642890131098,
+  "lon": -90.228928182684,
+  "source": "census",
+  "match": "1000 N GRAND BLVD, SAINT LOUIS, MO, 63106"
+ },
+ "miller-career-academy-with-vashon,-sumner": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "missouri-military-academy": {
+  "lat": 39.171980000000005,
+  "lon": -91.867824,
+  "source": "nces",
+  "match": "MISSOURI MILITARY ACADEMY, MEXICO",
+  "score": 6.0
+ },
+ "moberly": {
+  "lat": 39.395694314434,
+  "lon": -92.422493512967,
+  "source": "census",
+  "match": "1625 GRATZ BROWN ST, MOBERLY, MO, 65270"
+ },
+ "monett": {
+  "lat": 36.929804961808,
+  "lon": -93.905585770815,
+  "source": "census",
+  "match": "1 DAVID SIPPY DR, MONETT, MO, 65708"
+ },
+ "monroe-city": {
+  "lat": 39.6546,
+  "lon": -91.723,
+  "source": "zip_center",
+  "note": "weak match only (HOLY ROSARY SCHOOL, MONROE CITY)"
+ },
+ "montgomery-county": {
+  "lat": 38.945687037561,
+  "lon": -91.478573990641,
+  "source": "census",
+  "match": "394 STATE HWY 19, MONTGOMERY CITY, MO, 63361"
+ },
+ "montrose": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (ST MARY'S SCHOOL, MONTROSE)"
+ },
+ "mound-city": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "mountain-grove": {
+  "lat": 37.132077791541,
+  "lon": -92.263175255453,
+  "source": "census",
+  "match": "420 N MAIN ST, MOUNTAIN GROVE, MO, 65711"
+ },
+ "mt-vernon": {
+  "lat": 37.116326050856,
+  "lon": -93.813505543111,
+  "source": "census",
+  "match": "400 STATE HWY 174, MOUNT VERNON, MO, 65712"
+ },
+ "naylor": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "neelyville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "neosho": {
+  "lat": 36.864934804097,
+  "lon": -94.381091533615,
+  "source": "census",
+  "match": "511 S NEOSHO BLVD, NEOSHO, MO, 64850"
+ },
+ "nerinx-hall": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "nevada": {
+  "lat": 37.843087237344,
+  "lon": -94.366570009229,
+  "source": "census",
+  "match": "800 W HICKORY ST, NEVADA, MO, 64772"
+ },
+ "new-bloomfield": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "new-covenant-academy": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "new-franklin": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "new-haven": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "new-heights-christian": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "new-heights-christian-academy": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "newburg": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "newtown-harris": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "niangua": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "nixa": {
+  "lat": 37.041765607218,
+  "lon": -93.294877906025,
+  "source": "census",
+  "match": "301 S MAIN ST, NIXA, MO, 65714"
+ },
+ "norborne": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "normandy-collaborative": {
+  "lat": 38.682317555275,
+  "lon": -90.298468732852,
+  "source": "census",
+  "match": "6701 SAINT CHARLES ROCK RD, SAINT LOUIS, MO, 63133"
+ },
+ "north-andrew": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "north-callaway": {
+  "lat": 38.9551,
+  "lon": -91.952,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "north-county": {
+  "lat": 38.77633,
+  "lon": -90.324021,
+  "source": "nces",
+  "match": "NORTH COUNTY CHRISTIAN SCHOOL, FLORISSANT",
+  "score": 5.5
+ },
+ "north-harrison": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "north-kansas-city": {
+  "lat": 39.145247384087,
+  "lon": -94.573439390991,
+  "source": "census",
+  "match": "620 E 23RD AVE, KANSAS CITY, MO, 64116"
+ },
+ "north-nodaway": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "north-pemiscot": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "north-platte": {
+  "lat": 39.524756401258,
+  "lon": -94.771801500738,
+  "source": "census",
+  "match": "212 W 6TH ST, DEARBORN, MO, 64439"
+ },
+ "north-point": {
+  "lat": 38.825073554248,
+  "lon": -90.899772711653,
+  "source": "census",
+  "match": "2255 W MEYER RD, WENTZVILLE, MO, 63385"
+ },
+ "north-shelby": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "northeast-cairo": {
+  "lat": 40.208247,
+  "lon": -92.583324,
+  "source": "nces",
+  "match": "NORTHEAST CHRISTIAN HIGH SCHOOL, KIRKSVILLE",
+  "score": 5.5
+ },
+ "northeast-kansas-city": {
+  "lat": 39.10879208913,
+  "lon": -94.525793799447,
+  "source": "census",
+  "match": "415 VAN BRUNT BLVD, KANSAS CITY, MO, 64124"
+ },
+ "northeast-nodaway": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "northeast-vernon-county": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "northland-christian": {
+  "lat": 39.377466,
+  "lon": -94.307081,
+  "source": "nces",
+  "match": "NORTHLAND CHRISTIAN SCHOOL, KEARNEY",
+  "score": 6.0
+ },
+ "northwest-cedar-hill": {
+  "lat": 38.368785828878,
+  "lon": -90.627352963451,
+  "source": "census",
+  "match": "6005 CEDAR HILL RD, CEDAR HILL, MO, 63016"
+ },
+ "northwest-hughesville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "northwestern-mendon": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "norwood": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "notre-dame-cape-girardeau": {
+  "lat": 38.935255,
+  "lon": -94.595555,
+  "source": "nces",
+  "match": "NOTRE DAME DE SION HIGH SCHOOL, KANSAS CITY",
+  "score": 5.0
+ },
+ "notre-dame-de-sion": {
+  "lat": 38.935255,
+  "lon": -94.595555,
+  "source": "nces",
+  "match": "NOTRE DAME DE SION HIGH SCHOOL, KANSAS CITY",
+  "score": 9.0
+ },
+ "notre-dame-st-louis": {
+  "lat": 38.935255,
+  "lon": -94.595555,
+  "source": "nces",
+  "match": "NOTRE DAME DE SION HIGH SCHOOL, KANSAS CITY",
+  "score": 5.0
+ },
+ "novinger": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "oak-grove": {
+  "lat": 39.004416988793,
+  "lon": -94.122055175315,
+  "source": "census",
+  "match": "601 SE 12TH ST, OAK GROVE, MO, 64075"
+ },
+ "oak-park": {
+  "lat": 39.237867794678,
+  "lon": -94.572292850109,
+  "source": "census",
+  "match": "825 NE 79TH TER, KANSAS CITY, MO, 64118"
+ },
+ "oak-ridge": {
+  "lat": 37.20684,
+  "lon": -92.691241,
+  "source": "nces",
+  "match": "OAK RIDGE AMISH SCHOOL, SEYMOUR",
+  "score": 5.5
+ },
+ "oakville": {
+  "lat": 38.472597024285,
+  "lon": -90.319967614567,
+  "source": "census",
+  "match": "5557 MILBURN RD, SAINT LOUIS, MO, 63129"
+ },
+ "odessa": {
+  "lat": 38.989242391999,
+  "lon": -93.956282811355,
+  "source": "census",
+  "match": "713 S 3RD ST, ODESSA, MO, 64076"
+ },
+ "oran": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (GUARDIAN ANGEL SCHOOL, ORAN)"
+ },
+ "orchard-farm": {
+  "lat": 38.836771894365,
+  "lon": -90.474726046564,
+  "source": "census",
+  "match": "2555 HWY B, SAINT CHARLES, MO, 63301"
+ },
+ "orrick": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "osage": {
+  "lat": 38.151361890503,
+  "lon": -92.600356499061,
+  "source": "census",
+  "match": "636 HWY 42, OSAGE BEACH, MO, 65065"
+ },
+ "osborn": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "osceola": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "otterville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "owensville": {
+  "lat": 38.34108131329,
+  "lon": -91.494447420519,
+  "source": "census",
+  "match": "3336 STATE HWY 19, OWENSVILLE, MO, 65066"
+ },
+ "ozark": {
+  "lat": 37.243638000000004,
+  "lon": -91.680017,
+  "source": "nces",
+  "match": "OZARK SCHOOL, SUMMERSVILLE",
+  "score": 6.0,
+  "note": "close call vs OZARK MENNONITE SCHOOL (SEYMOUR)"
+ },
+ "pacific": {
+  "lat": 38.483500040341,
+  "lon": -90.779692315007,
+  "source": "census",
+  "match": "425 INDIAN WARPATH DR, PACIFIC, MO, 63069"
+ },
+ "palmyra": {
+  "lat": 39.785268942292,
+  "lon": -91.523287398134,
+  "source": "census",
+  "match": "1703 S MAIN ST, PALMYRA, MO, 63461"
+ },
+ "paris": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (FAITH WALK ACADEMY, PARIS)"
+ },
+ "park-hill": {
+  "lat": 39.246852845936,
+  "lon": -94.672577195668,
+  "source": "census",
+  "match": "7701 NW BARRY RD, KANSAS CITY, MO, 64153"
+ },
+ "park-hill-south": {
+  "lat": 39.173633650335,
+  "lon": -94.631234583505,
+  "source": "census",
+  "match": "4500 NW RIVER PARK DR W, RIVERSIDE, MO, 64150"
+ },
+ "parkview": {
+  "lat": 37.191352241198,
+  "lon": -93.29530929385,
+  "source": "census",
+  "match": "516 W MEADOWMERE ST, SPRINGFIELD, MO, 65807"
+ },
+ "parkway-central": {
+  "lat": 38.664868047255,
+  "lon": -90.502141808119,
+  "source": "census",
+  "match": "369 N WOODS MILL RD, CHESTERFIELD, MO, 63017"
+ },
+ "parkway-north": {
+  "lat": 38.690940916469,
+  "lon": -90.469602398686,
+  "source": "census",
+  "match": "12860 FEE FEE RD, SAINT LOUIS, MO, 63146"
+ },
+ "parkway-south": {
+  "lat": 38.571325469639,
+  "lon": -90.510861644914,
+  "source": "census",
+  "match": "801 HANNA CT, MANCHESTER, MO, 63021"
+ },
+ "parkway-west": {
+  "lat": 38.62047499148,
+  "lon": -90.535336749071,
+  "source": "census",
+  "match": "14653 CLAYTON RD, BALLWIN, MO, 63011"
+ },
+ "paseo-academy": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "pattonsburg": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "pattonville": {
+  "lat": 38.740044997108,
+  "lon": -90.453852296826,
+  "source": "census",
+  "match": "2497 CREVE COEUR MILL RD, MARYLAND HEIGHTS, MO, 63043"
+ },
+ "pembroke-hill": {
+  "lat": 39.03619914246,
+  "lon": -94.607402482902,
+  "source": "census",
+  "match": "5121 STATE LINE RD, KANSAS CITY, MO, 64112"
+ },
+ "penney": {
+  "lat": 39.752667786888,
+  "lon": -93.998261777975,
+  "source": "census",
+  "match": "903 N DAVIS ST, HAMILTON, MO, 64644"
+ },
+ "perryville": {
+  "lat": 37.720429154305,
+  "lon": -89.85984183246,
+  "source": "census",
+  "match": "326 COLLEGE ST, PERRYVILLE, MO, 63775"
+ },
+ "pierce-city": {
+  "lat": 36.973,
+  "lon": -94.0024,
+  "source": "zip_center",
+  "note": "weak match only (ST MARY'S SCHOOL, PIERCE CITY)"
+ },
+ "pilot-grove": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (ST JOSEPH ELEMENTARY SCHOOL, PILOT GROVE)"
+ },
+ "plato": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "platte-county": {
+  "lat": 39.359909741814,
+  "lon": -94.770252282813,
+  "source": "census",
+  "match": "1501 BRANCH ST, PLATTE CITY, MO, 64079"
+ },
+ "plattsburg": {
+  "lat": 39.561789796192,
+  "lon": -94.456714814574,
+  "source": "census",
+  "match": "800 W FROST ST, PLATTSBURG, MO, 64477"
+ },
+ "pleasant-hill": {
+  "lat": 38.7859,
+  "lon": -94.244,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "pleasant-hope": {
+  "lat": 37.462976214211,
+  "lon": -93.272982363553,
+  "source": "census",
+  "match": "100 W COWDEN ST, PLEASANT HOPE, MO, 65725"
+ },
+ "polo": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "poplar-bluff": {
+  "lat": 36.789012280725,
+  "lon": -90.447395484026,
+  "source": "census",
+  "match": "3209 OAK GROVE RD, POPLAR BLUFF, MO, 63901"
+ },
+ "portageville": {
+  "lat": 36.432730487081,
+  "lon": -89.699254616516,
+  "source": "census",
+  "match": "904 KING AVE, PORTAGEVILLE, MO, 63873"
+ },
+ "potosi": {
+  "lat": 37.935368149736,
+  "lon": -90.790443330036,
+  "source": "census",
+  "match": "1 TROJAN DR, POTOSI, MO, 63664"
+ },
+ "prairie-home": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "princeton": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (ROLLING MEADOW AMISH SCHOOL, PRINCETON)"
+ },
+ "principia": {
+  "lat": 38.626233829948,
+  "lon": -90.46735690347,
+  "source": "census",
+  "match": "13201 CLAYTON RD, SAINT LOUIS, MO, 63131"
+ },
+ "priory": {
+  "lat": 38.643806793378,
+  "lon": -90.481463720335,
+  "source": "census",
+  "match": "500 S MASON RD, SAINT LOUIS, MO, 63141"
+ },
+ "purdy": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "putnam-county": {
+  "lat": 40.467020201731,
+  "lon": -93.006846728429,
+  "source": "census",
+  "match": "803 S 20TH ST, UNIONVILLE, MO, 63565"
+ },
+ "puxico": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "raymore-peculiar": {
+  "lat": 38.75190751036,
+  "lon": -94.459562547256,
+  "source": "census",
+  "match": "20801 S SCHOOL RD, PECULIAR, MO, 64078"
+ },
+ "raytown": {
+  "lat": 39.014126054919,
+  "lon": -94.460511208293,
+  "source": "census",
+  "match": "6019 BLUE RIDGE BLVD, RAYTOWN, MO, 64133"
+ },
+ "raytown-south": {
+  "lat": 38.973428809968,
+  "lon": -94.450991934083,
+  "source": "census",
+  "match": "8211 STERLING AVE, RAYTOWN, MO, 64138"
+ },
+ "reeds-spring": {
+  "lat": 36.723337519135,
+  "lon": -93.382174297643,
+  "source": "census",
+  "match": "20277A STATE HWY 413, REEDS SPRING, MO, 65737"
+ },
+ "republic": {
+  "lat": 37.138155464494,
+  "lon": -93.415785202077,
+  "source": "census",
+  "match": "4370 S REPMO DR, REPUBLIC, MO, 65738"
+ },
+ "rich-hill": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (HARMONY MENNONITE SCHOOL, RICH HILL)"
+ },
+ "richland": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "richland-essex": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "richmond": {
+  "lat": 39.270545014078,
+  "lon": -93.969715482985,
+  "source": "census",
+  "match": "451 E SOUTH ST, RICHMOND, MO, 64085"
+ },
+ "risco": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "ritenour": {
+  "lat": 38.713390827921,
+  "lon": -90.355300340423,
+  "source": "census",
+  "match": "9100 SAINT CHARLES ROCK RD, SAINT LOUIS, MO, 63114"
+ },
+ "riverview-gardens": {
+  "lat": 38.757691272398,
+  "lon": -90.214103456914,
+  "source": "census",
+  "match": "1218 SHEPLEY DR, SAINT LOUIS, MO, 63137"
+ },
+ "rock-bridge": {
+  "lat": 38.902808709641,
+  "lon": -92.335106049259,
+  "source": "census",
+  "match": "4303 S PROVIDENCE RD, COLUMBIA, MO, 65203"
+ },
+ "rock-port": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "rockhurst": {
+  "lat": 38.959838481781,
+  "lon": -94.60804355442,
+  "source": "census",
+  "match": "9301 STATE LINE RD, KANSAS CITY, MO, 64114"
+ },
+ "rockwood-summit": {
+  "lat": 38.5015,
+  "lon": -90.4683,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "rolla": {
+  "lat": 37.949912815341,
+  "lon": -91.767266880692,
+  "source": "census",
+  "match": "900 BULLDOG RUN, ROLLA, MO, 65401"
+ },
+ "roosevelt": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "rosati-kain": {
+  "lat": 38.64197,
+  "lon": -90.253411,
+  "source": "nces",
+  "match": "ROSATI-KAIN HIGH SCHOOL, SAINT LOUIS",
+  "score": 9.0
+ },
+ "ruskin": {
+  "lat": 38.9296,
+  "lon": -94.5009,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "russellville": {
+  "lat": 38.508668980923,
+  "lon": -92.447807778178,
+  "source": "census",
+  "match": "13600 RTE C, RUSSELLVILLE, MO, 65074"
+ },
+ "sacred-heart": {
+  "lat": 36.757713,
+  "lon": -90.400305,
+  "source": "nces",
+  "match": "SACRED HEART SCHOOL, POPLAR BLUFF",
+  "score": 6.0,
+  "note": "close call vs SACRED HEART SCHOOL (TROY)"
+ },
+ "salem": {
+  "lat": 38.792812000000005,
+  "lon": -90.26003,
+  "source": "nces",
+  "match": "SALEM LUTHERAN SCHOOL, BLACK JACK",
+  "score": 5.5,
+  "note": "close call vs SALEM LUTHERAN SCHOOL (AFFTON)"
+ },
+ "salisbury": {
+  "lat": 39.415222237516,
+  "lon": -92.804474857644,
+  "source": "census",
+  "match": "1000 S MAPLE AVE, SALISBURY, MO, 65281"
+ },
+ "santa-fe": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "sarcoxie": {
+  "lat": 37.06932944547,
+  "lon": -94.130826946669,
+  "source": "census",
+  "match": "101 S 17TH ST, SARCOXIE, MO, 64862"
+ },
+ "savannah": {
+  "lat": 39.94473086454,
+  "lon": -94.81553152429,
+  "source": "census",
+  "match": "701 STATE HWY E, SAVANNAH, MO, 64485"
+ },
+ "saxony-lutheran": {
+  "lat": 37.42613,
+  "lon": -89.631811,
+  "source": "nces",
+  "match": "SAXONY LUTHERAN HIGH SCHOOL, JACKSON",
+  "score": 9.0
+ },
+ "school-of-the-ozarks": {
+  "lat": 36.616097,
+  "lon": -93.238141,
+  "source": "nces",
+  "match": "SCHOOL OF THE OZARKS, POINT LOOKOUT",
+  "score": 6.0
+ },
+ "schuyler-county": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "scotland-county": {
+  "lat": 40.4619,
+  "lon": -92.1851,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "scott-city": {
+  "lat": 37.212839978936,
+  "lon": -89.551200243141,
+  "source": "census",
+  "match": "3000 MAIN ST, SCOTT CITY, MO, 63780"
+ },
+ "scott-county-central": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "seckman": {
+  "lat": 38.398494842902,
+  "lon": -90.426673192173,
+  "source": "census",
+  "match": "2800 SECKMAN RD, IMPERIAL, MO, 63052"
+ },
+ "senath-hornersville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "seneca": {
+  "lat": 36.8408,
+  "lon": -94.5781,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "seymour": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (OZARK MENNONITE SCHOOL, SEYMOUR)"
+ },
+ "sheldon": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "sherwood": {
+  "lat": 38.513320047864,
+  "lon": -94.084874885939,
+  "source": "census",
+  "match": "33300 SHERWOOD DR, CREIGHTON, MO, 64739"
+ },
+ "sikeston": {
+  "lat": 36.877949850526,
+  "lon": -89.573087152912,
+  "source": "census",
+  "match": "200 PINE ST, SIKESTON, MO, 63801"
+ },
+ "silex": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "skyline": {
+  "lat": 37.905650081093,
+  "lon": -93.189457650043,
+  "source": "census",
+  "match": "20663 US HWY 65, URBANA, MO, 65767"
+ },
+ "slater": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "sluh": {
+  "lat": 38.628949643801,
+  "lon": -90.26711992365,
+  "source": "census",
+  "match": "4970 OAKLAND AVE, SAINT LOUIS, MO, 63110"
+ },
+ "smith-cotton": {
+  "lat": 38.6961,
+  "lon": -93.2323,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "smithton": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "smithville": {
+  "lat": 39.377006924878,
+  "lon": -94.579459412802,
+  "source": "census",
+  "match": "645 S COMMERCIAL AVE, SMITHVILLE, MO, 64089"
+ },
+ "soldan-international-studies": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "south-callaway": {
+  "lat": 38.6998,
+  "lon": -91.8868,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "south-harrison": {
+  "lat": 40.2601,
+  "lon": -94.0189,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "south-holt": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "south-iron": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "south-nodaway": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "south-pemiscot": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "south-shelby": {
+  "lat": 39.709673679361,
+  "lon": -92.107082198853,
+  "source": "census",
+  "match": "4154 US HWY 36, SHELBINA, MO, 63468"
+ },
+ "southeast": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "southern-boone": {
+  "lat": 38.779104812839,
+  "lon": -92.262465316566,
+  "source": "census",
+  "match": "14520 S CRUMP LN, ASHLAND, MO, 65010"
+ },
+ "southland": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "southwest-livingston-county": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "southwest-washburn": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "sparta": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "spokane": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (FAITH CHRISTIAN SCHOOL, SPOKANE)"
+ },
+ "springfield-catholic": {
+  "lat": 37.169649919196,
+  "lon": -93.223765175829,
+  "source": "census",
+  "match": "2340 S EASTGATE AVE, SPRINGFIELD, MO, 65809"
+ },
+ "st-charles": {
+  "lat": 38.789478589195,
+  "lon": -90.488686716741,
+  "source": "census",
+  "match": "725 N KINGSHIGHWAY ST, SAINT CHARLES, MO, 63301"
+ },
+ "st-charles-west": {
+  "lat": 38.802865385093,
+  "lon": -90.533736421889,
+  "source": "census",
+  "match": "3601 DROSTE RD, SAINT CHARLES, MO, 63301"
+ },
+ "st-clair": {
+  "lat": 38.3299,
+  "lon": -90.9713,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "st-dominic": {
+  "lat": 38.805823712709,
+  "lon": -90.721600370537,
+  "source": "census",
+  "match": "31 ST DOMINIC DR, O FALLON, MO, 63366"
+ },
+ "st-elizabeth": {
+  "lat": 37.13659,
+  "lon": -93.325001,
+  "source": "nces",
+  "match": "ST ELIZABETH ANN SETON SCHOOL, SPRINGFIELD",
+  "score": 5.0
+ },
+ "st-francis-borgia": {
+  "lat": 38.551138310209,
+  "lon": -91.025617007301,
+  "source": "census",
+  "match": "1000 BORGIA DR, WASHINGTON, MO, 63090"
+ },
+ "st-james": {
+  "lat": 37.995452749474,
+  "lon": -91.612894806095,
+  "source": "census",
+  "match": "101 E SCIOTO ST, SAINT JAMES, MO, 65559"
+ },
+ "st-joseph-christian": {
+  "lat": 39.792860000000005,
+  "lon": -94.7702,
+  "source": "nces",
+  "match": "ST JOSEPH CHRISTIAN SCHOOL, SAINT JOSEPH",
+  "score": 6.0
+ },
+ "st-josephs-academy": {
+  "lat": 38.62438,
+  "lon": -90.40879100000001,
+  "source": "nces",
+  "match": "ST JOSEPH'S ACADEMY, SAINT LOUIS",
+  "score": 6.0
+ },
+ "st-marys-south-side": {
+  "lat": 38.57455969723,
+  "lon": -90.249388235213,
+  "source": "census",
+  "match": "4701 S GRAND BLVD, SAINT LOUIS, MO, 63111"
+ },
+ "st-michael-the-archangel": {
+  "lat": 38.9953,
+  "lon": -94.3652,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "st-paul-lutheran-concordia": {
+  "lat": 38.987489000000004,
+  "lon": -93.56563,
+  "source": "nces",
+  "match": "ST PAUL LUTHERAN HIGH SCHOOL, CONCORDIA",
+  "score": 14.0
+ },
+ "st-paul-lutheran-farmington": {
+  "lat": 37.80522,
+  "lon": -90.449211,
+  "source": "nces",
+  "match": "ST PAUL LUTHERAN HIGH SCHOOL, FARMINGTON",
+  "score": 14.0
+ },
+ "st-pius-x-festus": {
+  "lat": 38.201327162148,
+  "lon": -90.394338446713,
+  "source": "census",
+  "match": "1030 SAINT PIUS DR, FESTUS, MO, 63028"
+ },
+ "st-pius-x-kansas-city": {
+  "lat": 39.172031706074,
+  "lon": -94.561251107654,
+  "source": "census",
+  "match": "1500 NE 42ND TER, KANSAS CITY, MO, 64116"
+ },
+ "st-teresas-academy": {
+  "lat": 39.02586,
+  "lon": -94.588971,
+  "source": "nces",
+  "match": "ST TERESA'S ACADEMY, KANSAS CITY",
+  "score": 6.0
+ },
+ "st-vincent": {
+  "lat": 37.723913575973,
+  "lon": -89.874147974482,
+  "source": "census",
+  "match": "210 S WATERS ST, PERRYVILLE, MO, 63775"
+ },
+ "staley": {
+  "lat": 39.286789646008,
+  "lon": -94.540556220281,
+  "source": "census",
+  "match": "2800 NE SHOAL CREEK PKWY, KANSAS CITY, MO, 64156"
+ },
+ "stanberry": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "ste-genevieve": {
+  "lat": 37.981264168994,
+  "lon": -90.051553132,
+  "source": "census",
+  "match": "715 WASHINGTON ST, STE GENEVIEVE, MO, 63670"
+ },
+ "steam-academy": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "steelville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "stewartsville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "stockton": {
+  "lat": 37.7241,
+  "lon": -93.796,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "stoutland": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "stover": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (ST PAUL LUTHERAN SCHOOL, STOVER)"
+ },
+ "strafford": {
+  "lat": 37.270722889915,
+  "lon": -93.119269385846,
+  "source": "census",
+  "match": "211 W MCCABE ST, STRAFFORD, MO, 65757"
+ },
+ "sturgeon": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "sullivan": {
+  "lat": 38.217078422962,
+  "lon": -91.136332429155,
+  "source": "census",
+  "match": "1073 E VINE ST, SULLIVAN, MO, 63080"
+ },
+ "summersville": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (OZARK SCHOOL, SUMMERSVILLE)"
+ },
+ "summit-christian-academy": {
+  "lat": 38.892697177616,
+  "lon": -94.377672067082,
+  "source": "census",
+  "match": "1500 SW JEFFERSON ST, LEES SUMMIT, MO, 64081"
+ },
+ "sumner": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "sweet-springs": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "tarkio": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "tarkio-with-fairfax,-craig": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "thayer": {
+  "lat": 36.523211319716,
+  "lon": -91.541566380635,
+  "source": "census",
+  "match": "401 WALNUT ST, THAYER, MO, 65791"
+ },
+ "thomas-jefferson-independent-day": {
+  "lat": 37.09999,
+  "lon": -94.46999100000001,
+  "source": "nces",
+  "match": "THOMAS JEFFERSON INDEPENDENT DAY SCHOOL, JOPLIN",
+  "score": 6.0
+ },
+ "timberland": {
+  "lat": 38.767045208545,
+  "lon": -90.845361617059,
+  "source": "census",
+  "match": "559 E HWY N, WENTZVILLE, MO, 63385"
+ },
+ "tina-avalon": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "tina-avalon-with-hale,-bosworth": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "tipton": {
+  "lat": 38.650399807272,
+  "lon": -92.776114186525,
+  "source": "census",
+  "match": "334 US HWY 50, TIPTON, MO, 65081"
+ },
+ "trenton": {
+  "lat": 40.081121338526,
+  "lon": -93.600804578539,
+  "source": "census",
+  "match": "1415 OKLAHOMA AVE, TRENTON, MO, 64683"
+ },
+ "tri-county": {
+  "lat": 39.756993,
+  "lon": -92.46496,
+  "source": "nces",
+  "match": "TRI-COUNTY CHRISTIAN SCHOOL, MACON",
+  "score": 5.5
+ },
+ "troy-buchanan": {
+  "lat": 38.977271167588,
+  "lon": -90.956630423461,
+  "source": "census",
+  "match": "1190 OLD CAP AU GRIS RD, TROY, MO, 63379"
+ },
+ "truman": {
+  "lat": 39.060499246403,
+  "lon": -94.414756940537,
+  "source": "census",
+  "match": "3301 S NOLAND RD, INDEPENDENCE, MO, 64055"
+ },
+ "tuscumbia": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "twin-rivers": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "union": {
+  "lat": 38.446761151183,
+  "lon": -91.02636112648,
+  "source": "census",
+  "match": "1217 W MAIN ST, UNION, MO, 63084"
+ },
+ "union-star": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "university-academy-charter": {
+  "lat": 39.003803563244,
+  "lon": -94.579588116946,
+  "source": "census",
+  "match": "6801 HOLMES RD, KANSAS CITY, MO, 64131"
+ },
+ "university-city": {
+  "lat": 38.664239035371,
+  "lon": -90.328474628223,
+  "source": "census",
+  "match": "7401 BALSON AVE, UNIVERSITY CITY, MO, 63130"
+ },
+ "ursuline-academy": {
+  "lat": 38.57705,
+  "lon": -90.38802100000001,
+  "source": "nces",
+  "match": "URSULINE ACADEMY, SAINT LOUIS",
+  "score": 6.0
+ },
+ "valle-catholic": {
+  "lat": 37.979883238371,
+  "lon": -90.047743705644,
+  "source": "census",
+  "match": "40 N 4TH ST, STE GENEVIEVE, MO, 63670"
+ },
+ "valley": {
+  "lat": 37.228027000000004,
+  "lon": -92.753259,
+  "source": "nces",
+  "match": "PLEASANT VALLEY AMISH SCHOOL, SEYMOUR",
+  "score": 5.0
+ },
+ "valley-park": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (SACRED HEART ELEMENTARY SCHOOL, VALLEY PARK)"
+ },
+ "van-buren": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "van-far": {
+  "lat": 39.301033778992,
+  "lon": -91.507842525723,
+  "source": "census",
+  "match": "2200 W US HWY 54, VANDALIA, MO, 63382"
+ },
+ "van-horn": {
+  "lat": 39.096754873639,
+  "lon": -94.464143728031,
+  "source": "census",
+  "match": "1109 S ARLINGTON AVE, INDEPENDENCE, MO, 64053"
+ },
+ "vashon": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "veritas-christian-academy": {
+  "lat": 38.821488197755,
+  "lon": -90.671084144409,
+  "source": "census",
+  "match": "1145 TOM GINNEVER AVE, O FALLON, MO, 63366"
+ },
+ "verona": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "versailles": {
+  "lat": 38.431710439493,
+  "lon": -92.851546989845,
+  "source": "census",
+  "match": "913 W NEWTON ST, VERSAILLES, MO, 65084"
+ },
+ "vianney": {
+  "lat": 38.560974871982,
+  "lon": -90.406997240876,
+  "source": "census",
+  "match": "1311 S KIRKWOOD RD, KIRKWOOD, MO, 63122"
+ },
+ "viburnum": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "vienna": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "weak match only (VISITATION INTER-PARISH SCHOOL, VIENNA)"
+ },
+ "villa-duchesne": {
+  "lat": 38.643563,
+  "lon": -90.416416,
+  "source": "nces",
+  "match": "VILLA DUCHESNE SCHOOL, SAINT LOUIS",
+  "score": 6.0
+ },
+ "visitation-academy": {
+  "lat": 38.6368,
+  "lon": -90.440211,
+  "source": "nces",
+  "match": "VISITATION ACADEMY, SAINT LOUIS",
+  "score": 6.0
+ },
+ "walnut-grove": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "warrensburg": {
+  "lat": 38.741564908937,
+  "lon": -93.711877993283,
+  "source": "census",
+  "match": "1411 S RIDGEVIEW DR, WARRENSBURG, MO, 64093"
+ },
+ "warrenton": {
+  "lat": 38.802677060064,
+  "lon": -91.131951989387,
+  "source": "census",
+  "match": "803 PINCKNEY ST, WARRENTON, MO, 63383"
+ },
+ "warsaw": {
+  "lat": 38.2431,
+  "lon": -93.3819,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "washington": {
+  "lat": 38.548542723308,
+  "lon": -91.007585731791,
+  "source": "census",
+  "match": "600 BLUE JAY DR, WASHINGTON, MO, 63090"
+ },
+ "waynesville": {
+  "lat": 37.812797087318,
+  "lon": -92.210355204018,
+  "source": "census",
+  "match": "200 GW LN, WAYNESVILLE, MO, 65583"
+ },
+ "weaubleau": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "webb-city": {
+  "lat": 37.151743764736,
+  "lon": -94.474272797383,
+  "source": "census",
+  "match": "621 N MADISON AVE, WEBB CITY, MO, 64870"
+ },
+ "webster-groves": {
+  "lat": 38.589296472961,
+  "lon": -90.348863909273,
+  "source": "census",
+  "match": "100 SELMA AVE, SAINT LOUIS, MO, 63119"
+ },
+ "wellington-napoleon": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "wellsville-middletown": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "west-county": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "west-nodaway": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "west-plains": {
+  "lat": 36.734473836257,
+  "lon": -91.844454594906,
+  "source": "census",
+  "match": "602 E OLDEN ST, WEST PLAINS, MO, 65775"
+ },
+ "west-platte": {
+  "lat": 39.417955991577,
+  "lon": -94.900712267029,
+  "source": "census",
+  "match": "935 WASHINGTON ST, WESTON, MO, 64098"
+ },
+ "westminster-christian-academy": {
+  "lat": 38.638871003412,
+  "lon": -90.498760406891,
+  "source": "census",
+  "match": "800 MARYVILLE CENTRE DR, TOWN AND COUNTRY, MO, 63017"
+ },
+ "westran": {
+  "lat": 39.4354,
+  "lon": -92.553,
+  "source": "zip_center",
+  "note": "no NCES match"
+ },
+ "wheatland": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "wheaton": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "whitfield": {
+  "lat": 38.65377,
+  "lon": -90.481711,
+  "source": "nces",
+  "match": "WHITFIELD SCHOOL, SAINT LOUIS",
+  "score": 6.0
+ },
+ "willard": {
+  "lat": 37.299647131718,
+  "lon": -93.41929504957,
+  "source": "census",
+  "match": "515 E JACKSON ST, WILLARD, MO, 65781"
+ },
+ "william-chrisman": {
+  "lat": 39.102952396472,
+  "lon": -94.412681503748,
+  "source": "census",
+  "match": "1223 N NOLAND RD, INDEPENDENCE, MO, 64050"
+ },
+ "willow-springs": {
+  "lat": 36.994781475566,
+  "lon": -91.969745438825,
+  "source": "census",
+  "match": "215 W 4TH ST, WILLOW SPRINGS, MO, 65793"
+ },
+ "windsor": {
+  "lat": 38.540562987068,
+  "lon": -93.525368624503,
+  "source": "census",
+  "match": "210 NORTH ST, WINDSOR, MO, 65360"
+ },
+ "windsor-imperial": {
+  "lat": 38.3634073446,
+  "lon": -90.37510340323,
+  "source": "census",
+  "match": "6208 US HWY 61, IMPERIAL, MO, 63052"
+ },
+ "winfield": {
+  "lat": 38.989978529907,
+  "lon": -90.750075466595,
+  "source": "census",
+  "match": "3920 E STATE HWY 47, WINFIELD, MO, 63389"
+ },
+ "winnetonka": {
+  "lat": 39.180601111635,
+  "lon": -94.509697746194,
+  "source": "census",
+  "match": "5815 NE 48TH ST, KANSAS CITY, MO, 64119"
+ },
+ "winona": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "winston": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "woodland": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "worth-county": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ },
+ "wright-city": {
+  "lat": 38.830692,
+  "lon": -91.02682300000001,
+  "source": "nces",
+  "match": "HIGH ROAD SCHOOL OF WRIGHT CITY, WRIGHT CITY",
+  "score": 10.0
+ },
+ "zalma": {
+  "lat": null,
+  "lon": null,
+  "source": "missing",
+  "note": "no NCES match"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "generated": "2026-12-01T03:10:58Z",
+ "sports": [
+  {
+   "key": "football",
+   "label": "Football",
+   "teams": 302,
+   "seasons": [
+    "2026",
+    "2025",
+    "2024"
+   ],
+   "h2h": true
+  },
+  {
+   "key": "boys_soccer",
+   "label": "Boys Soccer",
+   "teams": 229,
+   "seasons": [
+    "2026",
+    "2025",
+    "2024"
+   ],
+   "h2h": true
+  },
+  {
+   "key": "girls_volleyball",
+   "label": "Girls Volleyball",
+   "teams": 448,
+   "seasons": [
+    "2026",
+    "2025",
+    "2024"
+   ],
+   "h2h": true
+  },
+  {
+   "key": "fall_softball",
+   "label": "Fall Softball",
+   "teams": 314,
+   "seasons": [
+    "2026",
+    "2025",
+    "2024"
+   ],
+   "h2h": true
+  },
+  {
+   "key": "boys_basketball",
+   "label": "Boys Basketball",
+   "teams": 557,
+   "seasons": [
+    "2025-26",
+    "2024-25",
+    "2023-24"
+   ],
+   "h2h": true
+  },
+  {
+   "key": "girls_basketball",
+   "label": "Girls Basketball",
+   "teams": 529,
+   "seasons": [
+    "2025-26",
+    "2024-25",
+    "2023-24"
+   ],
+   "h2h": true
+  },
+  {
+   "key": "baseball",
+   "label": "Baseball",
+   "teams": 459,
+   "seasons": [
+    "2026",
+    "2025",
+    "2024"
+   ],
+   "h2h": true
+  },
+  {
+   "key": "girls_soccer",
+   "label": "Girls Soccer",
+   "teams": 225,
+   "seasons": [
+    "2026"
+   ],
+   "h2h": false
+  },
+  {
+   "key": "spring_softball",
+   "label": "Spring Softball",
+   "teams": 132,
+   "seasons": [
+    "2026"
+   ],
+   "h2h": false
+  }
+ ]
+}

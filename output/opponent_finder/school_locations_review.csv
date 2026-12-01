@@ -1,0 +1,580 @@
+check,slug,school,source,matched_to,lat,lon,note,google_maps
+1 MISSING,academie-lafayette,Academie Lafayette,missing,,,,no NCES match,
+2 ZIP CENTER,adrian,Adrian,zip_center,,38.4125,-94.3683,no NCES match,"https://www.google.com/maps?q=38.4125,-94.3683"
+1 MISSING,advance,Advance,missing,,,,no NCES match,
+,affton,Affton,census,"8309 MACKENZIE RD, SAINT LOUIS, MO, 63123",38.560109852547,-90.321948173428,,"https://www.google.com/maps?q=38.560109852547,-90.321948173428"
+1 MISSING,albany,Albany,missing,,,,no NCES match,
+1 MISSING,alton,Alton,missing,,,,no NCES match,
+1 MISSING,appleton-city,Appleton City,missing,,,,no NCES match,
+1 MISSING,arcadia-valley,Arcadia Valley,missing,,,,no NCES match,
+1 MISSING,archie,Archie,missing,,,,no NCES match,
+,ash-grove,Ash Grove,census,"100 N MAPLE LN, ASH GROVE, MO, 65604",37.313689232287,-93.578239103343,,"https://www.google.com/maps?q=37.313689232287,-93.578239103343"
+1 MISSING,atlanta,Atlanta,missing,,,,no NCES match,
+,aurora,Aurora,census,"305 W PROSPECT ST, AURORA, MO, 65605",36.954872756069,-93.726285716017,,"https://www.google.com/maps?q=36.954872756069,-93.726285716017"
+,ava,Ava,census,"507 VALLEY AVE, AVA, MO, 65608",36.953713320196,-92.657081045929,,"https://www.google.com/maps?q=36.953713320196,-92.657081045929"
+1 MISSING,bakersfield,Bakersfield,missing,,,,no NCES match,
+1 MISSING,ballard,Ballard,missing,,,,no NCES match,
+,barstow,Barstow,nces,"THE BARSTOW SCHOOL, KANSAS CITY",38.918218,-94.60505500000001,,"https://www.google.com/maps?q=38.918218,-94.60505500000001"
+,battle,Battle,census,"7575 E SAINT CHARLES RD, COLUMBIA, MO, 65202",38.968631975026,-92.220991378138,,"https://www.google.com/maps?q=38.968631975026,-92.220991378138"
+,bayless,Bayless with Hancock,census,"4532 WEBER RD, SAINT LOUIS, MO, 63123",38.552206773577,-90.300071251014,,"https://www.google.com/maps?q=38.552206773577,-90.300071251014"
+1 MISSING,believe-acad-charter,Believe Acad Charter,missing,,,,no NCES match,
+1 MISSING,bell-city,Bell City,missing,,,,no NCES match,
+1 MISSING,belle,Belle,missing,,,,no NCES match,
+,belton,Belton,census,"801 W NORTH AVE, BELTON, MO, 64012",38.815362198845,-94.546913816029,,"https://www.google.com/maps?q=38.815362198845,-94.546913816029"
+,benton,Benton,census,"5655 S 4TH ST, SAINT JOSEPH, MO, 64504",39.713376757059,-94.855165748182,,"https://www.google.com/maps?q=39.713376757059,-94.855165748182"
+1 MISSING,bernie,Bernie,missing,,,,no NCES match,
+1 MISSING,bevier,Bevier,missing,,,,no NCES match,
+1 MISSING,billings,Billings,missing,,,,no NCES match,
+1 MISSING,bishop-dubourg,Bishop DuBourg,missing,,,,no NCES match,
+,bishop-leblond,Bishop LeBlond,nces,"BISHOP LEBLOND HIGH SCHOOL, SAINT JOSEPH",39.777678,-94.807242,,"https://www.google.com/maps?q=39.777678,-94.807242"
+1 MISSING,bismarck,Bismarck,missing,,,,no NCES match,
+,blair-oaks,Blair Oaks,census,"6124 FALCON LN, JEFFERSON CITY, MO, 65101",38.492706892151,-92.173432885607,,"https://www.google.com/maps?q=38.492706892151,-92.173432885607"
+1 MISSING,bloomfield,Bloomfield,missing,,,,no NCES match,
+1 MISSING,blue-eye,Blue Eye,missing,,,,no NCES match,
+,blue-springs,Blue Springs,census,"2000 NW ASHTON DR, BLUE SPRINGS, MO, 64015",39.027988103424,-94.285913488458,,"https://www.google.com/maps?q=39.027988103424,-94.285913488458"
+,blue-springs-south,Blue Springs South,census,"1200 SE ADAMS DAIRY PKWY, BLUE SPRINGS, MO, 64014",39.004840341947,-94.254042847856,,"https://www.google.com/maps?q=39.004840341947,-94.254042847856"
+,bolivar,Bolivar,census,"1401 N POMME DE TERRE AVE, BOLIVAR, MO, 65613",37.623354255815,-93.392771063007,,"https://www.google.com/maps?q=37.623354255815,-93.392771063007"
+2 ZIP CENTER,boonville,Boonville,zip_center,,38.9536,-92.745,"weak match only (SS PETER & PAUL SCHOOL, BOONVILLE)","https://www.google.com/maps?q=38.9536,-92.745"
+1 MISSING,bourbon,Bourbon,missing,,,,no NCES match,
+,bowling-green,Bowling Green,census,"700 W ADAMS ST, BOWLING GREEN, MO, 63334",39.337016136774,-91.200545609592,,"https://www.google.com/maps?q=39.337016136774,-91.200545609592"
+1 MISSING,bradleyville,Bradleyville,missing,,,,no NCES match,
+,branson,Branson,census,"935 BUCHANAN RD, BRANSON, MO, 65616",36.700543883135,-93.236984301427,,"https://www.google.com/maps?q=36.700543883135,-93.236984301427"
+1 MISSING,brashear,Brashear with Novinger,missing,,,,no NCES match,
+1 MISSING,braymer,Braymer,missing,,,,no NCES match,
+1 MISSING,brentwood,Brentwood,missing,,,,"weak match only (ST MARY MAGDALEN SCHOOL, BRENTWOOD)",
+1 MISSING,bronaugh,Bronaugh,missing,,,,no NCES match,
+,brookfield,Brookfield,census,"124 S PERSHING RD, BROOKFIELD, MO, 64628",39.785235866443,-93.098675098468,,"https://www.google.com/maps?q=39.785235866443,-93.098675098468"
+1 MISSING,brunswick,Brunswick,missing,,,,no NCES match,
+1 MISSING,"brunswick-with-northwestern-mendon,-keytesville","Brunswick with Northwestern (Mendon), Keytesville",missing,,,,no NCES match,
+1 MISSING,bucklin,Bucklin with Macon County,missing,,,,no NCES match,
+,buffalo,Buffalo,census,"500 W MAIN ST, BUFFALO, MO, 65622",37.644035253807,-93.094992438841,,"https://www.google.com/maps?q=37.644035253807,-93.094992438841"
+1 MISSING,bunceton,Bunceton,missing,,,,"weak match only (ZION LUTHERAN SCHOOL, BUNCETON)",
+1 MISSING,bunker,Bunker with Lesterville,missing,,,,no NCES match,
+,butler,Butler,census,"420 S FULTON ST, BUTLER, MO, 64730",38.252267731459,-94.336048539225,,"https://www.google.com/maps?q=38.252267731459,-94.336048539225"
+,cabool,Cabool,census,"725 MAIN ST, CABOOL, MO, 65689",37.121574549876,-92.102812874924,,"https://www.google.com/maps?q=37.121574549876,-92.102812874924"
+1 MISSING,cainsville,Cainsville with Ridgeway,missing,,,,no NCES match,
+,california,California,census,"1501 W BUCHANAN ST, CALIFORNIA, MO, 65018",38.635518046226,-92.591338360476,,"https://www.google.com/maps?q=38.635518046226,-92.591338360476"
+,calvary-lutheran,Calvary Lutheran,nces,"CALVARY LUTHERAN HIGH SCHOOL, JEFFERSON CITY",38.53293,-92.180801,,"https://www.google.com/maps?q=38.53293,-92.180801"
+2 ZIP CENTER,camdenton,Camdenton,zip_center,,38.0185,-92.7677,no NCES match,"https://www.google.com/maps?q=38.0185,-92.7677"
+,cameron,Cameron,census,"1220 PARK AVE, CAMERON, MO, 64429",39.72834231113,-94.240524907012,,"https://www.google.com/maps?q=39.72834231113,-94.240524907012"
+1 MISSING,campbell,Campbell,missing,,,,"weak match only (ST TERESA SCHOOL, CAMPBELL)",
+1 MISSING,canton,Canton,missing,,,,"weak match only (CEDAR FALLS SCHOOL, CANTON)",
+2 ZIP CENTER,capital-city,Capital City,zip_center,,38.5773,-92.2443,no NCES match,"https://www.google.com/maps?q=38.5773,-92.2443"
+,cardinal-ritter,Cardinal Ritter,census,"701 N SPRING AVE, SAINT LOUIS, MO, 63108",38.641949558529,-90.234503090173,,"https://www.google.com/maps?q=38.641949558529,-90.234503090173"
+,carl-junction,Carl Junction,census,"206 S RONEY ST, CARL JUNCTION, MO, 64834",37.175773242431,-94.567683809137,,"https://www.google.com/maps?q=37.175773242431,-94.567683809137"
+,carrollton,Carrollton,census,"300 E 9TH ST, CARROLLTON, MO, 64633",39.368207687022,-93.492503923856,,"https://www.google.com/maps?q=39.368207687022,-93.492503923856"
+,carthage,Carthage,census,"2600 S RIVER ST, CARTHAGE, MO, 64836",37.147306362187,-94.301195809064,,"https://www.google.com/maps?q=37.147306362187,-94.301195809064"
+,caruthersville,Caruthersville,census,"1708 S WARD AVE, CARUTHERSVILLE, MO, 63830",36.179405910717,-89.663965435705,,"https://www.google.com/maps?q=36.179405910717,-89.663965435705"
+,cassville,Cassville,census,"1501 MAIN ST, CASSVILLE, MO, 65625",36.684925177501,-93.864984250399,,"https://www.google.com/maps?q=36.684925177501,-93.864984250399"
+,center,Center,census,"8715 HOLMES RD, KANSAS CITY, MO, 64131",38.968914677436,-94.581309981066,,"https://www.google.com/maps?q=38.968914677436,-94.581309981066"
+,central-cape-girardeau,Central (Cape Girardeau),census,"1000 S SILVER SPRINGS RD, CAPE GIRARDEAU, MO, 63703",37.279484877308,-89.565935888942,,"https://www.google.com/maps?q=37.279484877308,-89.565935888942"
+,central-kansas-city,Central (Kansas City),census,"3221 INDIANA AVE, KANSAS CITY, MO, 64128",39.067519366926,-94.543658316286,,"https://www.google.com/maps?q=39.067519366926,-94.543658316286"
+,central-new-madrid-county,Central (New Madrid County),census,"310 US HWY 61, NEW MADRID, MO, 63869",36.581258252813,-89.555827942475,,"https://www.google.com/maps?q=36.581258252813,-89.555827942475"
+,central-park-hills,Central (Park Hills),census,"116 REBEL DR, PARK HILLS, MO, 63601",37.844507370562,-90.522745185369,,"https://www.google.com/maps?q=37.844507370562,-90.522745185369"
+3 CHECK,central-springfield,Central (Springfield),nces,"SPRINGFIELD CATHOLIC HIGH SCHOOL, SPRINGFIELD",37.17062,-93.221531,,"https://www.google.com/maps?q=37.17062,-93.221531"
+,central-st-joseph,Central (St. Joseph),census,"2602 EDMOND ST, SAINT JOSEPH, MO, 64501",39.765856245111,-94.828358406278,,"https://www.google.com/maps?q=39.765856245111,-94.828358406278"
+,centralia,Centralia,census,"849 S JEFFERSON ST, CENTRALIA, MO, 65240",39.201114512346,-92.13420560511,,"https://www.google.com/maps?q=39.201114512346,-92.13420560511"
+1 MISSING,chadwick,Chadwick,missing,,,,no NCES match,
+1 MISSING,chaffee,Chaffee,missing,,,,"weak match only (ST AMBROSE SCHOOL, CHAFFEE)",
+,chaminade-college-prep,Chaminade College Prep,census,"425 S LINDBERGH BLVD, FRONTENAC, MO, 63131",38.650410583127,-90.405478461012,,"https://www.google.com/maps?q=38.650410583127,-90.405478461012"
+1 MISSING,chamois,Chamois,missing,,,,no NCES match,
+,charleston,Charleston,census,"606 S THORN ST, CHARLESTON, MO, 63834",36.914698031495,-89.337464533712,,"https://www.google.com/maps?q=36.914698031495,-89.337464533712"
+1 MISSING,chilhowee,Chilhowee,missing,,,,no NCES match,
+2 ZIP CENTER,chillicothe,Chillicothe,zip_center,,39.7966,-93.5509,"weak match only (BISHOP HOGAN MEMORIAL SCHOOL, CHILLICOTHE)","https://www.google.com/maps?q=39.7966,-93.5509"
+,christian-brothers-college,Christian Brothers College,census,"1850 DE LA SALLE DR, SAINT LOUIS, MO, 63141",38.639509317326,-90.459454952312,,"https://www.google.com/maps?q=38.639509317326,-90.459454952312"
+,christian-fellowship-sr,Christian Fellowship Sr.,nces,"CHRISTIAN FELLOWSHIP SCHOOL, COLUMBIA",38.954460000000005,-92.402981,,"https://www.google.com/maps?q=38.954460000000005,-92.402981"
+,clark-county,Clark County,census,"680 W MAIN ST, KAHOKA, MO, 63445",40.420580895423,-91.728441142275,,"https://www.google.com/maps?q=40.420580895423,-91.728441142275"
+1 MISSING,clarkton,Clarkton,missing,,,,no NCES match,
+3 CHECK,clayton,Clayton with Brentwood,nces,"THE ST MICHAEL SCHOOL OF CLAYTON, SAINT LOUIS",38.644484,-90.306043,,"https://www.google.com/maps?q=38.644484,-90.306043"
+1 MISSING,clearwater,Clearwater,missing,,,,no NCES match,
+,clever,Clever,census,"103 S PUBLIC AVE, CLEVER, MO, 65631",37.030270744626,-93.473214738847,,"https://www.google.com/maps?q=37.030270744626,-93.473214738847"
+1 MISSING,climax-springs,Climax Springs,missing,,,,no NCES match,
+,clinton,Clinton,census,"1106 S 2ND ST, CLINTON, MO, 64735",38.358459804406,-93.774441425824,,"https://www.google.com/maps?q=38.358459804406,-93.774441425824"
+1 MISSING,clopton,Clopton,missing,,,,no NCES match,
+,cole-camp,Cole Camp,census,"500 S KEENEY ST, COLE CAMP, MO, 65325",38.456730787794,-93.209177632927,,"https://www.google.com/maps?q=38.456730787794,-93.209177632927"
+1 MISSING,collegiate-school-of-med-bio-science,Collegiate School of Med-Bio Science with Central Visual and Performing Arts,missing,,,,no NCES match,
+1 MISSING,columbia-independent,Columbia Independent,missing,,,,no NCES match,
+3 CHECK,community,Community,nces,"COMMUNITY SCHOOL, SAINT LOUIS",38.644896,-90.36278,close call vs CHRIST COMMUNITY LUTHERAN SCHOOL (KIRKWOOD),"https://www.google.com/maps?q=38.644896,-90.36278"
+3 CHECK,concordia,Concordia,nces,"ST PAUL LUTHERAN HIGH SCHOOL, CONCORDIA",38.987489000000004,-93.56563,,"https://www.google.com/maps?q=38.987489000000004,-93.56563"
+,confluence-prep-academy-charter,Confluence Prep Academy Charter with Grand Center Arts Charter,census,"310 N 15TH ST, SAINT LOUIS, MO, 63103",38.6306890947,-90.201542948279,,"https://www.google.com/maps?q=38.6306890947,-90.201542948279"
+1 MISSING,conway,Conway,missing,,,,no NCES match,
+1 MISSING,cooter,Cooter,missing,,,,no NCES match,
+,cor-jesu-academy,Cor Jesu Academy,nces,"COR JESU ACADEMY, SAINT LOUIS",38.54652,-90.343771,,"https://www.google.com/maps?q=38.54652,-90.343771"
+1 MISSING,couch,Couch,missing,,,,no NCES match,
+1 MISSING,crane,Crane,missing,,,,no NCES match,
+,crest-ridge,Crest Ridge with Chilhowee,census,"92 SW STATE HWY 58, CENTERVIEW, MO, 64019",38.750149794103,-93.840080406377,,"https://www.google.com/maps?q=38.750149794103,-93.840080406377"
+3 CHECK,cristo-rey,Cristo Rey,nces,"CRISTO REY KANSAS CITY, KANSAS CITY",39.06718,-94.58887800000001,,"https://www.google.com/maps?q=39.06718,-94.58887800000001"
+1 MISSING,crocker,Crocker,missing,,,,no NCES match,
+,crossroads-college-preparatory,Crossroads College Preparatory,nces,"CROSSROADS COLLEGE PREPARATORY SCHOOL, SAINT LOUIS",38.652930000000005,-90.283991,,"https://www.google.com/maps?q=38.652930000000005,-90.283991"
+1 MISSING,crossroads-prep-charter,Crossroads Prep Charter,missing,,,,no NCES match,
+,crystal-city,Crystal City,census,"1100 MISSISSIPPI AVE, CRYSTAL CITY, MO, 63019",38.230783687113,-90.378389593545,,"https://www.google.com/maps?q=38.230783687113,-90.378389593545"
+2 ZIP CENTER,cuba,Cuba,zip_center,,38.0926,-91.4081,"weak match only (HOLY CROSS SCHOOL, CUBA)","https://www.google.com/maps?q=38.0926,-91.4081"
+1 MISSING,dadeville,Dadeville,missing,,,,no NCES match,
+,de-smet-jesuit,De Smet Jesuit,census,"233 N NEW BALLAS RD, CREVE COEUR, MO, 63141",38.66036027725,-90.443357485041,,"https://www.google.com/maps?q=38.66036027725,-90.443357485041"
+1 MISSING,dekalb,DeKalb,missing,,,,no NCES match,
+1 MISSING,delasalle-charter-kc,DeLaSalle Charter (KC),missing,,,,no NCES match,
+1 MISSING,delta,Delta,missing,,,,no NCES match,
+1 MISSING,delta-deering,Delta (Deering),missing,,,,no NCES match,
+,desoto,DeSoto with Kingston,census,"815 AMVETS DR, DE SOTO, MO, 63020",38.135631344885,-90.575387885601,,"https://www.google.com/maps?q=38.135631344885,-90.575387885601"
+,dexter,Dexter,census,"1101 W GRANT ST, DEXTER, MO, 63841",36.789012708208,-89.975415513219,,"https://www.google.com/maps?q=36.789012708208,-89.975415513219"
+,diamond,Diamond,census,"401 S MAIN ST, DIAMOND, MO, 64840",36.992042741489,-94.314902253035,,"https://www.google.com/maps?q=36.992042741489,-94.314902253035"
+1 MISSING,dixon,Dixon,missing,,,,no NCES match,
+,doniphan,Doniphan,census,"5 BALL PARK RD, DONIPHAN, MO, 63935",36.6216849108,-90.818390759671,,"https://www.google.com/maps?q=36.6216849108,-90.818390759671"
+1 MISSING,dora,Dora,missing,,,,no NCES match,
+1 MISSING,drexel,Drexel,missing,,,,no NCES match,
+,duchesne,Duchesne,census,"2550 ELM ST, SAINT CHARLES, MO, 63301",38.797831724506,-90.50168787098,,"https://www.google.com/maps?q=38.797831724506,-90.50168787098"
+,east-buchanan,East Buchanan,census,"100 SMITH ST, GOWER, MO, 64454",39.609072495044,-94.595524436568,,"https://www.google.com/maps?q=39.609072495044,-94.595524436568"
+1 MISSING,east-carter,East Carter,missing,,,,no NCES match,
+,east-kansas-city,East (Kansas City),census,"1924 VAN BRUNT BLVD, KANSAS CITY, MO, 64127",39.089050223928,-94.520001634009,,"https://www.google.com/maps?q=39.089050223928,-94.520001634009"
+,east-newton,East Newton,census,"22876 STATE HWY 86, GRANBY, MO, 64844",36.877506894543,-94.230468569742,,"https://www.google.com/maps?q=36.877506894543,-94.230468569742"
+,east-prairie,East Prairie,census,"210 E WASHINGTON ST, EAST PRAIRIE, MO, 63845",36.777229720321,-89.379945989328,,"https://www.google.com/maps?q=36.777229720321,-89.379945989328"
+,el-dorado-springs,El Dorado Springs,census,"901 S GRAND AVE, EL DORADO SPRINGS, MO, 64744",37.868622735885,-94.019261272605,,"https://www.google.com/maps?q=37.868622735885,-94.019261272605"
+,eldon,Eldon,census,"101 S PINE ST, ELDON, MO, 65026",38.350056912008,-92.58221762772,,"https://www.google.com/maps?q=38.350056912008,-92.58221762772"
+1 MISSING,ellington,Ellington,missing,,,,no NCES match,
+1 MISSING,elsberry,Elsberry,missing,,,,no NCES match,
+1 MISSING,eminence,Eminence,missing,,,,no NCES match,
+1 MISSING,eugene,Eugene,missing,,,,"weak match only (OUR LADY OF THE SNOWS SCHOOL, EUGENE)",
+2 ZIP CENTER,eureka,Eureka,zip_center,,38.5128,-90.6306,"weak match only (MOST SACRED HEART SCHOOL, EUREKA)","https://www.google.com/maps?q=38.5128,-90.6306"
+1 MISSING,everton,Everton,missing,,,,no NCES match,
+1 MISSING,ewing-marion-kauffman,Ewing Marion Kauffman,missing,,,,no NCES match,
+,excelsior-springs,Excelsior Springs,census,"612 TIGER DR, EXCELSIOR SPRINGS, MO, 64024",39.348959325138,-94.244505268983,,"https://www.google.com/maps?q=39.348959325138,-94.244505268983"
+1 MISSING,exeter,Exeter,missing,,,,no NCES match,
+,fair-grove,Fair Grove,census,"40 N MAIN ST, FAIR GROVE, MO, 65648",37.384720593905,-93.151247905274,,"https://www.google.com/maps?q=37.384720593905,-93.151247905274"
+1 MISSING,fair-play,Fair Play,missing,,,,no NCES match,
+,faith-christian-academy,Faith Christian Academy,nces,"FAITH CHRISTIAN ACADEMY, KANSAS CITY",39.312628000000004,-94.631134,,"https://www.google.com/maps?q=39.312628000000004,-94.631134"
+,farmington,Farmington,census,"1 BLACK KNIGHT DR, FARMINGTON, MO, 63640",37.780829500905,-90.43619127699,,"https://www.google.com/maps?q=37.780829500905,-90.43619127699"
+,father-tolton,Father Tolton with Calvary Lutheran,census,"3351 E GANS RD, COLUMBIA, MO, 65201",38.891112638173,-92.287373685618,,"https://www.google.com/maps?q=38.891112638173,-92.287373685618"
+1 MISSING,father-tolton-regional-catholic,Father Tolton Regional Catholic,missing,,,,no NCES match,
+1 MISSING,fatima,Fatima,missing,,,,no NCES match,
+,fayette,Fayette,census,"510 S CLEVELAND AVE, FAYETTE, MO, 65248",39.139632147113,-92.689131449411,,"https://www.google.com/maps?q=39.139632147113,-92.689131449411"
+,festus,Festus,census,"501 WESTWIND DR, FESTUS, MO, 63028",38.223977916777,-90.414081187738,,"https://www.google.com/maps?q=38.223977916777,-90.414081187738"
+1 MISSING,fordland,Fordland,missing,,,,"weak match only (WEBSTER CO PAROCHIAL #6, FORDLAND)",
+,forsyth,Forsyth,census,"178 PANTHER ST, FORSYTH, MO, 65653",36.695379102146,-93.116539003337,,"https://www.google.com/maps?q=36.695379102146,-93.116539003337"
+,fort-osage,Fort Osage,census,"25102 US HWY 24, INDEPENDENCE, MO, 64056",39.136799261849,-94.280554878054,,"https://www.google.com/maps?q=39.136799261849,-94.280554878054"
+,fox,Fox,census,"751 JEFFCO BLVD, ARNOLD, MO, 63010",38.448346653789,-90.369738968236,,"https://www.google.com/maps?q=38.448346653789,-90.369738968236"
+,francis-howell,Francis Howell,census,"7001 S HWY 94, SAINT CHARLES, MO, 63304",38.701177315761,-90.716843388913,,"https://www.google.com/maps?q=38.701177315761,-90.716843388913"
+2 ZIP CENTER,francis-howell-central,Francis Howell Central,zip_center,,38.7378,-90.6234,no NCES match,"https://www.google.com/maps?q=38.7378,-90.6234"
+,francis-howell-north,Francis Howell North,census,"2549 HACKMANN RD, SAINT CHARLES, MO, 63303",38.762425099722,-90.558166700046,,"https://www.google.com/maps?q=38.762425099722,-90.558166700046"
+,fredericktown,Fredericktown,census,"805 STATE HWY 72, FREDERICKTOWN, MO, 63645",37.566266471423,-90.271938143489,,"https://www.google.com/maps?q=37.566266471423,-90.271938143489"
+1 MISSING,frontier-school-of-excellence-charter,Frontier School of Excellence Charter,missing,,,,no NCES match,
+1 MISSING,frontier-stem,Frontier STEM,missing,,,,no NCES match,
+,ft-zumwalt-east,Ft. Zumwalt East,census,"600 FIRST EXECUTIVE AVE, SAINT PETERS, MO, 63376",38.788492699202,-90.583903506668,,"https://www.google.com/maps?q=38.788492699202,-90.583903506668"
+,ft-zumwalt-north,Ft. Zumwalt North,census,"1230 TOM GINNEVER AVE, O FALLON, MO, 63366",38.821400629901,-90.672166850161,,"https://www.google.com/maps?q=38.821400629901,-90.672166850161"
+,ft-zumwalt-south,Ft. Zumwalt South,census,"8050 MEXICO RD, SAINT PETERS, MO, 63376",38.787742586569,-90.669316783017,,"https://www.google.com/maps?q=38.787742586569,-90.669316783017"
+,ft-zumwalt-west,Ft. Zumwalt West,census,"1251 TURTLE CREEK DR, O FALLON, MO, 63366",38.788927640912,-90.728468597644,,"https://www.google.com/maps?q=38.788927640912,-90.728468597644"
+,fulton,Fulton,census,"1 HORNET DR, FULTON, MO, 65251",38.873240684753,-91.943636435267,,"https://www.google.com/maps?q=38.873240684753,-91.943636435267"
+1 MISSING,gainesville,Gainesville,missing,,,,no NCES match,
+1 MISSING,galena,Galena,missing,,,,no NCES match,
+,gallatin,Gallatin with Tri-County,census,"602 OLIVE ST, GALLATIN, MO, 64640",39.910438181719,-93.970814105143,,"https://www.google.com/maps?q=39.910438181719,-93.970814105143"
+,gateway,Gateway with Soldan International Studies,census,"5101 MCREE AVE, SAINT LOUIS, MO, 63110",38.620800173023,-90.268908521165,,"https://www.google.com/maps?q=38.620800173023,-90.268908521165"
+1 MISSING,gateway-science-charter,Gateway Science Charter,missing,,,,no NCES match,
+1 MISSING,gideon,Gideon,missing,,,,no NCES match,
+1 MISSING,gilman-city,Gilman City with North Daviess,missing,,,,no NCES match,
+1 MISSING,glasgow,Glasgow,missing,,,,"weak match only (ST MARY SCHOOL, GLASGOW)",
+,glendale,Glendale,census,"2727 S INGRAM MILL RD, SPRINGFIELD, MO, 65804",37.162563001567,-93.226461908654,,"https://www.google.com/maps?q=37.162563001567,-93.226461908654"
+1 MISSING,gloria-deo-academy,Gloria Deo Academy,missing,,,,no NCES match,
+1 MISSING,golden-city,Golden City,missing,,,,no NCES match,
+,grain-valley,Grain Valley,census,"551 SW EAGLES PKWY, GRAIN VALLEY, MO, 64029",39.010462201374,-94.204393575859,,"https://www.google.com/maps?q=39.010462201374,-94.204393575859"
+,grandview,Grandview,census,"2300 HIGH GROVE RD, GRANDVIEW, MO, 64030",38.886468570617,-94.514967935213,,"https://www.google.com/maps?q=38.886468570617,-94.514967935213"
+,grandview-hillsboro,Grandview (Hillsboro),census,"11470 STATE HWY C, HILLSBORO, MO, 63050",38.216084302835,-90.661782668121,,"https://www.google.com/maps?q=38.216084302835,-90.661782668121"
+1 MISSING,green-city,Green City,missing,,,,no NCES match,
+1 MISSING,green-ridge,Green Ridge with La Monte,missing,,,,no NCES match,
+1 MISSING,greenfield,Greenfield,missing,,,,no NCES match,
+1 MISSING,greenville,Greenville,missing,,,,no NCES match,
+3 CHECK,greenwood,Greenwood,nces,"GREENWOOD LABORATORY SCHOOL, SPRINGFIELD",37.202372000000004,-93.27952400000001,,"https://www.google.com/maps?q=37.202372000000004,-93.27952400000001"
+1 MISSING,grundy-county,Grundy County with Newtown-Harris,missing,,,,no NCES match,
+1 MISSING,guadalupe-centers-charter,Guadalupe Centers Charter,missing,,,,no NCES match,
+1 MISSING,hale,Hale with Bosworth,missing,,,,no NCES match,
+1 MISSING,halfway,Halfway,missing,,,,no NCES match,
+2 ZIP CENTER,hallsville,Hallsville,zip_center,,39.1054,-92.2239,no NCES match,"https://www.google.com/maps?q=39.1054,-92.2239"
+1 MISSING,hancock,Hancock,missing,,,,no NCES match,
+,hannibal,Hannibal,census,"4500 MCMASTERS AVE, HANNIBAL, MO, 63401",39.72125737479,-91.391886212328,,"https://www.google.com/maps?q=39.72125737479,-91.391886212328"
+1 MISSING,hardin-central,Hardin-Central,missing,,,,no NCES match,
+,harrisburg,Harrisburg,census,"801 S HARRIS ST, HARRISBURG, MO, 65256",39.135614520711,-92.462416149069,,"https://www.google.com/maps?q=39.135614520711,-92.462416149069"
+,harrisonville,Harrisonville,census,"1504 E ELM ST, HARRISONVILLE, MO, 64701",38.657079408016,-94.336094388931,,"https://www.google.com/maps?q=38.657079408016,-94.336094388931"
+1 MISSING,hartville,Hartville,missing,,,,no NCES match,
+,hayti,Hayti,census,"500 N 4TH ST, HAYTI, MO, 63851",36.23838544528,-89.747894136268,,"https://www.google.com/maps?q=36.23838544528,-89.747894136268"
+,hazelwood-central,Hazelwood Central,census,"15875 NEW HALLS FERRY RD, FLORISSANT, MO, 63031",38.831328130509,-90.31330493278,,"https://www.google.com/maps?q=38.831328130509,-90.31330493278"
+2 ZIP CENTER,hazelwood-east,Hazelwood East,zip_center,,38.8045,-90.1783,no NCES match,"https://www.google.com/maps?q=38.8045,-90.1783"
+,hazelwood-west,Hazelwood West,census,"1 WILDCAT LN, HAZELWOOD, MO, 63042",38.784736351922,-90.379856479159,,"https://www.google.com/maps?q=38.784736351922,-90.379856479159"
+,helias-catholic,Helias Catholic,census,"1305 SWIFTS HWY, JEFFERSON CITY, MO, 65109",38.568204591721,-92.192558001191,,"https://www.google.com/maps?q=38.568204591721,-92.192558001191"
+,herculaneum,Herculaneum,census,"1 BLACKCAT DR, HERCULANEUM, MO, 63048",38.267582688077,-90.380257004652,,"https://www.google.com/maps?q=38.267582688077,-90.380257004652"
+2 ZIP CENTER,hermann,Hermann,zip_center,,38.5876,-91.4991,"weak match only (ST GEORGE CATHOLIC SCHOOL, HERMANN)","https://www.google.com/maps?q=38.5876,-91.4991"
+1 MISSING,hermitage,Hermitage,missing,,,,no NCES match,
+,hickman,Hickman,census,"1104 N PROVIDENCE RD, COLUMBIA, MO, 65203",38.963097076566,-92.333804309311,,"https://www.google.com/maps?q=38.963097076566,-92.333804309311"
+1 MISSING,higbee,Higbee,missing,,,,no NCES match,
+2 ZIP CENTER,highland,Highland,zip_center,,40.0867,-91.8157,no NCES match,"https://www.google.com/maps?q=40.0867,-91.8157"
+,hillcrest,Hillcrest,census,"3319 N GRANT AVE, SPRINGFIELD, MO, 65803",37.257564606243,-93.296901890715,,"https://www.google.com/maps?q=37.257564606243,-93.296901890715"
+,hillsboro,Hillsboro,census,"123 LEON HALL PKWY, HILLSBORO, MO, 63050",38.238382030283,-90.563477091,,"https://www.google.com/maps?q=38.238382030283,-90.563477091"
+,hogan-prep-academy-charter,Hogan Prep Academy Charter,census,"1331 E MEYER BLVD, KANSAS CITY, MO, 64131",39.011505347603,-94.571685132331,,"https://www.google.com/maps?q=39.011505347603,-94.571685132331"
+1 MISSING,holcomb,Holcomb,missing,,,,no NCES match,
+,holden,Holden,census,"1901 S MAIN ST, HOLDEN, MO, 64040",38.703484514281,-93.990525415395,,"https://www.google.com/maps?q=38.703484514281,-93.990525415395"
+,hollister,Hollister,census,"2112 STATE HWY BB, HOLLISTER, MO, 65672",36.621524597444,-93.190504146668,,"https://www.google.com/maps?q=36.621524597444,-93.190504146668"
+2 ZIP CENTER,holt,Holt,zip_center,,38.802,-90.8534,"weak match only (NORTHERN HILLS CHRISTIAN ACADEMY, HOLT)","https://www.google.com/maps?q=38.802,-90.8534"
+,houston,Houston,census,"206 W SPRUCE ST, HOUSTON, MO, 65483",37.329420725082,-91.957594634909,,"https://www.google.com/maps?q=37.329420725082,-91.957594634909"
+1 MISSING,humansville,Humansville with Fair Play,missing,,,,no NCES match,
+1 MISSING,hume,Hume,missing,,,,no NCES match,
+1 MISSING,hurley,Hurley,missing,,,,no NCES match,
+1 MISSING,iberia,Iberia,missing,,,,no NCES match,
+,incarnate-word-academy,Incarnate Word Academy,nces,"INCARNATE WORD ACADEMY, SAINT LOUIS",38.699108,-90.312231,,"https://www.google.com/maps?q=38.699108,-90.312231"
+,jackson,Jackson,census,"315 S MISSOURI ST, JACKSON, MO, 63755",37.379715547501,-89.669461411559,,"https://www.google.com/maps?q=37.379715547501,-89.669461411559"
+1 MISSING,jamestown,Jamestown,missing,,,,no NCES match,
+1 MISSING,jasper,Jasper,missing,,,,no NCES match,
+,jefferson-city,Jefferson City,census,"609 UNION ST, JEFFERSON CITY, MO, 65101",38.562396933605,-92.177241404092,,"https://www.google.com/maps?q=38.562396933605,-92.177241404092"
+3 CHECK,jefferson-conception,Jefferson (Conception) with South Nodaway,nces,"THOMAS JEFFERSON SCHOOL, SAINT LOUIS",38.54056,-90.395211,close call vs THOMAS JEFFERSON INDEPENDENT DAY SCHOOL (JOPLIN),"https://www.google.com/maps?q=38.54056,-90.395211"
+3 CHECK,jefferson-festus,Jefferson (Festus),nces,"ST PIUS X CATHOLIC HIGH SCHOOL, FESTUS",38.201010000000004,-90.393111,,"https://www.google.com/maps?q=38.201010000000004,-90.393111"
+,jennings,Jennings,census,"8850 COZENS AVE, JENNINGS, MO, 63136",38.727917804908,-90.256479941587,,"https://www.google.com/maps?q=38.727917804908,-90.256479941587"
+,john-burroughs,John Burroughs,census,"755 S PRICE RD, SAINT LOUIS, MO, 63124",38.644800386773,-90.366855830651,,"https://www.google.com/maps?q=38.644800386773,-90.366855830651"
+,joplin,Joplin,census,"101 N RANGE LINE RD, JOPLIN, MO, 64801",37.09089135372,-94.476918842974,,"https://www.google.com/maps?q=37.09089135372,-94.476918842974"
+,kearney,Kearney,census,"715 E 19TH ST, KEARNEY, MO, 64060",39.353260444433,-94.352386310674,,"https://www.google.com/maps?q=39.353260444433,-94.352386310674"
+,kelly,Kelly,census,"4035 STATE HWY 77, BENTON, MO, 63736",37.0424444427,-89.470203629675,,"https://www.google.com/maps?q=37.0424444427,-89.470203629675"
+,kennett,Kennett,census,"1400 W WASHINGTON ST, KENNETT, MO, 63857",36.238866789996,-90.07042132733,,"https://www.google.com/maps?q=36.238866789996,-90.07042132733"
+1 MISSING,keytesville,Keytesville,missing,,,,no NCES match,
+,kickapoo,Kickapoo,census,"3710 S JEFFERSON AVE, SPRINGFIELD, MO, 65807",37.147397244882,-93.291272186155,,"https://www.google.com/maps?q=37.147397244882,-93.291272186155"
+1 MISSING,king-city,King City,missing,,,,no NCES match,
+1 MISSING,kingston,Kingston,missing,,,,no NCES match,
+1 MISSING,kingsville,Kingsville,missing,,,,no NCES match,
+,kipp-kc-legacy,KIPP KC Legacy,census,"2700 E 18TH ST, KANSAS CITY, MO, 64127",39.090842029485,-94.551210760494,,"https://www.google.com/maps?q=39.090842029485,-94.551210760494"
+1 MISSING,kipp-st-louis-sr,KIPP St. Louis Sr.,missing,,,,no NCES match,
+,kirksville,Kirksville,census,"1300 S COTTAGE GROVE AVE, KIRKSVILLE, MO, 63501",40.185149226534,-92.567382961782,,"https://www.google.com/maps?q=40.185149226534,-92.567382961782"
+,kirkwood,Kirkwood,census,"801 W ESSEX AVE, KIRKWOOD, MO, 63122",38.589129198876,-90.421508089915,,"https://www.google.com/maps?q=38.589129198876,-90.421508089915"
+,knob-noster,Knob Noster,census,"504 S WASHINGTON AVE, KNOB NOSTER, MO, 65336",38.761785919322,-93.561330090549,,"https://www.google.com/maps?q=38.761785919322,-93.561330090549"
+1 MISSING,knox-county,Knox County,missing,,,,no NCES match,
+1 MISSING,koshkonong,Koshkonong,missing,,,,no NCES match,
+1 MISSING,la-monte,La Monte,missing,,,,"weak match only (SHOW-ME CHRISTIAN SCHOOL, LA MONTE)",
+1 MISSING,la-plata,La Plata,missing,,,,no NCES match,
+,ladue-horton-watkins,Ladue Horton Watkins,census,"1201 WARSON RD, SAINT LOUIS, MO, 63124",38.639680982461,-90.395912591627,,"https://www.google.com/maps?q=38.639680982461,-90.395912591627"
+,lafayette-county,Lafayette County,census,"807A W 31ST ST, HIGGINSVILLE, MO, 64037",39.064493721458,-93.728978058872,,"https://www.google.com/maps?q=39.064493721458,-93.728978058872"
+3 CHECK,lafayette-st-joseph,Lafayette (St. Joseph),nces,"LAFAYETTE ACADEMY, LAKE SAINT LOUIS",38.775222,-90.80260200000001,,"https://www.google.com/maps?q=38.775222,-90.80260200000001"
+,lafayette-wildwood,Lafayette (Wildwood),census,"17050 CLAYTON RD, WILDWOOD, MO, 63011",38.596886253509,-90.63877889173,,"https://www.google.com/maps?q=38.596886253509,-90.63877889173"
+3 CHECK,lakeland,Lakeland,nces,"LAKELAND REGIONAL SCHOOL, SPRINGFIELD",37.205890000000004,-93.295241,,"https://www.google.com/maps?q=37.205890000000004,-93.295241"
+,lamar,Lamar,census,"202 W 7TH ST, LAMAR, MO, 64759",37.499490394444,-94.277559660657,,"https://www.google.com/maps?q=37.499490394444,-94.277559660657"
+1 MISSING,laquey,Laquey,missing,,,,no NCES match,
+2 ZIP CENTER,lathrop,Lathrop,zip_center,,39.5177,-94.3093,no NCES match,"https://www.google.com/maps?q=39.5177,-94.3093"
+,lawson,Lawson,census,"600 BOB GILL RD, LAWSON, MO, 64062",39.440269051286,-94.200284481096,,"https://www.google.com/maps?q=39.440269051286,-94.200284481096"
+,lebanon,Lebanon,census,"777 BRICE ST, LEBANON, MO, 65536",37.691575786412,-92.677630330933,,"https://www.google.com/maps?q=37.691575786412,-92.677630330933"
+,lees-summit,Lee's Summit,census,"400 SE BLUE PKWY, LEES SUMMIT, MO, 64063",38.903178342139,-94.366873851784,,"https://www.google.com/maps?q=38.903178342139,-94.366873851784"
+,lees-summit-north,Lee's Summit North,census,"901 NE DOUGLAS ST, LEES SUMMIT, MO, 64086",38.928816093416,-94.379549478899,,"https://www.google.com/maps?q=38.928816093416,-94.379549478899"
+,lees-summit-west,Lee's Summit West,census,"2600 SW WARD RD, LEES SUMMIT, MO, 64082",38.87250448298,-94.397602716245,,"https://www.google.com/maps?q=38.87250448298,-94.397602716245"
+1 MISSING,leeton,Leeton,missing,,,,no NCES match,
+1 MISSING,leopold,Leopold,missing,,,,no NCES match,
+1 MISSING,lesterville,Lesterville,missing,,,,no NCES match,
+,lexington,Lexington,census,"2309 AULL LN, LEXINGTON, MO, 64067",39.174968389068,-93.866699760935,,"https://www.google.com/maps?q=39.174968389068,-93.866699760935"
+1 MISSING,liberal,Liberal,missing,,,,no NCES match,
+,liberty,Liberty,census,"200 W BLUE JAY DR, LIBERTY, MO, 64068",39.241652968516,-94.448973997228,,"https://www.google.com/maps?q=39.241652968516,-94.448973997228"
+,liberty-mountain-view,Liberty (Mountain View),census,"502 S ELM ST, MOUNTAIN VIEW, MO, 65548",36.991295641485,-91.701052208113,,"https://www.google.com/maps?q=36.991295641485,-91.701052208113"
+,liberty-north,Liberty North,census,"1000 NE 104TH ST, LIBERTY, MO, 64068",39.285737363242,-94.429877509586,,"https://www.google.com/maps?q=39.285737363242,-94.429877509586"
+,liberty-wentzville,Liberty (Wentzville),census,"2275 SOMMERS RD, LAKE ST LOUIS, MO, 63367",38.759246388455,-90.784724388309,,"https://www.google.com/maps?q=38.759246388455,-90.784724388309"
+1 MISSING,licking,Licking,missing,,,,no NCES match,
+,lift-for-life-academy-charter,Lift for Life Academy Charter,census,"1731 S BROADWAY, SAINT LOUIS, MO, 63104",38.608705508601,-90.199824701266,,"https://www.google.com/maps?q=38.608705508601,-90.199824701266"
+1 MISSING,lincoln,Lincoln,missing,,,,no NCES match,
+,lincoln-college-prep,Lincoln College Prep,census,"2111 WOODLAND AVE, KANSAS CITY, MO, 64108",39.086883453587,-94.561141668994,,"https://www.google.com/maps?q=39.086883453587,-94.561141668994"
+,lindbergh,Lindbergh,census,"5000 S LINDBERGH BLVD, SAINT LOUIS, MO, 63126",38.528017958937,-90.374415195415,,"https://www.google.com/maps?q=38.528017958937,-90.374415195415"
+,linn,Linn,census,"1212 E MAIN ST, LINN, MO, 65051",38.475512512603,-91.837109456258,,"https://www.google.com/maps?q=38.475512512603,-91.837109456258"
+1 MISSING,linn-county,Linn County,missing,,,,no NCES match,
+1 MISSING,lockwood,Lockwood,missing,,,,"weak match only (IMMANUEL LUTHERAN SCHOOL, LOCKWOOD)",
+2 ZIP CENTER,logan-rogersville,Logan-Rogersville,zip_center,,37.131,-93.0964,no NCES match,"https://www.google.com/maps?q=37.131,-93.0964"
+,lone-jack,Lone Jack with Kingsville,census,"313 S BYNUM RD, LONE JACK, MO, 64070",38.866079080071,-94.173421753352,,"https://www.google.com/maps?q=38.866079080071,-94.173421753352"
+,louisiana,Louisiana,census,"3321 GEORGIA ST, LOUISIANA, MO, 63353",39.432780353555,-91.07129669176,,"https://www.google.com/maps?q=39.432780353555,-91.07129669176"
+,lutheran-kansas-city,Lutheran (Kansas City),nces,"LUTHERAN HIGH SCHOOL OF KANSAS CITY, KANSAS CITY",38.902939,-94.592051,,"https://www.google.com/maps?q=38.902939,-94.592051"
+,lutheran-north,Lutheran North,census,"5401 LUCAS & HUNT RD, SAINT LOUIS, MO, 63121",38.715932871909,-90.282357431987,,"https://www.google.com/maps?q=38.715932871909,-90.282357431987"
+,lutheran-south,Lutheran South,census,"9515 TESSON FERRY RD, SAINT LOUIS, MO, 63123",38.547223343346,-90.332894212609,,"https://www.google.com/maps?q=38.547223343346,-90.332894212609"
+,lutheran-st-charles,Lutheran St. Charles,nces,"LUTHERAN HIGH SCHOOL OF ST CHARLES COUNTY, SAINT PETERS",38.791167,-90.591282,,"https://www.google.com/maps?q=38.791167,-90.591282"
+1 MISSING,lutie,Lutie,missing,,,,no NCES match,
+1 MISSING,macks-creek,Macks Creek,missing,,,,no NCES match,
+,macon,Macon,census,"702 N MISSOURI ST, MACON, MO, 63552",39.745581773121,-92.465369223871,,"https://www.google.com/maps?q=39.745581773121,-92.465369223871"
+1 MISSING,macon-county,Macon County with Bucklin,missing,,,,no NCES match,
+1 MISSING,madison,Madison,missing,,,,no NCES match,
+,malden,Malden,census,"505 BURKHART ST, MALDEN, MO, 63863",36.567459004153,-89.973016693506,,"https://www.google.com/maps?q=36.567459004153,-89.973016693506"
+1 MISSING,mansfield,Mansfield,missing,,,,no NCES match,
+1 MISSING,maplewood-richmond-hts,Maplewood-Richmond Hts.,missing,,,,no NCES match,
+,marceline,Marceline,census,"314 E SANTA FE AVE, MARCELINE, MO, 64658",39.715181746682,-92.945228506358,,"https://www.google.com/maps?q=39.715181746682,-92.945228506358"
+1 MISSING,marion-c-early,Marion C. Early,missing,,,,no NCES match,
+1 MISSING,marion-county,Marion County,missing,,,,no NCES match,
+,marionville,Marionville,census,"17725 STATE HWY 14, MARIONVILLE, MO, 65705",37.016456858158,-93.628181270841,,"https://www.google.com/maps?q=37.016456858158,-93.628181270841"
+2 ZIP CENTER,mark-twain,Mark Twain,zip_center,,39.5154,-91.5398,no NCES match,"https://www.google.com/maps?q=39.5154,-91.5398"
+1 MISSING,marquand-zion,Marquand-Zion,missing,,,,no NCES match,
+,marquette,Marquette,census,"2351 CLARKSON RD, CHESTERFIELD, MO, 63017",38.623421136481,-90.581072921453,,"https://www.google.com/maps?q=38.623421136481,-90.581072921453"
+,marshall,Marshall,census,"805 S MIAMI AVE, MARSHALL, MO, 65340",39.113460415926,-93.208774287956,,"https://www.google.com/maps?q=39.113460415926,-93.208774287956"
+,marshfield,Marshfield,census,"370 STATE HWY DD, MARSHFIELD, MO, 65706",37.337198285907,-92.902784179974,,"https://www.google.com/maps?q=37.337198285907,-92.902784179974"
+,maryville,Maryville,census,"1503 S MUNN AVE, MARYVILLE, MO, 64468",40.33156185977,-94.88337749702,,"https://www.google.com/maps?q=40.33156185977,-94.88337749702"
+,maysville,Maysville with Winston,census,"601 W MAIN ST, MAYSVILLE, MO, 64469",39.889599287234,-94.364297365692,,"https://www.google.com/maps?q=39.889599287234,-94.364297365692"
+,mcauley-catholic,McAuley Catholic,nces,"MCAULEY CATHOLIC HIGH SCHOOL, JOPLIN",37.08129,-94.517171,,"https://www.google.com/maps?q=37.08129,-94.517171"
+,mccluer,McCluer,census,"1896 S NEW FLORISSANT RD, FLORISSANT, MO, 63031",38.771747602932,-90.315858518839,,"https://www.google.com/maps?q=38.771747602932,-90.315858518839"
+,mccluer-north,McCluer North,census,"705 WATERFORD DR, FLORISSANT, MO, 63033",38.789957463759,-90.30155183752,,"https://www.google.com/maps?q=38.789957463759,-90.30155183752"
+2 ZIP CENTER,mcdonald-county,McDonald County,zip_center,,36.6506,-94.4436,no NCES match,"https://www.google.com/maps?q=36.6506,-94.4436"
+1 MISSING,mckinley-classical-leadership,McKinley Classical Leadership,missing,,,,no NCES match,
+1 MISSING,meadow-heights,Meadow Heights,missing,,,,no NCES match,
+1 MISSING,meadville,Meadville with Linn County,missing,,,,no NCES match,
+,mehlville,Mehlville,census,"3200 LEMAY FERRY RD, SAINT LOUIS, MO, 63125",38.513576454526,-90.31558671982,,"https://www.google.com/maps?q=38.513576454526,-90.31558671982"
+1 MISSING,mercer,Mercer,missing,,,,"weak match only (POVERTY RIDGE AMISH SCHOOL, MERCER)",
+1 MISSING,metro,Metro,missing,,,,no NCES match,
+,mexico,Mexico,census,"639 N WADE ST, MEXICO, MO, 65265",39.177145500678,-91.890044115715,,"https://www.google.com/maps?q=39.177145500678,-91.890044115715"
+1 MISSING,miami-amoret,Miami (Amoret),missing,,,,no NCES match,
+,micds,MICDS,census,"101 N WARSON RD, SAINT LOUIS, MO, 63124",38.655015602321,-90.395465661626,,"https://www.google.com/maps?q=38.655015602321,-90.395465661626"
+,mid-buchanan,Mid-Buchanan,census,"3221 SE STATE RTE H, FAUCETT, MO, 64448",39.631955016257,-94.812181133335,,"https://www.google.com/maps?q=39.631955016257,-94.812181133335"
+1 MISSING,midway,Midway,missing,,,,no NCES match,
+,milan,Milan,census,"373 S MARKET ST, MILAN, MO, 63556",40.199983267183,-93.125450703498,,"https://www.google.com/maps?q=40.199983267183,-93.125450703498"
+,miller,Miller,census,"110 W 6TH ST, MILLER, MO, 65707",37.220273785517,-93.843018828474,,"https://www.google.com/maps?q=37.220273785517,-93.843018828474"
+,miller-career-academy,"Miller Career Academy with Sumner, Vashon",census,"1000 N GRAND BLVD, SAINT LOUIS, MO, 63106",38.642890131098,-90.228928182684,,"https://www.google.com/maps?q=38.642890131098,-90.228928182684"
+1 MISSING,"miller-career-academy-with-vashon,-sumner","Miller Career Academy with Vashon, Sumner",missing,,,,no NCES match,
+,missouri-military-academy,Missouri Military Academy,nces,"MISSOURI MILITARY ACADEMY, MEXICO",39.171980000000005,-91.867824,,"https://www.google.com/maps?q=39.171980000000005,-91.867824"
+,moberly,Moberly,census,"1625 GRATZ BROWN ST, MOBERLY, MO, 65270",39.395694314434,-92.422493512967,,"https://www.google.com/maps?q=39.395694314434,-92.422493512967"
+,monett,Monett,census,"1 DAVID SIPPY DR, MONETT, MO, 65708",36.929804961808,-93.905585770815,,"https://www.google.com/maps?q=36.929804961808,-93.905585770815"
+2 ZIP CENTER,monroe-city,Monroe City,zip_center,,39.6546,-91.723,"weak match only (HOLY ROSARY SCHOOL, MONROE CITY)","https://www.google.com/maps?q=39.6546,-91.723"
+,montgomery-county,Montgomery County,census,"394 STATE HWY 19, MONTGOMERY CITY, MO, 63361",38.945687037561,-91.478573990641,,"https://www.google.com/maps?q=38.945687037561,-91.478573990641"
+1 MISSING,montrose,Montrose with Ballard,missing,,,,"weak match only (ST MARY'S SCHOOL, MONTROSE)",
+1 MISSING,mound-city,Mound City,missing,,,,no NCES match,
+,mountain-grove,Mountain Grove,census,"420 N MAIN ST, MOUNTAIN GROVE, MO, 65711",37.132077791541,-92.263175255453,,"https://www.google.com/maps?q=37.132077791541,-92.263175255453"
+,mt-vernon,Mt. Vernon,census,"400 STATE HWY 174, MOUNT VERNON, MO, 65712",37.116326050856,-93.813505543111,,"https://www.google.com/maps?q=37.116326050856,-93.813505543111"
+1 MISSING,naylor,Naylor,missing,,,,no NCES match,
+1 MISSING,neelyville,Neelyville,missing,,,,no NCES match,
+,neosho,Neosho,census,"511 S NEOSHO BLVD, NEOSHO, MO, 64850",36.864934804097,-94.381091533615,,"https://www.google.com/maps?q=36.864934804097,-94.381091533615"
+1 MISSING,nerinx-hall,Nerinx Hall,missing,,,,no NCES match,
+,nevada,Nevada,census,"800 W HICKORY ST, NEVADA, MO, 64772",37.843087237344,-94.366570009229,,"https://www.google.com/maps?q=37.843087237344,-94.366570009229"
+1 MISSING,new-bloomfield,New Bloomfield,missing,,,,no NCES match,
+1 MISSING,new-covenant-academy,New Covenant Academy,missing,,,,no NCES match,
+1 MISSING,new-franklin,New Franklin,missing,,,,no NCES match,
+1 MISSING,new-haven,New Haven,missing,,,,no NCES match,
+1 MISSING,new-heights-christian,New Heights Christian,missing,,,,no NCES match,
+1 MISSING,new-heights-christian-academy,New Heights Christian Academy,missing,,,,no NCES match,
+1 MISSING,newburg,Newburg,missing,,,,no NCES match,
+1 MISSING,newtown-harris,"Newtown-Harris with Grundy County, Tri-County",missing,,,,no NCES match,
+1 MISSING,niangua,Niangua,missing,,,,no NCES match,
+,nixa,Nixa,census,"301 S MAIN ST, NIXA, MO, 65714",37.041765607218,-93.294877906025,,"https://www.google.com/maps?q=37.041765607218,-93.294877906025"
+1 MISSING,norborne,Norborne,missing,,,,no NCES match,
+,normandy-collaborative,Normandy Collaborative,census,"6701 SAINT CHARLES ROCK RD, SAINT LOUIS, MO, 63133",38.682317555275,-90.298468732852,,"https://www.google.com/maps?q=38.682317555275,-90.298468732852"
+1 MISSING,north-andrew,North Andrew,missing,,,,no NCES match,
+2 ZIP CENTER,north-callaway,North Callaway,zip_center,,38.9551,-91.952,no NCES match,"https://www.google.com/maps?q=38.9551,-91.952"
+3 CHECK,north-county,North County,nces,"NORTH COUNTY CHRISTIAN SCHOOL, FLORISSANT",38.77633,-90.324021,,"https://www.google.com/maps?q=38.77633,-90.324021"
+1 MISSING,north-harrison,North Harrison,missing,,,,no NCES match,
+,north-kansas-city,North Kansas City,census,"620 E 23RD AVE, KANSAS CITY, MO, 64116",39.145247384087,-94.573439390991,,"https://www.google.com/maps?q=39.145247384087,-94.573439390991"
+1 MISSING,north-nodaway,North Nodaway,missing,,,,no NCES match,
+1 MISSING,north-pemiscot,North Pemiscot,missing,,,,no NCES match,
+,north-platte,North Platte,census,"212 W 6TH ST, DEARBORN, MO, 64439",39.524756401258,-94.771801500738,,"https://www.google.com/maps?q=39.524756401258,-94.771801500738"
+,north-point,North Point,census,"2255 W MEYER RD, WENTZVILLE, MO, 63385",38.825073554248,-90.899772711653,,"https://www.google.com/maps?q=38.825073554248,-90.899772711653"
+1 MISSING,north-shelby,North Shelby,missing,,,,no NCES match,
+3 CHECK,northeast-cairo,Northeast (Cairo),nces,"NORTHEAST CHRISTIAN HIGH SCHOOL, KIRKSVILLE",40.208247,-92.583324,,"https://www.google.com/maps?q=40.208247,-92.583324"
+,northeast-kansas-city,Northeast (Kansas City),census,"415 VAN BRUNT BLVD, KANSAS CITY, MO, 64124",39.10879208913,-94.525793799447,,"https://www.google.com/maps?q=39.10879208913,-94.525793799447"
+1 MISSING,northeast-nodaway,Northeast Nodaway with Worth County,missing,,,,no NCES match,
+1 MISSING,northeast-vernon-county,Northeast Vernon County,missing,,,,no NCES match,
+,northland-christian,Northland Christian,nces,"NORTHLAND CHRISTIAN SCHOOL, KEARNEY",39.377466,-94.307081,,"https://www.google.com/maps?q=39.377466,-94.307081"
+,northwest-cedar-hill,Northwest (Cedar Hill),census,"6005 CEDAR HILL RD, CEDAR HILL, MO, 63016",38.368785828878,-90.627352963451,,"https://www.google.com/maps?q=38.368785828878,-90.627352963451"
+1 MISSING,northwest-hughesville,Northwest (Hughesville),missing,,,,no NCES match,
+1 MISSING,northwestern-mendon,"Northwestern (Mendon) with Brunswick, Keytesville",missing,,,,no NCES match,
+1 MISSING,norwood,Norwood,missing,,,,no NCES match,
+3 CHECK,notre-dame-cape-girardeau,Notre Dame (Cape Girardeau),nces,"NOTRE DAME DE SION HIGH SCHOOL, KANSAS CITY",38.935255,-94.595555,,"https://www.google.com/maps?q=38.935255,-94.595555"
+,notre-dame-de-sion,Notre Dame de Sion,nces,"NOTRE DAME DE SION HIGH SCHOOL, KANSAS CITY",38.935255,-94.595555,,"https://www.google.com/maps?q=38.935255,-94.595555"
+3 CHECK,notre-dame-st-louis,Notre Dame (St. Louis),nces,"NOTRE DAME DE SION HIGH SCHOOL, KANSAS CITY",38.935255,-94.595555,,"https://www.google.com/maps?q=38.935255,-94.595555"
+1 MISSING,novinger,Novinger,missing,,,,no NCES match,
+,oak-grove,Oak Grove,census,"601 SE 12TH ST, OAK GROVE, MO, 64075",39.004416988793,-94.122055175315,,"https://www.google.com/maps?q=39.004416988793,-94.122055175315"
+,oak-park,Oak Park,census,"825 NE 79TH TER, KANSAS CITY, MO, 64118",39.237867794678,-94.572292850109,,"https://www.google.com/maps?q=39.237867794678,-94.572292850109"
+3 CHECK,oak-ridge,Oak Ridge,nces,"OAK RIDGE AMISH SCHOOL, SEYMOUR",37.20684,-92.691241,,"https://www.google.com/maps?q=37.20684,-92.691241"
+,oakville,Oakville,census,"5557 MILBURN RD, SAINT LOUIS, MO, 63129",38.472597024285,-90.319967614567,,"https://www.google.com/maps?q=38.472597024285,-90.319967614567"
+,odessa,Odessa,census,"713 S 3RD ST, ODESSA, MO, 64076",38.989242391999,-93.956282811355,,"https://www.google.com/maps?q=38.989242391999,-93.956282811355"
+1 MISSING,oran,Oran,missing,,,,"weak match only (GUARDIAN ANGEL SCHOOL, ORAN)",
+,orchard-farm,Orchard Farm,census,"2555 HWY B, SAINT CHARLES, MO, 63301",38.836771894365,-90.474726046564,,"https://www.google.com/maps?q=38.836771894365,-90.474726046564"
+1 MISSING,orrick,Orrick,missing,,,,no NCES match,
+,osage,Osage,census,"636 HWY 42, OSAGE BEACH, MO, 65065",38.151361890503,-92.600356499061,,"https://www.google.com/maps?q=38.151361890503,-92.600356499061"
+1 MISSING,osborn,Osborn with Stewartsville,missing,,,,no NCES match,
+1 MISSING,osceola,Osceola,missing,,,,no NCES match,
+1 MISSING,otterville,Otterville,missing,,,,no NCES match,
+,owensville,Owensville,census,"3336 STATE HWY 19, OWENSVILLE, MO, 65066",38.34108131329,-91.494447420519,,"https://www.google.com/maps?q=38.34108131329,-91.494447420519"
+3 CHECK,ozark,Ozark,nces,"OZARK SCHOOL, SUMMERSVILLE",37.243638000000004,-91.680017,close call vs OZARK MENNONITE SCHOOL (SEYMOUR),"https://www.google.com/maps?q=37.243638000000004,-91.680017"
+,pacific,Pacific,census,"425 INDIAN WARPATH DR, PACIFIC, MO, 63069",38.483500040341,-90.779692315007,,"https://www.google.com/maps?q=38.483500040341,-90.779692315007"
+,palmyra,Palmyra,census,"1703 S MAIN ST, PALMYRA, MO, 63461",39.785268942292,-91.523287398134,,"https://www.google.com/maps?q=39.785268942292,-91.523287398134"
+1 MISSING,paris,Paris,missing,,,,"weak match only (FAITH WALK ACADEMY, PARIS)",
+,park-hill,Park Hill,census,"7701 NW BARRY RD, KANSAS CITY, MO, 64153",39.246852845936,-94.672577195668,,"https://www.google.com/maps?q=39.246852845936,-94.672577195668"
+,park-hill-south,Park Hill South,census,"4500 NW RIVER PARK DR W, RIVERSIDE, MO, 64150",39.173633650335,-94.631234583505,,"https://www.google.com/maps?q=39.173633650335,-94.631234583505"
+,parkview,Parkview,census,"516 W MEADOWMERE ST, SPRINGFIELD, MO, 65807",37.191352241198,-93.29530929385,,"https://www.google.com/maps?q=37.191352241198,-93.29530929385"
+,parkway-central,Parkway Central,census,"369 N WOODS MILL RD, CHESTERFIELD, MO, 63017",38.664868047255,-90.502141808119,,"https://www.google.com/maps?q=38.664868047255,-90.502141808119"
+,parkway-north,Parkway North,census,"12860 FEE FEE RD, SAINT LOUIS, MO, 63146",38.690940916469,-90.469602398686,,"https://www.google.com/maps?q=38.690940916469,-90.469602398686"
+,parkway-south,Parkway South,census,"801 HANNA CT, MANCHESTER, MO, 63021",38.571325469639,-90.510861644914,,"https://www.google.com/maps?q=38.571325469639,-90.510861644914"
+,parkway-west,Parkway West,census,"14653 CLAYTON RD, BALLWIN, MO, 63011",38.62047499148,-90.535336749071,,"https://www.google.com/maps?q=38.62047499148,-90.535336749071"
+1 MISSING,paseo-academy,Paseo Academy,missing,,,,no NCES match,
+1 MISSING,pattonsburg,Pattonsburg,missing,,,,no NCES match,
+,pattonville,Pattonville,census,"2497 CREVE COEUR MILL RD, MARYLAND HEIGHTS, MO, 63043",38.740044997108,-90.453852296826,,"https://www.google.com/maps?q=38.740044997108,-90.453852296826"
+,pembroke-hill,Pembroke Hill,census,"5121 STATE LINE RD, KANSAS CITY, MO, 64112",39.03619914246,-94.607402482902,,"https://www.google.com/maps?q=39.03619914246,-94.607402482902"
+,penney,Penney,census,"903 N DAVIS ST, HAMILTON, MO, 64644",39.752667786888,-93.998261777975,,"https://www.google.com/maps?q=39.752667786888,-93.998261777975"
+,perryville,Perryville,census,"326 COLLEGE ST, PERRYVILLE, MO, 63775",37.720429154305,-89.85984183246,,"https://www.google.com/maps?q=37.720429154305,-89.85984183246"
+2 ZIP CENTER,pierce-city,Pierce City,zip_center,,36.973,-94.0024,"weak match only (ST MARY'S SCHOOL, PIERCE CITY)","https://www.google.com/maps?q=36.973,-94.0024"
+1 MISSING,pilot-grove,Pilot Grove,missing,,,,"weak match only (ST JOSEPH ELEMENTARY SCHOOL, PILOT GROVE)",
+1 MISSING,plato,Plato,missing,,,,no NCES match,
+,platte-county,Platte County,census,"1501 BRANCH ST, PLATTE CITY, MO, 64079",39.359909741814,-94.770252282813,,"https://www.google.com/maps?q=39.359909741814,-94.770252282813"
+,plattsburg,Plattsburg,census,"800 W FROST ST, PLATTSBURG, MO, 64477",39.561789796192,-94.456714814574,,"https://www.google.com/maps?q=39.561789796192,-94.456714814574"
+2 ZIP CENTER,pleasant-hill,Pleasant Hill,zip_center,,38.7859,-94.244,no NCES match,"https://www.google.com/maps?q=38.7859,-94.244"
+,pleasant-hope,"Pleasant Hope with Halfway, Marion C. Early",census,"100 W COWDEN ST, PLEASANT HOPE, MO, 65725",37.462976214211,-93.272982363553,,"https://www.google.com/maps?q=37.462976214211,-93.272982363553"
+1 MISSING,polo,Polo,missing,,,,no NCES match,
+,poplar-bluff,Poplar Bluff,census,"3209 OAK GROVE RD, POPLAR BLUFF, MO, 63901",36.789012280725,-90.447395484026,,"https://www.google.com/maps?q=36.789012280725,-90.447395484026"
+,portageville,Portageville,census,"904 KING AVE, PORTAGEVILLE, MO, 63873",36.432730487081,-89.699254616516,,"https://www.google.com/maps?q=36.432730487081,-89.699254616516"
+,potosi,Potosi,census,"1 TROJAN DR, POTOSI, MO, 63664",37.935368149736,-90.790443330036,,"https://www.google.com/maps?q=37.935368149736,-90.790443330036"
+1 MISSING,prairie-home,Prairie Home with Bunceton,missing,,,,no NCES match,
+1 MISSING,princeton,Princeton,missing,,,,"weak match only (ROLLING MEADOW AMISH SCHOOL, PRINCETON)",
+,principia,Principia with Whitfield,census,"13201 CLAYTON RD, SAINT LOUIS, MO, 63131",38.626233829948,-90.46735690347,,"https://www.google.com/maps?q=38.626233829948,-90.46735690347"
+,priory,Priory,census,"500 S MASON RD, SAINT LOUIS, MO, 63141",38.643806793378,-90.481463720335,,"https://www.google.com/maps?q=38.643806793378,-90.481463720335"
+1 MISSING,purdy,Purdy,missing,,,,no NCES match,
+,putnam-county,Putnam County,census,"803 S 20TH ST, UNIONVILLE, MO, 63565",40.467020201731,-93.006846728429,,"https://www.google.com/maps?q=40.467020201731,-93.006846728429"
+1 MISSING,puxico,Puxico,missing,,,,no NCES match,
+,raymore-peculiar,Raymore-Peculiar,census,"20801 S SCHOOL RD, PECULIAR, MO, 64078",38.75190751036,-94.459562547256,,"https://www.google.com/maps?q=38.75190751036,-94.459562547256"
+,raytown,Raytown,census,"6019 BLUE RIDGE BLVD, RAYTOWN, MO, 64133",39.014126054919,-94.460511208293,,"https://www.google.com/maps?q=39.014126054919,-94.460511208293"
+,raytown-south,Raytown South,census,"8211 STERLING AVE, RAYTOWN, MO, 64138",38.973428809968,-94.450991934083,,"https://www.google.com/maps?q=38.973428809968,-94.450991934083"
+,reeds-spring,Reeds Spring,census,"20277A STATE HWY 413, REEDS SPRING, MO, 65737",36.723337519135,-93.382174297643,,"https://www.google.com/maps?q=36.723337519135,-93.382174297643"
+,republic,Republic,census,"4370 S REPMO DR, REPUBLIC, MO, 65738",37.138155464494,-93.415785202077,,"https://www.google.com/maps?q=37.138155464494,-93.415785202077"
+1 MISSING,rich-hill,Rich Hill,missing,,,,"weak match only (HARMONY MENNONITE SCHOOL, RICH HILL)",
+1 MISSING,richland,Richland,missing,,,,no NCES match,
+1 MISSING,richland-essex,Richland (Essex),missing,,,,no NCES match,
+,richmond,Richmond,census,"451 E SOUTH ST, RICHMOND, MO, 64085",39.270545014078,-93.969715482985,,"https://www.google.com/maps?q=39.270545014078,-93.969715482985"
+1 MISSING,risco,Risco,missing,,,,no NCES match,
+,ritenour,Ritenour,census,"9100 SAINT CHARLES ROCK RD, SAINT LOUIS, MO, 63114",38.713390827921,-90.355300340423,,"https://www.google.com/maps?q=38.713390827921,-90.355300340423"
+,riverview-gardens,Riverview Gardens,census,"1218 SHEPLEY DR, SAINT LOUIS, MO, 63137",38.757691272398,-90.214103456914,,"https://www.google.com/maps?q=38.757691272398,-90.214103456914"
+,rock-bridge,Rock Bridge,census,"4303 S PROVIDENCE RD, COLUMBIA, MO, 65203",38.902808709641,-92.335106049259,,"https://www.google.com/maps?q=38.902808709641,-92.335106049259"
+1 MISSING,rock-port,Rock Port,missing,,,,no NCES match,
+,rockhurst,Rockhurst,census,"9301 STATE LINE RD, KANSAS CITY, MO, 64114",38.959838481781,-94.60804355442,,"https://www.google.com/maps?q=38.959838481781,-94.60804355442"
+2 ZIP CENTER,rockwood-summit,Rockwood Summit,zip_center,,38.5015,-90.4683,no NCES match,"https://www.google.com/maps?q=38.5015,-90.4683"
+,rolla,Rolla,census,"900 BULLDOG RUN, ROLLA, MO, 65401",37.949912815341,-91.767266880692,,"https://www.google.com/maps?q=37.949912815341,-91.767266880692"
+1 MISSING,roosevelt,Roosevelt,missing,,,,no NCES match,
+,rosati-kain,Rosati-Kain,nces,"ROSATI-KAIN HIGH SCHOOL, SAINT LOUIS",38.64197,-90.253411,,"https://www.google.com/maps?q=38.64197,-90.253411"
+2 ZIP CENTER,ruskin,Ruskin,zip_center,,38.9296,-94.5009,no NCES match,"https://www.google.com/maps?q=38.9296,-94.5009"
+,russellville,Russellville,census,"13600 RTE C, RUSSELLVILLE, MO, 65074",38.508668980923,-92.447807778178,,"https://www.google.com/maps?q=38.508668980923,-92.447807778178"
+3 CHECK,sacred-heart,Sacred Heart,nces,"SACRED HEART SCHOOL, POPLAR BLUFF",36.757713,-90.400305,close call vs SACRED HEART SCHOOL (TROY),"https://www.google.com/maps?q=36.757713,-90.400305"
+3 CHECK,salem,Salem,nces,"SALEM LUTHERAN SCHOOL, BLACK JACK",38.792812000000005,-90.26003,close call vs SALEM LUTHERAN SCHOOL (AFFTON),"https://www.google.com/maps?q=38.792812000000005,-90.26003"
+,salisbury,Salisbury,census,"1000 S MAPLE AVE, SALISBURY, MO, 65281",39.415222237516,-92.804474857644,,"https://www.google.com/maps?q=39.415222237516,-92.804474857644"
+1 MISSING,santa-fe,Santa Fe,missing,,,,no NCES match,
+,sarcoxie,Sarcoxie,census,"101 S 17TH ST, SARCOXIE, MO, 64862",37.06932944547,-94.130826946669,,"https://www.google.com/maps?q=37.06932944547,-94.130826946669"
+,savannah,Savannah,census,"701 STATE HWY E, SAVANNAH, MO, 64485",39.94473086454,-94.81553152429,,"https://www.google.com/maps?q=39.94473086454,-94.81553152429"
+,saxony-lutheran,Saxony Lutheran,nces,"SAXONY LUTHERAN HIGH SCHOOL, JACKSON",37.42613,-89.631811,,"https://www.google.com/maps?q=37.42613,-89.631811"
+,school-of-the-ozarks,School of the Ozarks,nces,"SCHOOL OF THE OZARKS, POINT LOOKOUT",36.616097,-93.238141,,"https://www.google.com/maps?q=36.616097,-93.238141"
+1 MISSING,schuyler-county,Schuyler County,missing,,,,no NCES match,
+2 ZIP CENTER,scotland-county,Scotland County,zip_center,,40.4619,-92.1851,no NCES match,"https://www.google.com/maps?q=40.4619,-92.1851"
+,scott-city,Scott City with Chaffee,census,"3000 MAIN ST, SCOTT CITY, MO, 63780",37.212839978936,-89.551200243141,,"https://www.google.com/maps?q=37.212839978936,-89.551200243141"
+1 MISSING,scott-county-central,Scott County Central,missing,,,,no NCES match,
+,seckman,Seckman,census,"2800 SECKMAN RD, IMPERIAL, MO, 63052",38.398494842902,-90.426673192173,,"https://www.google.com/maps?q=38.398494842902,-90.426673192173"
+1 MISSING,senath-hornersville,Senath-Hornersville,missing,,,,no NCES match,
+2 ZIP CENTER,seneca,Seneca,zip_center,,36.8408,-94.5781,no NCES match,"https://www.google.com/maps?q=36.8408,-94.5781"
+1 MISSING,seymour,Seymour,missing,,,,"weak match only (OZARK MENNONITE SCHOOL, SEYMOUR)",
+1 MISSING,sheldon,Sheldon,missing,,,,no NCES match,
+,sherwood,Sherwood,census,"33300 SHERWOOD DR, CREIGHTON, MO, 64739",38.513320047864,-94.084874885939,,"https://www.google.com/maps?q=38.513320047864,-94.084874885939"
+,sikeston,Sikeston,census,"200 PINE ST, SIKESTON, MO, 63801",36.877949850526,-89.573087152912,,"https://www.google.com/maps?q=36.877949850526,-89.573087152912"
+1 MISSING,silex,Silex,missing,,,,no NCES match,
+,skyline,Skyline,census,"20663 US HWY 65, URBANA, MO, 65767",37.905650081093,-93.189457650043,,"https://www.google.com/maps?q=37.905650081093,-93.189457650043"
+1 MISSING,slater,Slater,missing,,,,no NCES match,
+,sluh,SLUH,census,"4970 OAKLAND AVE, SAINT LOUIS, MO, 63110",38.628949643801,-90.26711992365,,"https://www.google.com/maps?q=38.628949643801,-90.26711992365"
+2 ZIP CENTER,smith-cotton,Smith-Cotton,zip_center,,38.6961,-93.2323,no NCES match,"https://www.google.com/maps?q=38.6961,-93.2323"
+1 MISSING,smithton,Smithton,missing,,,,no NCES match,
+,smithville,Smithville,census,"645 S COMMERCIAL AVE, SMITHVILLE, MO, 64089",39.377006924878,-94.579459412802,,"https://www.google.com/maps?q=39.377006924878,-94.579459412802"
+1 MISSING,soldan-international-studies,Soldan International Studies,missing,,,,no NCES match,
+2 ZIP CENTER,south-callaway,South Callaway,zip_center,,38.6998,-91.8868,no NCES match,"https://www.google.com/maps?q=38.6998,-91.8868"
+2 ZIP CENTER,south-harrison,South Harrison,zip_center,,40.2601,-94.0189,no NCES match,"https://www.google.com/maps?q=40.2601,-94.0189"
+1 MISSING,south-holt,South Holt,missing,,,,no NCES match,
+1 MISSING,south-iron,South Iron,missing,,,,no NCES match,
+1 MISSING,south-nodaway,South Nodaway,missing,,,,no NCES match,
+1 MISSING,south-pemiscot,South Pemiscot,missing,,,,no NCES match,
+,south-shelby,South Shelby,census,"4154 US HWY 36, SHELBINA, MO, 63468",39.709673679361,-92.107082198853,,"https://www.google.com/maps?q=39.709673679361,-92.107082198853"
+1 MISSING,southeast,Southeast,missing,,,,no NCES match,
+,southern-boone,Southern Boone,census,"14520 S CRUMP LN, ASHLAND, MO, 65010",38.779104812839,-92.262465316566,,"https://www.google.com/maps?q=38.779104812839,-92.262465316566"
+1 MISSING,southland,Southland,missing,,,,no NCES match,
+1 MISSING,southwest-livingston-county,Southwest (Livingston County) with Breckenridge,missing,,,,no NCES match,
+1 MISSING,southwest-washburn,Southwest (Washburn),missing,,,,no NCES match,
+1 MISSING,sparta,Sparta,missing,,,,no NCES match,
+1 MISSING,spokane,Spokane,missing,,,,"weak match only (FAITH CHRISTIAN SCHOOL, SPOKANE)",
+,springfield-catholic,Springfield Catholic,census,"2340 S EASTGATE AVE, SPRINGFIELD, MO, 65809",37.169649919196,-93.223765175829,,"https://www.google.com/maps?q=37.169649919196,-93.223765175829"
+,st-charles,St. Charles,census,"725 N KINGSHIGHWAY ST, SAINT CHARLES, MO, 63301",38.789478589195,-90.488686716741,,"https://www.google.com/maps?q=38.789478589195,-90.488686716741"
+,st-charles-west,St. Charles West,census,"3601 DROSTE RD, SAINT CHARLES, MO, 63301",38.802865385093,-90.533736421889,,"https://www.google.com/maps?q=38.802865385093,-90.533736421889"
+2 ZIP CENTER,st-clair,St. Clair,zip_center,,38.3299,-90.9713,no NCES match,"https://www.google.com/maps?q=38.3299,-90.9713"
+,st-dominic,St. Dominic,census,"31 ST DOMINIC DR, O FALLON, MO, 63366",38.805823712709,-90.721600370537,,"https://www.google.com/maps?q=38.805823712709,-90.721600370537"
+3 CHECK,st-elizabeth,St. Elizabeth,nces,"ST ELIZABETH ANN SETON SCHOOL, SPRINGFIELD",37.13659,-93.325001,,"https://www.google.com/maps?q=37.13659,-93.325001"
+,st-francis-borgia,St. Francis Borgia,census,"1000 BORGIA DR, WASHINGTON, MO, 63090",38.551138310209,-91.025617007301,,"https://www.google.com/maps?q=38.551138310209,-91.025617007301"
+,st-james,St. James,census,"101 E SCIOTO ST, SAINT JAMES, MO, 65559",37.995452749474,-91.612894806095,,"https://www.google.com/maps?q=37.995452749474,-91.612894806095"
+,st-joseph-christian,St. Joseph Christian,nces,"ST JOSEPH CHRISTIAN SCHOOL, SAINT JOSEPH",39.792860000000005,-94.7702,,"https://www.google.com/maps?q=39.792860000000005,-94.7702"
+,st-josephs-academy,St. Joseph's Academy,nces,"ST JOSEPH'S ACADEMY, SAINT LOUIS",38.62438,-90.40879100000001,,"https://www.google.com/maps?q=38.62438,-90.40879100000001"
+,st-marys-south-side,St. Mary's South Side,census,"4701 S GRAND BLVD, SAINT LOUIS, MO, 63111",38.57455969723,-90.249388235213,,"https://www.google.com/maps?q=38.57455969723,-90.249388235213"
+2 ZIP CENTER,st-michael-the-archangel,St. Michael the Archangel,zip_center,,38.9953,-94.3652,no NCES match,"https://www.google.com/maps?q=38.9953,-94.3652"
+,st-paul-lutheran-concordia,St. Paul Lutheran (Concordia),nces,"ST PAUL LUTHERAN HIGH SCHOOL, CONCORDIA",38.987489000000004,-93.56563,,"https://www.google.com/maps?q=38.987489000000004,-93.56563"
+,st-paul-lutheran-farmington,St. Paul Lutheran (Farmington),nces,"ST PAUL LUTHERAN HIGH SCHOOL, FARMINGTON",37.80522,-90.449211,,"https://www.google.com/maps?q=37.80522,-90.449211"
+,st-pius-x-festus,St. Pius X (Festus),census,"1030 SAINT PIUS DR, FESTUS, MO, 63028",38.201327162148,-90.394338446713,,"https://www.google.com/maps?q=38.201327162148,-90.394338446713"
+,st-pius-x-kansas-city,St. Pius X (Kansas City),census,"1500 NE 42ND TER, KANSAS CITY, MO, 64116",39.172031706074,-94.561251107654,,"https://www.google.com/maps?q=39.172031706074,-94.561251107654"
+,st-teresas-academy,St. Teresa's Academy,nces,"ST TERESA'S ACADEMY, KANSAS CITY",39.02586,-94.588971,,"https://www.google.com/maps?q=39.02586,-94.588971"
+,st-vincent,St. Vincent,census,"210 S WATERS ST, PERRYVILLE, MO, 63775",37.723913575973,-89.874147974482,,"https://www.google.com/maps?q=37.723913575973,-89.874147974482"
+,staley,Staley,census,"2800 NE SHOAL CREEK PKWY, KANSAS CITY, MO, 64156",39.286789646008,-94.540556220281,,"https://www.google.com/maps?q=39.286789646008,-94.540556220281"
+1 MISSING,stanberry,Stanberry,missing,,,,no NCES match,
+,ste-genevieve,Ste. Genevieve,census,"715 WASHINGTON ST, STE GENEVIEVE, MO, 63670",37.981264168994,-90.051553132,,"https://www.google.com/maps?q=37.981264168994,-90.051553132"
+1 MISSING,steam-academy,STEAM Academy,missing,,,,no NCES match,
+1 MISSING,steelville,Steelville,missing,,,,no NCES match,
+1 MISSING,stewartsville,Stewartsville,missing,,,,no NCES match,
+2 ZIP CENTER,stockton,Stockton with Sheldon,zip_center,,37.7241,-93.796,no NCES match,"https://www.google.com/maps?q=37.7241,-93.796"
+1 MISSING,stoutland,Stoutland,missing,,,,no NCES match,
+1 MISSING,stover,Stover,missing,,,,"weak match only (ST PAUL LUTHERAN SCHOOL, STOVER)",
+,strafford,Strafford,census,"211 W MCCABE ST, STRAFFORD, MO, 65757",37.270722889915,-93.119269385846,,"https://www.google.com/maps?q=37.270722889915,-93.119269385846"
+1 MISSING,sturgeon,Sturgeon,missing,,,,no NCES match,
+,sullivan,Sullivan,census,"1073 E VINE ST, SULLIVAN, MO, 63080",38.217078422962,-91.136332429155,,"https://www.google.com/maps?q=38.217078422962,-91.136332429155"
+1 MISSING,summersville,Summersville,missing,,,,"weak match only (OZARK SCHOOL, SUMMERSVILLE)",
+,summit-christian-academy,Summit Christian Academy,census,"1500 SW JEFFERSON ST, LEES SUMMIT, MO, 64081",38.892697177616,-94.377672067082,,"https://www.google.com/maps?q=38.892697177616,-94.377672067082"
+1 MISSING,sumner,Sumner,missing,,,,no NCES match,
+1 MISSING,sweet-springs,Sweet Springs,missing,,,,no NCES match,
+1 MISSING,tarkio,Tarkio,missing,,,,no NCES match,
+1 MISSING,"tarkio-with-fairfax,-craig","Tarkio with Fairfax, Craig",missing,,,,no NCES match,
+,thayer,Thayer,census,"401 WALNUT ST, THAYER, MO, 65791",36.523211319716,-91.541566380635,,"https://www.google.com/maps?q=36.523211319716,-91.541566380635"
+,thomas-jefferson-independent-day,Thomas Jefferson Independent Day,nces,"THOMAS JEFFERSON INDEPENDENT DAY SCHOOL, JOPLIN",37.09999,-94.46999100000001,,"https://www.google.com/maps?q=37.09999,-94.46999100000001"
+,timberland,Timberland,census,"559 E HWY N, WENTZVILLE, MO, 63385",38.767045208545,-90.845361617059,,"https://www.google.com/maps?q=38.767045208545,-90.845361617059"
+1 MISSING,tina-avalon,Tina-Avalon,missing,,,,no NCES match,
+1 MISSING,"tina-avalon-with-hale,-bosworth","Tina-Avalon with Hale, Bosworth",missing,,,,no NCES match,
+,tipton,Tipton,census,"334 US HWY 50, TIPTON, MO, 65081",38.650399807272,-92.776114186525,,"https://www.google.com/maps?q=38.650399807272,-92.776114186525"
+,trenton,Trenton,census,"1415 OKLAHOMA AVE, TRENTON, MO, 64683",40.081121338526,-93.600804578539,,"https://www.google.com/maps?q=40.081121338526,-93.600804578539"
+3 CHECK,tri-county,Tri-County,nces,"TRI-COUNTY CHRISTIAN SCHOOL, MACON",39.756993,-92.46496,,"https://www.google.com/maps?q=39.756993,-92.46496"
+,troy-buchanan,Troy Buchanan,census,"1190 OLD CAP AU GRIS RD, TROY, MO, 63379",38.977271167588,-90.956630423461,,"https://www.google.com/maps?q=38.977271167588,-90.956630423461"
+,truman,Truman,census,"3301 S NOLAND RD, INDEPENDENCE, MO, 64055",39.060499246403,-94.414756940537,,"https://www.google.com/maps?q=39.060499246403,-94.414756940537"
+1 MISSING,tuscumbia,Tuscumbia,missing,,,,no NCES match,
+1 MISSING,twin-rivers,Twin Rivers,missing,,,,no NCES match,
+,union,Union,census,"1217 W MAIN ST, UNION, MO, 63084",38.446761151183,-91.02636112648,,"https://www.google.com/maps?q=38.446761151183,-91.02636112648"
+1 MISSING,union-star,Union Star,missing,,,,no NCES match,
+,university-academy-charter,University Academy Charter with Ewing Marion Kauffman,census,"6801 HOLMES RD, KANSAS CITY, MO, 64131",39.003803563244,-94.579588116946,,"https://www.google.com/maps?q=39.003803563244,-94.579588116946"
+,university-city,University City,census,"7401 BALSON AVE, UNIVERSITY CITY, MO, 63130",38.664239035371,-90.328474628223,,"https://www.google.com/maps?q=38.664239035371,-90.328474628223"
+,ursuline-academy,Ursuline Academy,nces,"URSULINE ACADEMY, SAINT LOUIS",38.57705,-90.38802100000001,,"https://www.google.com/maps?q=38.57705,-90.38802100000001"
+,valle-catholic,Valle Catholic,census,"40 N 4TH ST, STE GENEVIEVE, MO, 63670",37.979883238371,-90.047743705644,,"https://www.google.com/maps?q=37.979883238371,-90.047743705644"
+3 CHECK,valley,Valley,nces,"PLEASANT VALLEY AMISH SCHOOL, SEYMOUR",37.228027000000004,-92.753259,,"https://www.google.com/maps?q=37.228027000000004,-92.753259"
+1 MISSING,valley-park,Valley Park,missing,,,,"weak match only (SACRED HEART ELEMENTARY SCHOOL, VALLEY PARK)",
+1 MISSING,van-buren,Van Buren,missing,,,,no NCES match,
+,van-far,Van-Far with Community,census,"2200 W US HWY 54, VANDALIA, MO, 63382",39.301033778992,-91.507842525723,,"https://www.google.com/maps?q=39.301033778992,-91.507842525723"
+,van-horn,Van Horn,census,"1109 S ARLINGTON AVE, INDEPENDENCE, MO, 64053",39.096754873639,-94.464143728031,,"https://www.google.com/maps?q=39.096754873639,-94.464143728031"
+1 MISSING,vashon,Vashon,missing,,,,no NCES match,
+,veritas-christian-academy,Veritas Christian Academy,census,"1145 TOM GINNEVER AVE, O FALLON, MO, 63366",38.821488197755,-90.671084144409,,"https://www.google.com/maps?q=38.821488197755,-90.671084144409"
+1 MISSING,verona,Verona,missing,,,,no NCES match,
+,versailles,Versailles,census,"913 W NEWTON ST, VERSAILLES, MO, 65084",38.431710439493,-92.851546989845,,"https://www.google.com/maps?q=38.431710439493,-92.851546989845"
+,vianney,Vianney,census,"1311 S KIRKWOOD RD, KIRKWOOD, MO, 63122",38.560974871982,-90.406997240876,,"https://www.google.com/maps?q=38.560974871982,-90.406997240876"
+1 MISSING,viburnum,Viburnum,missing,,,,no NCES match,
+1 MISSING,vienna,Vienna,missing,,,,"weak match only (VISITATION INTER-PARISH SCHOOL, VIENNA)",
+,villa-duchesne,Villa Duchesne,nces,"VILLA DUCHESNE SCHOOL, SAINT LOUIS",38.643563,-90.416416,,"https://www.google.com/maps?q=38.643563,-90.416416"
+,visitation-academy,Visitation Academy,nces,"VISITATION ACADEMY, SAINT LOUIS",38.6368,-90.440211,,"https://www.google.com/maps?q=38.6368,-90.440211"
+1 MISSING,walnut-grove,Walnut Grove,missing,,,,no NCES match,
+,warrensburg,Warrensburg,census,"1411 S RIDGEVIEW DR, WARRENSBURG, MO, 64093",38.741564908937,-93.711877993283,,"https://www.google.com/maps?q=38.741564908937,-93.711877993283"
+,warrenton,Warrenton,census,"803 PINCKNEY ST, WARRENTON, MO, 63383",38.802677060064,-91.131951989387,,"https://www.google.com/maps?q=38.802677060064,-91.131951989387"
+2 ZIP CENTER,warsaw,Warsaw,zip_center,,38.2431,-93.3819,no NCES match,"https://www.google.com/maps?q=38.2431,-93.3819"
+,washington,Washington,census,"600 BLUE JAY DR, WASHINGTON, MO, 63090",38.548542723308,-91.007585731791,,"https://www.google.com/maps?q=38.548542723308,-91.007585731791"
+,waynesville,Waynesville,census,"200 GW LN, WAYNESVILLE, MO, 65583",37.812797087318,-92.210355204018,,"https://www.google.com/maps?q=37.812797087318,-92.210355204018"
+1 MISSING,weaubleau,Weaubleau,missing,,,,no NCES match,
+,webb-city,Webb City,census,"621 N MADISON AVE, WEBB CITY, MO, 64870",37.151743764736,-94.474272797383,,"https://www.google.com/maps?q=37.151743764736,-94.474272797383"
+,webster-groves,Webster Groves,census,"100 SELMA AVE, SAINT LOUIS, MO, 63119",38.589296472961,-90.348863909273,,"https://www.google.com/maps?q=38.589296472961,-90.348863909273"
+1 MISSING,wellington-napoleon,Wellington-Napoleon,missing,,,,no NCES match,
+1 MISSING,wellsville-middletown,Wellsville-Middletown,missing,,,,no NCES match,
+1 MISSING,west-county,West County,missing,,,,no NCES match,
+1 MISSING,west-nodaway,West Nodaway,missing,,,,no NCES match,
+,west-plains,West Plains,census,"602 E OLDEN ST, WEST PLAINS, MO, 65775",36.734473836257,-91.844454594906,,"https://www.google.com/maps?q=36.734473836257,-91.844454594906"
+,west-platte,West Platte,census,"935 WASHINGTON ST, WESTON, MO, 64098",39.417955991577,-94.900712267029,,"https://www.google.com/maps?q=39.417955991577,-94.900712267029"
+,westminster-christian-academy,Westminster Christian Academy,census,"800 MARYVILLE CENTRE DR, TOWN AND COUNTRY, MO, 63017",38.638871003412,-90.498760406891,,"https://www.google.com/maps?q=38.638871003412,-90.498760406891"
+2 ZIP CENTER,westran,Westran,zip_center,,39.4354,-92.553,no NCES match,"https://www.google.com/maps?q=39.4354,-92.553"
+1 MISSING,wheatland,Wheatland,missing,,,,no NCES match,
+1 MISSING,wheaton,Wheaton,missing,,,,no NCES match,
+,whitfield,Whitfield,nces,"WHITFIELD SCHOOL, SAINT LOUIS",38.65377,-90.481711,,"https://www.google.com/maps?q=38.65377,-90.481711"
+,willard,Willard,census,"515 E JACKSON ST, WILLARD, MO, 65781",37.299647131718,-93.41929504957,,"https://www.google.com/maps?q=37.299647131718,-93.41929504957"
+,william-chrisman,William Chrisman,census,"1223 N NOLAND RD, INDEPENDENCE, MO, 64050",39.102952396472,-94.412681503748,,"https://www.google.com/maps?q=39.102952396472,-94.412681503748"
+,willow-springs,Willow Springs,census,"215 W 4TH ST, WILLOW SPRINGS, MO, 65793",36.994781475566,-91.969745438825,,"https://www.google.com/maps?q=36.994781475566,-91.969745438825"
+,windsor,Windsor,census,"210 NORTH ST, WINDSOR, MO, 65360",38.540562987068,-93.525368624503,,"https://www.google.com/maps?q=38.540562987068,-93.525368624503"
+,windsor-imperial,Windsor (Imperial),census,"6208 US HWY 61, IMPERIAL, MO, 63052",38.3634073446,-90.37510340323,,"https://www.google.com/maps?q=38.3634073446,-90.37510340323"
+,winfield,Winfield,census,"3920 E STATE HWY 47, WINFIELD, MO, 63389",38.989978529907,-90.750075466595,,"https://www.google.com/maps?q=38.989978529907,-90.750075466595"
+,winnetonka,Winnetonka,census,"5815 NE 48TH ST, KANSAS CITY, MO, 64119",39.180601111635,-94.509697746194,,"https://www.google.com/maps?q=39.180601111635,-94.509697746194"
+1 MISSING,winona,Winona,missing,,,,no NCES match,
+1 MISSING,winston,Winston,missing,,,,no NCES match,
+1 MISSING,woodland,Woodland,missing,,,,no NCES match,
+1 MISSING,worth-county,Worth County,missing,,,,no NCES match,
+,wright-city,Wright City,nces,"HIGH ROAD SCHOOL OF WRIGHT CITY, WRIGHT CITY",38.830692,-91.02682300000001,,"https://www.google.com/maps?q=38.830692,-91.02682300000001"
+1 MISSING,zalma,Zalma,missing,,,,no NCES match,
