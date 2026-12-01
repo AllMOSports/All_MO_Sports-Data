@@ -72,6 +72,10 @@ SPORTS = {   # label, classifications.json key, two-year season label (basketbal
     'spring_softball':  ('Spring Softball',  'Spring Softball',  False, 'runs'),
 }
 
+# Sports the page shows right now (fall + winter). Spring sports stay configured above and can be
+# switched back on by adding them here once they have more seasons of ratings and game history.
+ACTIVE = ['football', 'boys_soccer', 'girls_volleyball', 'fall_softball', 'boys_basketball', 'girls_basketball']
+
 # Official classes, used before the projected classes in classifications.json.
 # The newest season's ratings file classes come next (fall 2026 files carry official 2026-27 classes).
 OFFICIAL_CLASSES = 'classifications_2026-2027.json'   # Boys/Girls Basketball blocks
@@ -244,6 +248,37 @@ def build_ratings(sport):
     return out, league, years_used
 
 
+# ------------------------------------------------------------------ program history (for the outlook)
+def history_sources(sport):
+    """Every season with ratings: all years in the sport's history file plus newer single-season files."""
+    srcs = {}
+    for yr, src in SEASONS[sport]:
+        if src[0] == 'hist':
+            d = load_cached(src[1], src[2]) or {}
+            for se in d.get('seasons', []):
+                if se.get('year') is not None:
+                    srcs.setdefault(se['year'], src)
+    for yr, src in SEASONS[sport]:
+        if src[0] == 'flat':
+            srcs[yr] = src
+    return dict(sorted(srcs.items()))
+
+
+def build_history(sport):
+    """slug -> {year: ovr}"""
+    out = {}
+    for yr, src in history_sources(sport).items():
+        best = {}
+        for t in season_teams(src, yr):
+            sl = slug_of(t.get('school'))
+            if sl and t.get('ovr_rating') is not None:
+                if sl not in best or t['ovr_rating'] > best[sl]:
+                    best[sl] = t['ovr_rating']
+        for sl, v in best.items():
+            out.setdefault(sl, {})[yr] = round(v, 2)
+    return out
+
+
 # ------------------------------------------------------------------ games (head-to-head)
 def _int(v):
     try:
@@ -318,24 +353,31 @@ def load_games(sport):
 
 
 def build_h2h(sport):
+    """-> (h2h, records) ; records = {slug: {season: [wins, losses, ties]}}"""
     games = load_games(sport)
     seen = set()
-    h2h = {}
+    h2h, rec = {}, {}
     unknown = set()
+    n = 0
     for season, date, t1, s1, t2, s2 in games:
         a, b = slug_of(t1), slug_of(t2)
-        if not a or not b or a == b:
-            if not a:
-                unknown.add(t1)
-            if not b:
-                unknown.add(t2)
+        if a == b:
             continue
-        if a > b:
-            a, b, s1, s2 = b, a, s2, s1
-        key = (season, date[:10], a, b, s1, s2)
+        na, nb = (a or 'x:' + (t1 or '')), (b or 'x:' + (t2 or ''))
+        if na > nb:
+            na, nb, a, b, s1, s2 = nb, na, b, a, s2, s1
+        key = (season, date[:10], na, nb, s1, s2)
         if key in seen:             # schedule files list every game twice
             continue
         seen.add(key)
+        n += 1
+        for me, ms, os_ in ((a, s1, s2), (b, s2, s1)):
+            if me:
+                r = rec.setdefault(me, {}).setdefault(season, [0, 0, 0])
+                r[0 if ms > os_ else (1 if ms < os_ else 2)] += 1
+        if not a or not b:
+            unknown.add(t1 if not a else t2)
+            continue
         r = h2h.setdefault(f'{a}|{b}', [0, 0, 0, 0, 0, '', 0, 0])
         r[0] += 1
         if s1 > s2:
@@ -346,9 +388,9 @@ def build_h2h(sport):
             r[3] += 1
         if (season, date) >= (r[4], r[5]):
             r[4], r[5], r[6], r[7] = season, date[:10], s1, s2
-    print(f'  {sport}: {len(seen)} games, {len(h2h)} matchups'
-          + (f' ({len(unknown)} out-of-state/unmatched names skipped)' if unknown else ''))
-    return h2h
+    print(f'  {sport}: {n} games, {len(h2h)} matchups'
+          + (f' ({len(unknown)} out-of-state/unmatched names: not in head-to-head)' if unknown else ''))
+    return h2h, rec
 
 
 # ------------------------------------------------------------------ football extras
@@ -390,7 +432,8 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     have_logos = os.path.isdir('logos_main2')
     index = []
-    for sport, (label, _, _, unit) in SPORTS.items():
+    for sport in ACTIVE:
+        label, _, _, unit = SPORTS[sport]
         print(f'{label}:')
         ratings, league, years = build_ratings(sport)
         if not ratings:
@@ -426,7 +469,15 @@ def main():
             for s, t in teams.items():
                 if s in recs:
                     t['rec'] = recs[s]
-        h2h = build_h2h(sport)
+        h2h, records = build_h2h(sport)
+        hist = build_history(sport)
+        for sl, t in teams.items():
+            hy = hist.get(sl, {})
+            rows = []
+            for yr in sorted(hy):
+                r = records.get(sl, {}).get(yr)
+                rows.append([yr, hy[yr]] + ([r[0], r[1]] + ([r[2]] if r[2] else []) if r else []))
+            t['hist'] = rows                    # [season, ovr, wins, losses(, ties)]
         h2h_years = sorted({v[4] for v in h2h.values()}) if h2h else []
         out = {
             'sport': sport, 'label': label, 'unit': unit,
@@ -441,7 +492,9 @@ def main():
         }
         with open(os.path.join(OUT, f'{sport}.json'), 'w', encoding='utf-8') as f:
             json.dump(out, f, separators=(',', ':'))
-        print(f'  {len(teams)} teams, seasons {out["seasons"]}, league avg {league}')
+        print(f'  {len(teams)} teams, seasons {out["seasons"]}, league avg {league}, '
+              f'history {min(y for t in teams.values() for y, *_ in t["hist"])}-{max(y for t in teams.values() for y, *_ in t["hist"])}, '
+              f'{sum(1 for t in teams.values() if len(t["hist"]) >= 5)} teams with 5+ seasons')
         index.append({'key': sport, 'label': label, 'teams': len(teams), 'seasons': out['seasons'],
                       'h2h': bool(h2h)})
     with open(os.path.join(OUT, 'index.json'), 'w', encoding='utf-8') as f:
