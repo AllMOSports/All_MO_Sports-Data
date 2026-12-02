@@ -1,0 +1,144 @@
+# All MO Sports - daily data audit settings (used by scripts/Site_Audit.py)
+# ------------------------------------------------------------
+# Edit this file to add a sport, roll a season over, or tune what counts as a problem.
+# No code changes needed.
+
+brand: All MO Sports
+report_to: allmosports63775@gmail.com
+timezone: America/Chicago
+
+# Send the morning email even when nothing new turned up (a one-line "all clear"),
+# so a missing email means the audit itself did not run.
+email_when_clean: true
+
+# Max examples listed per problem type in the email (the full list is in the report file).
+max_examples: 12
+
+# A live sport's data counts as stale when it hasn't been rebuilt in this many hours.
+stale_hours: 30
+
+# We have MORE games than MSHSAA for a team: usually MSHSAA just hasn't posted them yet.
+# Only report it once it has lasted this many days.
+extra_games_grace_days: 4
+
+# A game dated this many days ago or more with no score is reported as a missing result.
+missing_result_days: 3
+
+# Data-repo files rebuilt every day. Reported as stale after stale_hours.
+# tz is the time zone of the "generated" time when the file doesn't include one.
+daily_outputs:
+  - {name: Homepage data,    file: output/homepage/now.json,                  field: generated, tz: America/Chicago}
+  - {name: All MO Sports Cup, file: output/cup/all_mo_sports_cup_2026-27.json, field: generated, tz: America/Chicago}
+
+# Ratings/games/schedule files per sport.
+#   repo:            the sport's ratings repo in the AllMOSports org
+#   season_records:  MSHSAA's official records (from Scrape_MSHSAA_Season_Records_2026-2027.py)
+#   live:            first and last dates the sport's data should be updating nightly
+#   copies:          data-repo files that should match the sport repo's schedule exactly
+#   max_score:       highest believable score for one team (forfeits aside)
+#   min_score:       lowest believable score for one team that actually played (0 = no floor)
+#   ties:            can a game end tied?
+#   one_game_per_day: should a team never play twice on the same date?
+#   ovr_is_off_plus_def: OVR rating should equal OFF + DEF
+#   official_classes: where the season's official class/district list lives
+#                     ({repo_file: ...} in the sport repo, or {data_file: ..., label: ...} in this repo)
+#   skip_mshsaa_classes: MSHSAA classes we don't rate (left out of the records check)
+#   schedule_local:  read the schedule from this repo instead of the sport repo
+sports:
+  football:
+    label: Football
+    repo: football-ratings-2026
+    ratings: football_ratings_2026.json
+    games: football_games_2026_all.json
+    schedule_local: output/football_schedule_2026.json   # the sport repo's copy stopped updating Oct 5
+    season_records: output/season_records/football_season_records.json
+    official_classes: {repo_file: classifications.json}
+    skip_mshsaa_classes: [8-Man]
+    live: [2026-08-20, 2026-12-06]
+    max_score: 100
+    min_score: 0
+    ties: false
+    one_game_per_day: true
+    ovr_is_off_plus_def: true
+
+  boys_basketball:
+    label: Boys Basketball
+    repo: Boys_Basketball_Ratings_2026-2027
+    ratings: boys_basketball_ratings_2026.json
+    games: boys_basketball_games_2026_all.json
+    schedule: boys_basketball_schedule_2026.json
+    season_records: output/season_records/boys_basketball_season_records.json
+    official_classes: {data_file: classifications_2026-2027.json, label: Boys Basketball}
+    live: [2026-11-16, 2027-03-15]
+    max_score: 140
+    min_score: 6
+    ties: false
+    one_game_per_day: false   # holiday tournaments occasionally double up
+    ovr_is_off_plus_def: true
+
+  girls_basketball:
+    label: Girls Basketball
+    repo: Girls_Basketball_Ratings_2026-2027
+    ratings: girls_basketball_ratings_2026.json
+    games: girls_basketball_games_2026_all.json
+    schedule: girls_basketball_schedule_2026.json
+    season_records: output/season_records/girls_basketball_season_records.json
+    official_classes: {data_file: classifications_2026-2027.json, label: Girls Basketball}
+    live: [2026-11-16, 2027-03-15]
+    max_score: 130
+    min_score: 4
+    ties: false
+    one_game_per_day: false
+    ovr_is_off_plus_def: true
+
+  boys_soccer:
+    label: Boys Soccer
+    repo: Boys_Soccer_Ratings_2026
+    ratings: boys_soccer_ratings_2026.json
+    games: boys_soccer_games_2026_all.json
+    schedule: boys_soccer_schedule_2026.json
+    season_records: output/season_records/boys_soccer_season_records.json
+    official_classes: {repo_file: classifications.json}
+    live: [2026-08-20, 2026-11-22]
+    max_score: 20
+    min_score: 0
+    ties: true
+    one_game_per_day: false
+    ovr_is_off_plus_def: true
+
+  girls_volleyball:
+    label: Girls Volleyball
+    repo: Girls_Volleyball_Ratings_2026
+    ratings: girls_volleyball_ratings_2026.json
+    games: girls_volleyball_games_2026_all.json
+    schedule: girls_volleyball_schedule_2026.json
+    season_records: output/season_records/girls_volleyball_season_records.json
+    official_classes: {repo_file: classifications.json}
+    live: [2026-08-15, 2026-11-08]
+    max_score: 3            # sets won
+    min_score: 0
+    ties: true              # pool-play splits
+    one_game_per_day: false
+    ovr_is_off_plus_def: true
+
+  fall_softball:
+    label: Fall Softball
+    repo: Fall_Softball_Ratings_2026
+    ratings: fall_softball_ratings_2026.json
+    games: fall_softball_games_2026_all.json
+    schedule: fall_softball_schedule_2026.json
+    season_records: output/season_records/fall_softball_season_records.json
+    official_classes: {repo_file: classifications.json}
+    live: [2026-08-20, 2026-10-31]
+    max_score: 40
+    min_score: 0
+    ties: true
+    one_game_per_day: false
+    ovr_is_off_plus_def: true
+
+# Problems to stop reporting: list issue keys (or the start of one) from
+# output/audit/issues_latest.json. Example: "extra_games:girls_volleyball:" silences that whole group.
+ignore: []
+
+# Spring sports: add baseball, girls_soccer and spring_softball here (same fields)
+# once their 2027 ratings repos exist.
