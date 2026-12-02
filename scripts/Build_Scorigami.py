@@ -295,7 +295,7 @@ def build(key, cur):
     print(f'{cfg["name"]}: {len(games):,} games, {len(scores):,} distinct scores, '
           f'{len(club)} new in {label(cur, cfg["two_year"])} -> {path} ({os.path.getsize(path) / 1024:.0f} KB)')
     return {'name': cfg['name'], 'season_label': label(cur, cfg['two_year']), 'new_since': new_since,
-            'season_total': len(club)}
+            'season_total': len(club), 'first_label': data['first_label'], 'totals': data['totals']}
 
 
 # ---------------------------------------------------------------- daily email
@@ -329,7 +329,192 @@ def email_report(results, failed):
     return subject, '\n'.join(lines)
 
 
-def send_email(subject, body):
+# ---------------------------------------------------------------- auto graphics
+# A 1080x1350 PNG per sport whenever that sport has new Scorigamis since the last
+# run. Saved to output/scorigami/graphics/ and attached to the daily email.
+GRAPHIC_SPORTS = ('boys_basketball', 'girls_basketball')    # add 'football' to include it
+ASSETS = os.path.join(ROOT, 'assets', 'scorigami')           # fonts + All MO Sports logo
+TEAM_LOGOS = os.path.join(ROOT, 'logos_main2')
+GFX_DIR = os.path.join(OUT_DIR, 'graphics')
+NAVY, SUBC, GOLD, SOFT, LINE = (16, 30, 58), (85, 97, 125), (235, 172, 48), (244, 246, 250), (221, 226, 236)
+_logo_index = None
+
+
+def _slug(name):
+    return re.sub(r'[^a-z0-9]+', '-', name.lower().replace('.', '').replace("'", '')).strip('-')
+
+
+def nice_team(name):
+    """'Pocahontas(Pocahontas, AR)' -> 'Pocahontas (AR)' for out-of-state opponents."""
+    m = re.match(r'^(.*?)\s*\(([^()]*),\s*([A-Z]{2})\)\s*$', name)
+    if m:
+        return f'{m.group(1).strip()} ({m.group(3)})'
+    return name
+
+
+def team_logo_path(name):
+    """schools.json names first (both display and MSHSAA spellings), then a plain slug."""
+    global _logo_index
+    if _logo_index is None:
+        _logo_index = {}
+        try:
+            schools = json.load(open(os.path.join(ROOT, 'output', 'schools.json'), encoding='utf-8'))['schools']
+            for slug, sc in schools.items():
+                for nm in (sc.get('name'), sc.get('mshsaa_name')):
+                    if nm:
+                        _logo_index[nm.lower()] = slug
+        except Exception:
+            pass
+    base = name.split(' with ')[0].split('(')[0].strip()
+    for cand in (_logo_index.get(name.lower()), _logo_index.get(base.lower()), _slug(name), _slug(base)):
+        if cand:
+            p = os.path.join(TEAM_LOGOS, cand + '.png')
+            if os.path.exists(p):
+                return p
+    return None
+
+
+def make_graphic(key, r, totals):
+    """Draw one sport's 'New Scorigami' graphic; returns the PNG path or None."""
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+    except ImportError:
+        print('  (graphic skipped: Pillow not installed)')
+        return None
+    games = r['new_since'] or []
+    if not games:
+        return None
+    def font(n, size):
+        return ImageFont.truetype(os.path.join(ASSETS, n), size)
+    try:
+        B8 = lambda z: font('barlow-condensed-latin-800-normal.ttf', z)
+        B7 = lambda z: font('barlow-condensed-latin-700-normal.ttf', z)
+        I5 = lambda z: font('inter-latin-500-normal.ttf', z)
+        I7 = lambda z: font('inter-latin-700-normal.ttf', z)
+        B8(10)
+    except OSError:
+        print(f'  (graphic skipped: fonts missing in {ASSETS})')
+        return None
+
+    W, H, M = 1080, 1350, 56
+    img = Image.new('RGB', (W, H), 'white')
+    d = ImageDraw.Draw(img)
+
+    def fit(text, fnt_fn, size, maxw, minsize=18):
+        while size > minsize and d.textlength(text, font=fnt_fn(size)) > maxw:
+            size -= 1
+        f = fnt_fn(size)
+        if d.textlength(text, font=f) <= maxw:
+            return text, f
+        while text and d.textlength(text + '…', font=f) > maxw:
+            text = text[:-1]
+        return text + '…', f
+
+    # header
+    d.rectangle([M, 70, M + 40, 77], fill=GOLD)
+    d.text((M + 54, 74), f"MISSOURI HS {r['name'].upper()}", font=B7(30), fill=NAVY, anchor='lm')
+    n = len(games)
+    d.text((M - 3, 96), 'NEW SCORIGAMI' + ('S' if n > 1 else ''), font=B8(108), fill=NAVY)
+    d.text((M, 222), f"{n} final score{'s' if n > 1 else ''} that had never happened before",
+           font=I5(28), fill=SUBC)
+    d.text((M, 258), f"in Missouri since {r['first_label']}", font=I5(28), fill=SUBC)
+    try:
+        lg = Image.open(os.path.join(ASSETS, 'all-mo-sports-logo.png')).convert('RGBA')
+        lg.thumbnail((170, 170))
+        img.paste(lg, (W - M - lg.width + 6, 52), lg)
+    except Exception:
+        pass
+
+    # game cards: bigger when there are fewer, block centered in the space
+    MAXC = 7
+    shown = games[-MAXC:] if n > MAXC else games      # newest if there are too many
+    top, bottom, gap = 320, 1196, 18
+    ch = int(min(290, (bottom - top - gap * (len(shown) - 1)) / len(shown)))
+    used = ch * len(shown) + gap * (len(shown) - 1)
+    y = top + (bottom - top - used) // 2
+
+    def wrap2(text, fnt, maxw):
+        words, lines, cur = text.split(), [], ''
+        for w_ in words:
+            t = (cur + ' ' + w_).strip()
+            if d.textlength(t, font=fnt) <= maxw or not cur:
+                cur = t
+            else:
+                lines.append(cur); cur = w_
+        lines.append(cur)
+        if len(lines) > 2:
+            rest = ' '.join(lines[1:])
+            while rest and d.textlength(rest + '…', font=fnt) > maxw:
+                rest = rest[:-1]
+            lines = [lines[0], rest + '…']
+        return lines
+
+    for g in shown:
+        d.rounded_rectangle([M, y, W - M, y + ch], radius=20, fill=SOFT)
+        pad = max(16, int(ch * 0.11))
+        pw = int(max(210, min(290, ch * 1.2)))
+        d.rounded_rectangle([M + pad, y + pad, M + pad + pw, y + ch - pad], radius=16, fill=GOLD)
+        sc_text, sc_font = fit(g['score'], B8, int(min(150, ch * 0.5)), pw - 28, 30)
+        d.text((M + pad + pw / 2, y + ch / 2 + 3), sc_text, font=sc_font, fill=NAVY, anchor='mm')
+        x = M + pad + pw + 26
+        ls = min(ch - 2 * pad, 124)
+        lp = team_logo_path(g['w'])
+        if lp:
+            try:
+                tl = Image.open(lp).convert('RGBA')
+                tl.thumbnail((ls - 8, ls - 8))
+                tile = Image.new('RGBA', (ls, ls), (255, 255, 255, 255))
+                tile.paste(tl, ((ls - tl.width) // 2, (ls - tl.height) // 2), tl)
+                mask = Image.new('L', (ls, ls), 0)
+                ImageDraw.Draw(mask).rounded_rectangle([0, 0, ls - 1, ls - 1], radius=14, fill=255)
+                ly = int(y + (ch - ls) / 2)
+                img.paste(tile, (x, ly), mask)
+                d.rounded_rectangle([x, ly, x + ls - 1, ly + ls - 1], radius=14, outline=LINE, width=2)
+                x += ls + 22
+            except Exception:
+                pass
+        tw = W - M - 26 - x
+        wsz, lsz, dsz = int(min(50, max(30, ch * 0.24))), int(min(34, max(24, ch * 0.17))), int(min(27, max(20, ch * 0.13)))
+        wt, wf = fit(nice_team(g['w']), I7, wsz, tw, 20)
+        ltext = 'def. ' + nice_team(g['l'])
+        lsz = max(20, lsz)
+        while True:   # shrink before truncating: one line if possible, else two
+            lf = I5(lsz)
+            llines = wrap2(ltext, lf, tw)
+            if (len(llines) == 1 or not llines[-1].endswith('…')) or lsz <= 20:
+                if len(llines) == 1 or lsz <= 24 or d.textlength(ltext, font=I5(lsz - 4)) > tw:
+                    break
+            lsz -= 2
+        df = I5(max(18, dsz))
+        dt = f"{MON[int(g['date'][5:7]) - 1]} {int(g['date'][8:])}, {g['date'][:4]}"
+        hw, hl, hd = wf.size * 1.25, lf.size * 1.3, df.size * 1.3
+        block = hw + hl * len(llines) + 6 + hd
+        ty = y + (ch - block) / 2
+        d.text((x, ty), wt, font=wf, fill=NAVY); ty += hw
+        for ln in llines:
+            d.text((x, ty), ln, font=lf, fill=NAVY); ty += hl
+        d.text((x, ty + 6), dt, font=df, fill=SUBC)
+        y += ch + gap
+
+    # footer
+    extra = f'  ·  +{n - MAXC} more on the site' if n > MAXC else ''
+    d.text((M, 1222), f"{r['season_total']} new so far in {r['season_label']}  ·  "
+           f"{totals['unique']:,} different final scores since {r['first_label']}{extra}",
+           font=I5(22), fill=SUBC)
+    d.line([M, 1268, W - M, 1268], fill=LINE, width=2)
+    d.text((M, 1300), 'Since ' + r['first_label'] + '. Forfeits and JV opponents excluded.',
+           font=I5(20), fill=SUBC, anchor='lm')
+    d.text((W - M, 1300), 'allmosports.com  ·  @All_MO_Sports', font=I7(22), fill=NAVY, anchor='rm')
+
+    os.makedirs(GFX_DIR, exist_ok=True)
+    stamp = datetime.now(timezone.utc).strftime('%Y-%m-%d')
+    path = os.path.join(GFX_DIR, f'{key}_scorigami_{stamp}.png')
+    img.save(path, optimize=True)
+    print(f'  graphic: {path}')
+    return path
+
+
+def send_email(subject, body, attachments=()):
     import smtplib
     from email.message import EmailMessage
     user = os.environ.get('GMAIL_USER')
@@ -338,10 +523,15 @@ def send_email(subject, body):
     if not user or not pw:
         print('(email not sent: GMAIL_USER / GMAIL_APP_PASSWORD not set)')
         print(subject); print(body)
+        if attachments:
+            print('attachments:', ', '.join(attachments))
         return
     msg = EmailMessage()
     msg['Subject'], msg['From'], msg['To'] = subject, f'All MO Sports <{user}>', to
     msg.set_content(body)
+    for ap in attachments:
+        with open(ap, 'rb') as f:
+            msg.add_attachment(f.read(), maintype='image', subtype='png', filename=os.path.basename(ap))
     with smtplib.SMTP_SSL('smtp.gmail.com', 465, timeout=60) as smtp:
         smtp.login(user, pw)
         smtp.send_message(msg)
@@ -365,9 +555,21 @@ def main():
         except Exception as e:
             failed.append(key)
             print(f'!! {key} failed: {e}')
+    graphics = []
+    for key, r in results.items():
+        if key in GRAPHIC_SPORTS:
+            try:
+                gp = make_graphic(key, r, r['totals'])
+                if gp:
+                    graphics.append(gp)
+            except Exception as e:
+                print(f'!! {key} graphic failed: {e}')
     if a.email:
         try:
-            send_email(*email_report(results, failed))
+            subject, body = email_report(results, failed)
+            if graphics:
+                body += '\n\nGraphics attached: ' + ', '.join(os.path.basename(g) for g in graphics)
+            send_email(subject, body, graphics)
         except Exception as e:
             print(f'!! email failed: {e}')
             failed.append('email')
