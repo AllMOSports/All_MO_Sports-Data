@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T15:26:30",
+ "generated": "2026-12-02T15:44:38",
  "day": "2026-12-02",
  "right_now": {
   "module": "playoffs"
@@ -146,94 +146,72 @@
  },
  "games_tonight": [
   {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-02",
-   "teams": [
-    {
-     "name": "Crocker",
-     "slug": "crocker",
-     "class": 2,
-     "class_rank": 8,
-     "class_size": 102
-    },
-    {
-     "name": "Dixon",
-     "slug": "dixon",
-     "class": 3,
-     "class_rank": 6,
-     "class_size": 91
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    50,
-    49
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.9001
-  },
-  {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-02",
-   "teams": [
-    {
-     "name": "Glasgow",
-     "slug": "glasgow",
-     "class": 2,
-     "class_rank": 12,
-     "class_size": 102
-    },
-    {
-     "name": "Marceline",
-     "slug": "marceline",
-     "class": 2,
-     "class_rank": 13,
-     "class_size": 102
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    44,
-    43
-   ],
-   "district_game": true,
-   "postseason": false,
-   "score": 0.8755
-  },
-  {
    "sport": "boys_basketball",
    "sport_label": "Boys basketball",
    "gender": "Boys",
    "date": "2026-12-02",
    "teams": [
     {
-     "name": "St. Michael the Archangel",
-     "slug": "st-michael-the-archangel",
-     "class": 4,
-     "class_rank": 9,
-     "class_size": 93
+     "name": "Battle",
+     "slug": "battle",
+     "class": 5,
+     "class_rank": 6,
+     "class_size": 64,
+     "state_rank": 24,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/battle.png"
     },
     {
-     "name": "Center",
-     "slug": "center",
-     "class": 4,
-     "class_rank": 13,
-     "class_size": 93
+     "name": "Francis Howell Central",
+     "slug": "francis-howell-central",
+     "class": 6,
+     "class_rank": 20,
+     "class_size": 64,
+     "state_rank": 31,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/francis-howell-central.png"
     }
    ],
    "favored": 0,
    "proj": [
-    56,
-    53
+    73,
+    70
    ],
-   "district_game": true,
+   "district_game": false,
    "postseason": false,
-   "score": 0.8422
+   "score": 0.8975
+  },
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-02",
+   "teams": [
+    {
+     "name": "Park Hill",
+     "slug": "park-hill",
+     "class": 6,
+     "class_rank": 19,
+     "class_size": 64,
+     "state_rank": 31,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/park-hill.png"
+    },
+    {
+     "name": "Lee's Summit",
+     "slug": "lees-summit",
+     "class": 6,
+     "class_rank": 20,
+     "class_size": 64,
+     "state_rank": 32,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/lees-summit.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    49,
+    48
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.8954
   },
   {
    "sport": "girls_basketball",
@@ -246,14 +224,18 @@
      "slug": "west-plains",
      "class": 5,
      "class_rank": 3,
-     "class_size": 64
+     "class_size": 64,
+     "state_rank": 13,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/west-plains.png"
     },
     {
      "name": "Miller",
      "slug": "miller",
      "class": 2,
      "class_rank": 4,
-     "class_size": 102
+     "class_size": 102,
+     "state_rank": 43,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/miller.png"
     }
    ],
    "favored": 0,
@@ -263,7 +245,7 @@
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.801
+   "score": 0.8176
   },
   {
    "sport": "girls_basketball",
@@ -272,28 +254,32 @@
    "date": "2026-12-02",
    "teams": [
     {
-     "name": "Osceola",
-     "slug": "osceola",
-     "class": 2,
-     "class_rank": 16,
-     "class_size": 102
+     "name": "Raymore-Peculiar",
+     "slug": "raymore-peculiar",
+     "class": 6,
+     "class_rank": 27,
+     "class_size": 64,
+     "state_rank": 52,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/raymore-peculiar.png"
     },
     {
-     "name": "Crest Ridge",
-     "slug": "crest-ridge",
-     "class": 2,
-     "class_rank": 19,
-     "class_size": 102
+     "name": "North Kansas City",
+     "slug": "north-kansas-city",
+     "class": 6,
+     "class_rank": 30,
+     "class_size": 64,
+     "state_rank": 67,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/north-kansas-city.png"
     }
    ],
    "favored": 0,
    "proj": [
-    47,
-    46
+    52,
+    48
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.7476
+   "score": 0.7801
   },
   {
    "sport": "boys_basketball",
@@ -302,28 +288,32 @@
    "date": "2026-12-02",
    "teams": [
     {
-     "name": "St. James",
-     "slug": "st-james",
+     "name": "St. Michael the Archangel",
+     "slug": "st-michael-the-archangel",
      "class": 4,
-     "class_rank": 11,
-     "class_size": 93
+     "class_rank": 9,
+     "class_size": 93,
+     "state_rank": 66,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/st-michael-the-archangel.png"
     },
     {
-     "name": "Salem",
-     "slug": "salem",
+     "name": "Center",
+     "slug": "center",
      "class": 4,
-     "class_rank": 20,
-     "class_size": 93
+     "class_rank": 13,
+     "class_size": 93,
+     "state_rank": 90,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/center.png"
     }
    ],
    "favored": 0,
    "proj": [
     56,
-    50
+    53
    ],
    "district_game": true,
    "postseason": false,
-   "score": 0.7181
+   "score": 0.7585
   },
   {
    "sport": "boys_basketball",
@@ -332,28 +322,32 @@
    "date": "2026-12-02",
    "teams": [
     {
-     "name": "Westran",
-     "slug": "westran",
-     "class": 2,
-     "class_rank": 15,
-     "class_size": 110
+     "name": "St. Dominic",
+     "slug": "st-dominic",
+     "class": 5,
+     "class_rank": 5,
+     "class_size": 64,
+     "state_rank": 20,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/st-dominic.png"
     },
     {
-     "name": "Harrisburg",
-     "slug": "harrisburg",
-     "class": 2,
-     "class_rank": 23,
-     "class_size": 110
+     "name": "Hickman",
+     "slug": "hickman",
+     "class": 6,
+     "class_rank": 40,
+     "class_size": 64,
+     "state_rank": 79,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/hickman.png"
     }
    ],
    "favored": 0,
    "proj": [
-    54,
-    50
+    67,
+    53
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.6974
+   "score": 0.7441
   },
   {
    "sport": "girls_basketball",
@@ -362,28 +356,66 @@
    "date": "2026-12-02",
    "teams": [
     {
-     "name": "Montgomery County",
-     "slug": "montgomery-county",
-     "class": 3,
-     "class_rank": 26,
-     "class_size": 91
+     "name": "Crocker",
+     "slug": "crocker",
+     "class": 2,
+     "class_rank": 8,
+     "class_size": 102,
+     "state_rank": 92,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/crocker.png"
     },
     {
-     "name": "Hermann",
-     "slug": "hermann",
+     "name": "Dixon",
+     "slug": "dixon",
      "class": 3,
-     "class_rank": 27,
-     "class_size": 91
+     "class_rank": 6,
+     "class_size": 91,
+     "state_rank": 93,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/dixon.png"
     }
    ],
    "favored": 0,
    "proj": [
-    43,
-    42
+    50,
+    49
    ],
-   "district_game": true,
+   "district_game": false,
    "postseason": false,
-   "score": 0.659
+   "score": 0.7066
+  },
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-02",
+   "teams": [
+    {
+     "name": "Park Hill South",
+     "slug": "park-hill-south",
+     "class": 6,
+     "class_rank": 21,
+     "class_size": 64,
+     "state_rank": 36,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/park-hill-south.png"
+    },
+    {
+     "name": "Grandview",
+     "slug": "grandview",
+     "class": 5,
+     "class_rank": 24,
+     "class_size": 64,
+     "state_rank": 95,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/grandview.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    50,
+    37
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.6855
   }
  ],
  "games_last_night": [],
