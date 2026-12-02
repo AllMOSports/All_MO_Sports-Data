@@ -42,6 +42,12 @@
     "kind": "district_title",
     "sport": "football",
     "headline": "Blue Springs wins the Class 6 District 6 football title"
+   },
+   {
+    "week_end": "2026-11-29",
+    "kind": "playoff_loss",
+    "sport": "football",
+    "headline": "Blue Springs's football season ends in the state semifinal at 10-3"
    }
   ],
   "rockhurst:all": [
@@ -50,6 +56,12 @@
     "kind": "district_title",
     "sport": "football",
     "headline": "Rockhurst wins the Class 6 District 7 football title"
+   },
+   {
+    "week_end": "2026-11-29",
+    "kind": "playoff_win",
+    "sport": "football",
+    "headline": "Rockhurst football wins its state semifinal and moves on to the state final"
    }
   ],
   "east-prairie:all": [
@@ -58,6 +70,12 @@
     "kind": "best_rating",
     "sport": "girls_volleyball",
     "headline": "East Prairie girls volleyball finishes with its best rating in our records"
+   },
+   {
+    "week_end": "2026-11-29",
+    "kind": "history",
+    "sport": "boys_basketball",
+    "headline": "This week in 2017: East Prairie boys basketball beat Portageville 69\u201351"
    }
   ],
   "east-prairie:football": [],
@@ -67,6 +85,12 @@
     "kind": "district_title",
     "sport": "football",
     "headline": "St. Vincent wins the Class 2 District 1 football title"
+   },
+   {
+    "week_end": "2026-11-29",
+    "kind": "nth_wins",
+    "sport": "football",
+    "headline": "St. Vincent football's 9 wins are its second-most since 2010"
    }
   ],
   "st-james:all": [
@@ -146,22 +170,27 @@
    "2026-11-15"
   ],
   "st-vincent:girls_basketball,girls_volleyball": [
-   "2026-11-15"
+   "2026-11-15",
+   "2026-11-29"
   ],
   "blue-springs:all": [
-   "2026-11-15"
+   "2026-11-15",
+   "2026-11-29"
   ],
   "rockhurst:all": [
-   "2026-11-15"
+   "2026-11-15",
+   "2026-11-29"
   ],
   "east-prairie:all": [
-   "2026-11-15"
+   "2026-11-15",
+   "2026-11-29"
   ],
   "east-prairie:football": [
    "2026-11-15"
   ],
   "perryville:girls_basketball|st-vincent:football": [
-   "2026-11-15"
+   "2026-11-15",
+   "2026-11-29"
   ],
   "st-james:all": [
    "2026-11-15",

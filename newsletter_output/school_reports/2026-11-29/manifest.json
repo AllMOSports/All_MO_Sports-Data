@@ -1,0 +1,122 @@
+{
+ "week_start": "2026-11-23",
+ "week_end": "2026-11-29",
+ "as_of": "2026-11-30",
+ "generated": "2026-12-02 02:00",
+ "emails": [
+  {
+   "id": "st-vincent-everything",
+   "email": "",
+   "subject": "St. Vincent girls basketball opens after a #5 finish in Class 3",
+   "file": "emails/st-vincent-everything.html",
+   "sections": [
+    "st-vincent/football:wrapup",
+    "st-vincent/boys_soccer:wrapup",
+    "st-vincent/boys_basketball:preseason",
+    "st-vincent/girls_basketball:preseason"
+   ],
+   "news": true,
+   "monthly": false,
+   "other_story_ideas": [
+    "St. Vincent football wraps up at 9-3",
+    "St. Vincent boys soccer wraps up at 10-9",
+    "This week in 2022: St. Vincent boys basketball beat Saxony Lutheran 49\u201336"
+   ]
+  },
+  {
+   "id": "st-vincent-volleyball-and-girls-hoops",
+   "email": "",
+   "subject": "Your St. Vincent report: basketball season is almost here",
+   "file": "emails/st-vincent-volleyball-and-girls-hoops.html",
+   "sections": [
+    "st-vincent/girls_basketball:preseason"
+   ],
+   "news": true,
+   "monthly": false,
+   "other_story_ideas": []
+  },
+  {
+   "id": "blue-springs-everything",
+   "email": "",
+   "subject": "Blue Springs's football season ends in the state semifinal at 10-3",
+   "file": "emails/blue-springs-everything.html",
+   "sections": [
+    "blue-springs/football:live",
+    "blue-springs/boys_soccer:wrapup",
+    "blue-springs/boys_basketball:preseason",
+    "blue-springs/girls_basketball:preseason"
+   ],
+   "news": true,
+   "monthly": false,
+   "other_story_ideas": [
+    "Blue Springs boys soccer has its most wins in our records (15, back to 2012)",
+    "Blue Springs football is ranked #1 in Class 6",
+    "Blue Springs boys soccer finishes with its best rating in our records"
+   ]
+  },
+  {
+   "id": "rockhurst-everything",
+   "email": "",
+   "subject": "Rockhurst football wins its state semifinal and moves on to the state final",
+   "file": "emails/rockhurst-everything.html",
+   "sections": [
+    "rockhurst/football:live",
+    "rockhurst/boys_soccer:wrapup",
+    "rockhurst/boys_basketball:preseason"
+   ],
+   "news": true,
+   "monthly": false,
+   "other_story_ideas": [
+    "Rockhurst boys soccer finishes the season #1 in Class 4",
+    "Rockhurst boys soccer finishes with its best rating in our records",
+    "Rockhurst football beats its projection by 30 in a 35\u201314 win over Blue Springs"
+   ]
+  },
+  {
+   "id": "east-prairie-everything",
+   "email": "",
+   "subject": "This week in 2017: East Prairie boys basketball beat Portageville 69\u201351",
+   "file": "emails/east-prairie-everything.html",
+   "sections": [
+    "east-prairie/football:wrapup",
+    "east-prairie/boys_basketball:preseason",
+    "east-prairie/girls_basketball:preseason"
+   ],
+   "news": true,
+   "monthly": false,
+   "other_story_ideas": [
+    "East Prairie boys basketball opens after a #45 finish in Class 3"
+   ]
+  },
+  {
+   "id": "two-schools",
+   "email": "",
+   "subject": "St. Vincent football's 9 wins are its second-most since 2010",
+   "file": "emails/two-schools.html",
+   "sections": [
+    "st-vincent/football:wrapup",
+    "perryville/girls_basketball:preseason"
+   ],
+   "news": true,
+   "monthly": false,
+   "other_story_ideas": [
+    "St. Vincent football wraps up at 9-3",
+    "Perryville girls basketball opens after a #41 finish in Class 4"
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "id": "st-vincent-football-only",
+   "reason": "quiet week: nothing new for the followed sports"
+  },
+  {
+   "id": "st-vincent-spring-only",
+   "reason": "no followed sport is in season this week"
+  },
+  {
+   "id": "east-prairie-football-only",
+   "reason": "quiet week: nothing new for the followed sports"
+  }
+ ]
+}
