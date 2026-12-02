@@ -113,6 +113,29 @@ sports:
     history_ratings_url: https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/output/mshsaa_historical_records/fall_softball/Fall_Softball_Ratings_History_2012-2025.json
     history_schedule_url: https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/output/fall_softball_schedule_{year}.json
 
+  boys_basketball:
+    enabled: true
+    label: Boys Basketball
+    unit: points
+    ratings_url: https://raw.githubusercontent.com/AllMOSports/Boys_Basketball_Ratings_2026-2027/main/boys_basketball_ratings_2026.json
+    games_url: https://raw.githubusercontent.com/AllMOSports/Boys_Basketball_Ratings_2026-2027/main/boys_basketball_games_2026_all.json
+    rankings_page: https://allmosports.com/boys-basketball-rankings/
+    upset_min_gap: 8
+    league_average: 54.5     # fallback only; the ratings file's own average is used first
+    numbers: [high_score, margin, streak, offense, defense]
+    history_ratings_url: https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/output/mshsaa_historical_records/boys_basketball/Boys_Basketball_Ratings_History_2012-2025.json
+
+  girls_basketball:
+    enabled: true
+    label: Girls Basketball
+    unit: points
+    ratings_url: https://raw.githubusercontent.com/AllMOSports/Girls_Basketball_Ratings_2026-2027/main/girls_basketball_ratings_2026.json
+    games_url: https://raw.githubusercontent.com/AllMOSports/Girls_Basketball_Ratings_2026-2027/main/girls_basketball_games_2026_all.json
+    rankings_page: https://allmosports.com/girls-basketball-rankings/
+    upset_min_gap: 8
+    league_average: 44.5     # fallback only; the ratings file's own average is used first
+    numbers: [high_score, margin, streak, offense, defense]
+
 # Closing call-to-action at the bottom of the newsletter.
 closing_cta:
   enabled: true
