@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T15:06:59",
+ "generated": "2026-12-02T15:26:30",
  "day": "2026-12-02",
  "right_now": {
   "module": "playoffs"
@@ -155,7 +155,7 @@
      "name": "Crocker",
      "slug": "crocker",
      "class": 2,
-     "class_rank": 9,
+     "class_rank": 8,
      "class_size": 102
     },
     {
@@ -168,12 +168,12 @@
    ],
    "favored": 0,
    "proj": [
-    46,
-    45
+    50,
+    49
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.8904
+   "score": 0.9001
   },
   {
    "sport": "girls_basketball",
@@ -182,58 +182,28 @@
    "date": "2026-12-02",
    "teams": [
     {
-     "name": "West Plains",
-     "slug": "west-plains",
-     "class": 5,
-     "class_rank": 5,
-     "class_size": 64
+     "name": "Glasgow",
+     "slug": "glasgow",
+     "class": 2,
+     "class_rank": 12,
+     "class_size": 102
     },
     {
-     "name": "Miller",
-     "slug": "miller",
+     "name": "Marceline",
+     "slug": "marceline",
      "class": 2,
-     "class_rank": 6,
+     "class_rank": 13,
      "class_size": 102
     }
    ],
    "favored": 0,
    "proj": [
-    58,
-    54
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.8482
-  },
-  {
-   "sport": "boys_basketball",
-   "sport_label": "Boys basketball",
-   "gender": "Boys",
-   "date": "2026-12-02",
-   "teams": [
-    {
-     "name": "St. James",
-     "slug": "st-james",
-     "class": 4,
-     "class_rank": 8,
-     "class_size": 93
-    },
-    {
-     "name": "Salem",
-     "slug": "salem",
-     "class": 4,
-     "class_rank": 14,
-     "class_size": 93
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    54,
-    50
+    44,
+    43
    ],
    "district_game": true,
    "postseason": false,
-   "score": 0.8161
+   "score": 0.8755
   },
   {
    "sport": "boys_basketball",
@@ -245,14 +215,14 @@
      "name": "St. Michael the Archangel",
      "slug": "st-michael-the-archangel",
      "class": 4,
-     "class_rank": 11,
+     "class_rank": 9,
      "class_size": 93
     },
     {
      "name": "Center",
      "slug": "center",
      "class": 4,
-     "class_rank": 15,
+     "class_rank": 13,
      "class_size": 93
     }
    ],
@@ -263,67 +233,37 @@
    ],
    "district_game": true,
    "postseason": false,
-   "score": 0.8058
+   "score": 0.8422
   },
   {
-   "sport": "boys_basketball",
-   "sport_label": "Boys basketball",
-   "gender": "Boys",
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
    "date": "2026-12-02",
    "teams": [
     {
-     "name": "Westran",
-     "slug": "westran",
-     "class": 2,
-     "class_rank": 11,
-     "class_size": 110
+     "name": "West Plains",
+     "slug": "west-plains",
+     "class": 5,
+     "class_rank": 3,
+     "class_size": 64
     },
     {
-     "name": "Harrisburg",
-     "slug": "harrisburg",
+     "name": "Miller",
+     "slug": "miller",
      "class": 2,
-     "class_rank": 16,
-     "class_size": 110
+     "class_rank": 4,
+     "class_size": 102
     }
    ],
    "favored": 0,
    "proj": [
-    55,
+    65,
     52
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.771
-  },
-  {
-   "sport": "boys_basketball",
-   "sport_label": "Boys basketball",
-   "gender": "Boys",
-   "date": "2026-12-02",
-   "teams": [
-    {
-     "name": "Faith Christian Academy",
-     "slug": "faith-christian-academy",
-     "class": 1,
-     "class_rank": 5,
-     "class_size": 113
-    },
-    {
-     "name": "Stewartsville with Osborn",
-     "slug": "stewartsville",
-     "class": 2,
-     "class_rank": 17,
-     "class_size": 110
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    60,
-    56
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.7612
+   "score": 0.801
   },
   {
    "sport": "girls_basketball",
@@ -335,7 +275,7 @@
      "name": "Osceola",
      "slug": "osceola",
      "class": 2,
-     "class_rank": 14,
+     "class_rank": 16,
      "class_size": 102
     },
     {
@@ -348,12 +288,72 @@
    ],
    "favored": 0,
    "proj": [
-    49,
+    47,
     46
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.7134
+   "score": 0.7476
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-02",
+   "teams": [
+    {
+     "name": "St. James",
+     "slug": "st-james",
+     "class": 4,
+     "class_rank": 11,
+     "class_size": 93
+    },
+    {
+     "name": "Salem",
+     "slug": "salem",
+     "class": 4,
+     "class_rank": 20,
+     "class_size": 93
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    56,
+    50
+   ],
+   "district_game": true,
+   "postseason": false,
+   "score": 0.7181
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-02",
+   "teams": [
+    {
+     "name": "Westran",
+     "slug": "westran",
+     "class": 2,
+     "class_rank": 15,
+     "class_size": 110
+    },
+    {
+     "name": "Harrisburg",
+     "slug": "harrisburg",
+     "class": 2,
+     "class_rank": 23,
+     "class_size": 110
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    54,
+    50
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.6974
   },
   {
    "sport": "girls_basketball",
@@ -362,28 +362,28 @@
    "date": "2026-12-02",
    "teams": [
     {
-     "name": "Hermann",
-     "slug": "hermann",
-     "class": 3,
-     "class_rank": 22,
-     "class_size": 91
-    },
-    {
      "name": "Montgomery County",
      "slug": "montgomery-county",
      "class": 3,
-     "class_rank": 23,
+     "class_rank": 26,
+     "class_size": 91
+    },
+    {
+     "name": "Hermann",
+     "slug": "hermann",
+     "class": 3,
+     "class_rank": 27,
      "class_size": 91
     }
    ],
    "favored": 0,
    "proj": [
-    46,
-    45
+    43,
+    42
    ],
    "district_game": true,
    "postseason": false,
-   "score": 0.7111
+   "score": 0.659
   }
  ],
  "games_last_night": [],
@@ -398,7 +398,7 @@
   "boys_soccer": "November 22, 2026 at 08:19 AM",
   "girls_volleyball": "November 19, 2026 at 10:44 AM",
   "fall_softball": "November 19, 2026 at 09:32 AM",
-  "boys_basketball": "December 02, 2026 at 08:50 AM",
-  "girls_basketball": "December 02, 2026 at 09:13 AM"
+  "boys_basketball": "December 02, 2026 at 09:19 PM",
+  "girls_basketball": "December 02, 2026 at 09:24 PM"
  }
 }
