@@ -197,6 +197,8 @@ jobs:
           git add output/school_reports
           # headline memory (keyed by follow set, never by person) and sample/test emails
           git add newsletter_output/school_reports
+          # a snapshot refreshed because ratings came in after the Monday run
+          git add newsletter_output/snapshots
           git diff --cached --quiet || git commit -m "Weekly school reports"
           git pull --rebase
           git push
