@@ -152,23 +152,36 @@ def stdev(values):
 
 
 def watch_score(ra, rb, ovr_gap, spread, same_district, postseason):
-    """0-1+. Quality (both teams high in their own class) counts most, then how
-    close the game should be. A district game or a playoff game gets a bonus."""
-    pa = (ra[0] - 1) / max(ra[1] - 1, 1)        # 0 = best in class, 1 = last
+    """0-1+. Quality counts most: both teams high in the STATEWIDE ratings (the
+    lower-rated team of the two weighs more, so #24 vs #31 beats #2 vs #150).
+    Then how close the game should be. A district or playoff game gets a bonus.
+    ra / rb are (statewide rank, number of rated teams)."""
+    pa = (ra[0] - 1) / max(ra[1] - 1, 1)        # 0 = best in the state, 1 = last
     pb = (rb[0] - 1) / max(rb[1] - 1, 1)
     quality = (1 - (0.35 * min(pa, pb) + 0.65 * max(pa, pb))) ** 2
     closeness = 1 / (1 + (ovr_gap / (0.35 * spread)) ** 2)
-    score = 0.8 * quality + 0.2 * closeness
+    score = 0.9 * quality + 0.1 * closeness
     if same_district:
-        score += 0.05
+        score += 0.02
     if postseason:
-        score += 0.05
+        score += 0.03
     return round(score, 4)
 
 
 # ----------------------------------------------------------------------
 # Games to Watch Tonight
 # ----------------------------------------------------------------------
+
+def team_row(t, rank, state_rank, look, logo_base):
+    slug = slug_for(t["school"], look)
+    logo = None
+    if slug:
+        if os.path.exists(os.path.join(HERE, "logos_main2", slug + ".png")):
+            logo = logo_base + slug + ".png"
+    return {"name": t["school"], "slug": slug, "class": t.get("classification"),
+            "class_rank": rank[0], "class_size": rank[1],
+            "state_rank": state_rank.get(t["school"]), "logo": logo}
+
 
 def sport_games(sport, cfg, day, yesterday, look, rcfg):
     """Scored games for `day` and `yesterday` in one sport."""
@@ -177,6 +190,7 @@ def sport_games(sport, cfg, day, yesterday, look, rcfg):
     teams = ratings["teams"]
     by_name = {t["school"]: t for t in teams}
     ranks = class_ranks(teams)
+    state_rank = {t["school"]: i + 1 for i, t in enumerate(sorted(teams, key=lambda x: -x["ovr_rating"]))}
     spread = stdev([t["ovr_rating"] for t in teams])
     la = ratings.get("league_average") or cfg.get("league_average")
     postseason_start = str((rcfg.get("sports", {}).get(sport) or {}).get("postseason_start") or "")
@@ -210,16 +224,15 @@ def sport_games(sport, cfg, day, yesterday, look, rcfg):
             "sport": sport, "sport_label": label, "gender": GENDER.get(sport, ""),
             "date": g["date"],
             "teams": [
-                {"name": a["school"], "slug": slug_for(a["school"], look), "class": a.get("classification"),
-                 "class_rank": ra[0], "class_size": ra[1]},
-                {"name": b["school"], "slug": slug_for(b["school"], look), "class": b.get("classification"),
-                 "class_rank": rb[0], "class_size": rb[1]},
+                team_row(a, ra, state_rank, look, rcfg.get("logo_base_url") or ""),
+                team_row(b, rb, state_rank, look, rcfg.get("logo_base_url") or ""),
             ],
             "favored": 0,
             "proj": proj,
             "district_game": same_district,
             "postseason": post,
-            "score": watch_score(ra, rb, abs(a["ovr_rating"] - b["ovr_rating"]), spread, same_district, post),
+            "score": watch_score((state_rank[a["school"]], len(teams)), (state_rank[b["school"]], len(teams)),
+                                 abs(a["ovr_rating"] - b["ovr_rating"]), spread, same_district, post),
         }
         if is_played(g):
             row["final"] = [s1, s2]
