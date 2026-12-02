@@ -1,0 +1,59 @@
+name: Daily Data Audit
+
+# Checks the site's data for errors and contradictions, then emails the report.
+# Triggered every morning by cron-job.org (workflow_dispatch through the GitHub API),
+# after the nightly ratings and MSHSAA records runs, or by hand from the Actions tab.
+# No GitHub schedule: GitHub's scheduled runs start hours late, and a second run
+# would send a second email.
+on:
+  workflow_dispatch:
+    inputs:
+      email:
+        description: 'Send the email report (true/false)'
+        required: false
+        default: 'true'
+      baseline:
+        description: 'Mark everything open today as already known, so only new problems get emailed from here on (true/false)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install PyYAML
+        run: pip install pyyaml
+
+      - name: Run the audit
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          REPORT_TO: allmosports63775@gmail.com
+        run: |
+          FLAGS=""
+          if [ "${{ github.event.inputs.email || 'true' }}" = "true" ]; then FLAGS="$FLAGS --email"; fi
+          if [ "${{ github.event.inputs.baseline || 'false' }}" = "true" ]; then FLAGS="$FLAGS --baseline"; fi
+          python scripts/Site_Audit.py $FLAGS
+
+      # The saved state is how tomorrow's run knows what's new, so it has to be committed.
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add output/audit
+          git diff --cached --quiet || git commit -m "Data audit $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash
+          git push
