@@ -1,0 +1,5381 @@
+{
+ "issues": {
+  "blank_team:girls_volleyball:2026-09-28:None:Joplin": {
+   "check": "blank_team",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "2026-09-28 None vs Joplin 2-0",
+   "visible": true
+  },
+  "blank_team:girls_volleyball:2026-10-10:None:Pleasant Hill": {
+   "check": "blank_team",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "2026-10-10 None vs Pleasant Hill 2-0",
+   "visible": true
+  },
+  "extra_games:boys_basketball:Alton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Alton: we have 4 games (2-2), MSHSAA has 3 (1-2)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Brookfield": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Brookfield: we have 4 games (1-3), MSHSAA has 3 (1-2)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Camdenton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Camdenton: we have 3 games (0-3), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Campbell": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Campbell: we have 4 games (2-2), MSHSAA has 3 (2-1)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Central (Springfield)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Central (Springfield): we have 2 games (1-1), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Chillicothe": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Chillicothe: we have 2 games (0-2), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Clearwater": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Clearwater: we have 4 games (2-2), MSHSAA has 2 (0-2)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Confluence Prep Academy Charter": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Confluence Prep Academy Charter: we have 3 games (2-1), MSHSAA has 2 (1-1)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Diamond": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Diamond: we have 2 games (0-2), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Dixon": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Dixon: we have 2 games (2-0), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Faith Christian Academy": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Faith Christian Academy: we have 3 games (2-1), MSHSAA has 2 (1-1)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Fayette": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Fayette: we have 2 games (1-1), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Halfway": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Halfway: we have 2 games (1-1), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Macks Creek": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Macks Creek: we have 3 games (3-0), MSHSAA has 2 (2-0)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Montgomery County": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Montgomery County: we have 3 games (0-3), MSHSAA has 2 (0-2)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Niangua": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Niangua: we have 2 games (1-1), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:North Nodaway": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "North Nodaway: we have 2 games (0-2), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Northeast (Cairo)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Northeast (Cairo): we have 2 games (1-1), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Northeast Nodaway": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Northeast Nodaway: we have 3 games (1-2), MSHSAA has 2 (0-2)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Oak Ridge": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Oak Ridge: we have 3 games (1-2), MSHSAA has 2 (1-1)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Owensville": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Owensville: we have 4 games (2-2), MSHSAA has 3 (2-1)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Rich Hill": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Rich Hill: we have 3 games (1-2), MSHSAA has 2 (1-1)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Schuyler County": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Schuyler County: we have 2 games (0-2), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Steelville": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Steelville: we have 2 games (0-2), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Stoutland": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Stoutland: we have 2 games (0-2), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Summersville": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Summersville: we have 4 games (0-4), MSHSAA has 3 (0-3)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Valley Park": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Valley Park: we have 2 games (2-0), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Walnut Grove": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Walnut Grove: we have 3 games (0-3), MSHSAA has 2 (0-2)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Washington": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Washington: we have 4 games (2-2), MSHSAA has 3 (2-1)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:West County": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "West County: we have 3 games (2-1), MSHSAA has 2 (2-0)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Wheaton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Wheaton: we have 4 games (2-2), MSHSAA has 2 (2-0)",
+   "visible": false
+  },
+  "extra_games:boys_basketball:Woodland": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Woodland: we have 2 games (1-1), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Aurora": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Aurora: we have 25 games (0-25), MSHSAA has 22 (0-22)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Bayless": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Bayless: we have 29 games (17-12), MSHSAA has 27 (15-12)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Belton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Belton: we have 20 games (16-4), MSHSAA has 19 (15-4)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Bishop DuBourg": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Bishop DuBourg: we have 22 games (4-18), MSHSAA has 20 (4-16)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Bishop LeBlond": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Bishop LeBlond: we have 15 games (0-15), MSHSAA has 14 (0-14)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Blue Springs": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Blue Springs: we have 20 games (15-5), MSHSAA has 19 (15-4)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Capital City": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Capital City: we have 28 games (14-14), MSHSAA has 26 (13-13)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Cardinal Ritter": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Cardinal Ritter: we have 9 games (2-7), MSHSAA has 7 (2-5)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Carthage": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Carthage: we have 24 games (13-11), MSHSAA has 23 (13-10)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Chillicothe": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Chillicothe: we have 18 games (9-9), MSHSAA has 17 (8-9)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Crossroads College Preparatory": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Crossroads College Preparatory: we have 14 games (2-12), MSHSAA has 13 (2-11)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:De Smet Jesuit": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "De Smet Jesuit: we have 20 games (8-10-2), MSHSAA has 19 (8-9-2)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Dexter": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Dexter: we have 12 games (5-7), MSHSAA has 11 (5-6)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Fox": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Fox: we have 20 games (5-15), MSHSAA has 19 (5-14)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Green Ridge with Cole Camp": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Green Ridge with Cole Camp: we have 20 games (6-14), MSHSAA has 19 (6-13)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Jefferson City": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Jefferson City: we have 25 games (6-18-1), MSHSAA has 24 (6-17-1)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Jennings": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Jennings: we have 18 games (0-18), MSHSAA has 16 (0-16)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Joplin": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Joplin: we have 23 games (11-12), MSHSAA has 22 (11-11)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Laquey with Richland": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Laquey with Richland: we have 20 games (11-9), MSHSAA has 19 (11-8)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Lincoln College Prep": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Lincoln College Prep: we have 19 games (12-7), MSHSAA has 18 (12-6)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Marshfield": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Marshfield: we have 23 games (8-15), MSHSAA has 22 (7-15)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Maryville": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Maryville: we have 16 games (5-11), MSHSAA has 13 (3-10)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:McCluer North": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "McCluer North: we have 20 games (5-15), MSHSAA has 17 (4-13)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Monett": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Monett: we have 26 games (17-9), MSHSAA has 25 (17-8)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Northland Christian": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Northland Christian: we have 16 games (2-14), MSHSAA has 14 (2-12)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Ozark": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Ozark: we have 28 games (11-16-1), MSHSAA has 23 (11-12)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Parkway Central": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Parkway Central: we have 21 games (7-14), MSHSAA has 20 (7-13)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Parkway South": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Parkway South: we have 19 games (8-10-1), MSHSAA has 17 (7-9-1)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Platte County": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Platte County: we have 20 games (7-13), MSHSAA has 18 (7-11)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Raytown": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Raytown: we have 18 games (7-11), MSHSAA has 17 (7-10)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Rock Bridge": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Rock Bridge: we have 24 games (16-7-1), MSHSAA has 22 (15-6-1)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Roosevelt": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Roosevelt: we have 14 games (0-14), MSHSAA has 13 (0-13)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Smith-Cotton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Smith-Cotton: we have 29 games (21-8), MSHSAA has 25 (18-7)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Smithton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Smithton: we have 23 games (10-12-1), MSHSAA has 22 (9-12-1)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Southern Boone": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Southern Boone: we have 27 games (18-9), MSHSAA has 26 (18-8)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:St. Charles West": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "St. Charles West: we have 23 games (6-17), MSHSAA has 22 (6-16)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Stover": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Stover: we have 20 games (14-6), MSHSAA has 19 (14-5)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Thomas Jefferson Independent Day": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Thomas Jefferson Independent Day: we have 13 games (5-8), MSHSAA has 12 (5-7)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Timberland": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Timberland: we have 24 games (13-11), MSHSAA has 23 (13-10)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:University City": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "University City: we have 22 games (14-8), MSHSAA has 20 (13-7)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Vianney": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Vianney: we have 22 games (9-9-4), MSHSAA has 21 (8-9-4)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Waynesville": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Waynesville: we have 20 games (6-14), MSHSAA has 19 (5-14)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Webster Groves": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Webster Groves: we have 27 games (13-14), MSHSAA has 26 (13-13)",
+   "visible": false
+  },
+  "extra_games:boys_soccer:Winnetonka": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Winnetonka: we have 16 games (4-12), MSHSAA has 15 (3-12)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Bishop LeBlond": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Bishop LeBlond: we have 16 games (1-15), MSHSAA has 15 (2-13)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Blue Springs South": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Blue Springs South: we have 34 games (21-13), MSHSAA has 33 (20-13)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Brashear": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Brashear: we have 16 games (6-10), MSHSAA has 15 (5-10)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Braymer with Breckenridge, Southwest (Livingston County)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Braymer with Breckenridge, Southwest (Livingston County): we have 18 games (6-12), MSHSAA has 16 (5-11)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Central (St. Joseph)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Central (St. Joseph): we have 33 games (10-23), MSHSAA has 31 (10-21)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Clinton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Clinton: we have 26 games (5-21), MSHSAA has 25 (5-20)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Francis Howell Central": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Francis Howell Central: we have 32 games (7-24-1), MSHSAA has 31 (7-23-1)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Gilman City with Tri-County": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Gilman City with Tri-County: we have 20 games (12-8), MSHSAA has 19 (12-7)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Halfway": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Halfway: we have 34 games (29-5), MSHSAA has 33 (28-5)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Hallsville with Christian Fellowship Sr.": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Hallsville with Christian Fellowship Sr.: we have 21 games (10-11), MSHSAA has 20 (10-10)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Harrisburg": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Harrisburg: we have 34 games (30-4), MSHSAA has 33 (29-4)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Holt": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Holt: we have 31 games (8-23), MSHSAA has 30 (8-22)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Incarnate Word Academy": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Incarnate Word Academy: we have 31 games (19-11-1), MSHSAA has 29 (17-11-1)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Jefferson (Conception) with South Nodaway": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Jefferson (Conception) with South Nodaway: we have 21 games (9-12), MSHSAA has 20 (9-11)",
+   "visible": false
+  },
+  "extra_games:fall_softball:King City with Union Star": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "King City with Union Star: we have 21 games (15-6), MSHSAA has 20 (14-6)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Kirkwood": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Kirkwood: we have 30 games (14-16), MSHSAA has 29 (14-15)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Laquey": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Laquey: we have 17 games (0-17), MSHSAA has 14 (0-14)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Lathrop": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Lathrop: we have 26 games (20-6), MSHSAA has 23 (18-5)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Lee's Summit": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Lee's Summit: we have 40 games (22-18), MSHSAA has 35 (20-15)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Liberty": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Liberty: we have 39 games (25-14), MSHSAA has 36 (24-12)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Lincoln College Prep": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Lincoln College Prep: we have 19 games (0-19), MSHSAA has 18 (0-18)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Linn": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Linn: we have 27 games (17-10), MSHSAA has 25 (15-10)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Linn County": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Linn County: we have 15 games (5-10), MSHSAA has 14 (4-10)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Lone Jack": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Lone Jack: we have 27 games (18-9), MSHSAA has 26 (17-9)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Louisiana": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Louisiana: we have 19 games (2-17), MSHSAA has 18 (2-16)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Lutheran St. Charles with Veritas Christian Academy": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Lutheran St. Charles with Veritas Christian Academy: we have 21 games (4-17), MSHSAA has 18 (4-14)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Marion County": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Marion County: we have 15 games (1-14), MSHSAA has 13 (1-12)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Marshall": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Marshall: we have 22 games (4-18), MSHSAA has 21 (4-17)",
+   "visible": false
+  },
+  "extra_games:fall_softball:McCluer North": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "McCluer North: we have 16 games (8-8), MSHSAA has 14 (6-8)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Meadville": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Meadville: we have 17 games (2-15), MSHSAA has 16 (2-14)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Mexico": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Mexico: we have 31 games (22-9), MSHSAA has 30 (21-9)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Monroe City": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Monroe City: we have 26 games (14-12), MSHSAA has 23 (12-11)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Montgomery County": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Montgomery County: we have 29 games (20-9), MSHSAA has 28 (19-9)",
+   "visible": false
+  },
+  "extra_games:fall_softball:New Bloomfield": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "New Bloomfield: we have 24 games (8-16), MSHSAA has 21 (7-14)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Northwest (Cedar Hill)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Northwest (Cedar Hill): we have 26 games (12-14), MSHSAA has 25 (11-14)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Oak Park": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Oak Park: we have 29 games (11-18), MSHSAA has 28 (11-17)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Odessa": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Odessa: we have 30 games (18-12), MSHSAA has 24 (16-8)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Ozark": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Ozark: we have 37 games (21-16), MSHSAA has 36 (20-16)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Pacific": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Pacific: we have 26 games (12-14), MSHSAA has 25 (12-13)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Park Hill": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Park Hill: we have 29 games (20-9), MSHSAA has 28 (20-8)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Parkway North with Principia": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Parkway North with Principia: we have 24 games (4-20), MSHSAA has 23 (4-19)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Penney": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Penney: we have 21 games (8-13), MSHSAA has 17 (6-11)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Polo": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Polo: we have 18 games (10-8), MSHSAA has 17 (10-7)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Princeton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Princeton: we have 34 games (31-3), MSHSAA has 33 (30-3)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Raymore-Peculiar": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Raymore-Peculiar: we have 27 games (18-8-1), MSHSAA has 26 (18-7-1)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Raytown South": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Raytown South: we have 20 games (4-16), MSHSAA has 19 (4-15)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Smith-Cotton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Smith-Cotton: we have 30 games (11-19), MSHSAA has 29 (10-19)",
+   "visible": false
+  },
+  "extra_games:fall_softball:St. Clair": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "St. Clair: we have 21 games (4-17), MSHSAA has 19 (4-15)",
+   "visible": false
+  },
+  "extra_games:fall_softball:St. Joseph's Academy": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "St. Joseph's Academy: we have 30 games (15-15), MSHSAA has 29 (15-14)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Stanberry": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Stanberry: we have 17 games (11-6), MSHSAA has 16 (11-5)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Troy Buchanan": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Troy Buchanan: we have 37 games (31-6), MSHSAA has 35 (30-5)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Tuscumbia": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Tuscumbia: we have 20 games (7-13), MSHSAA has 18 (6-12)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Union": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Union: we have 28 games (8-20), MSHSAA has 27 (8-19)",
+   "visible": false
+  },
+  "extra_games:fall_softball:University City": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "University City: we have 16 games (3-13), MSHSAA has 15 (3-12)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Walnut Grove": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Walnut Grove: we have 23 games (5-18), MSHSAA has 21 (5-16)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Webster Groves": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Webster Groves: we have 35 games (13-22), MSHSAA has 34 (14-20)",
+   "visible": false
+  },
+  "extra_games:fall_softball:West Plains": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "West Plains: we have 22 games (3-19), MSHSAA has 18 (3-15)",
+   "visible": false
+  },
+  "extra_games:fall_softball:West Platte": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "West Platte: we have 29 games (12-17), MSHSAA has 28 (12-16)",
+   "visible": false
+  },
+  "extra_games:fall_softball:William Chrisman": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "William Chrisman: we have 27 games (5-22), MSHSAA has 26 (5-21)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Windsor (Imperial)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Windsor (Imperial): we have 35 games (21-14), MSHSAA has 34 (21-13)",
+   "visible": false
+  },
+  "extra_games:fall_softball:Worth County": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Worth County: we have 16 games (11-5), MSHSAA has 14 (9-5)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Aurora": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Aurora: we have 4 games (2-2), MSHSAA has 3 (1-2)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Butler": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Butler: we have 3 games (2-1), MSHSAA has 2 (1-1)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Cardinal Ritter": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Cardinal Ritter: we have 3 games (0-3), MSHSAA has 2 (0-2)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Central (Cape Girardeau)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Central (Cape Girardeau): we have 3 games (1-2), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Chaffee": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Chaffee: we have 2 games (2-0), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Dadeville": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Dadeville: we have 3 games (2-1), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:DeKalb": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "DeKalb: we have 2 games (1-1), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:East Newton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "East Newton: we have 2 games (1-1), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Exeter": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Exeter: we have 3 games (0-3), MSHSAA has 2 (0-2)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Fair Grove": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Fair Grove: we have 2 games (1-1), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Fulton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Fulton: we have 2 games (0-2), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Jackson": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Jackson: we have 2 games (2-0), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Jefferson (Festus)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Jefferson (Festus): we have 2 games (0-2), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:King City": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "King City: we have 2 games (2-0), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Lafayette (Wildwood)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Lafayette (Wildwood): we have 3 games (1-2), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Maysville": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Maysville: we have 2 games (1-1), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Mexico": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Mexico: we have 2 games (0-2), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Monett": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Monett: we have 2 games (1-1), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Montgomery County": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Montgomery County: we have 3 games (2-1), MSHSAA has 2 (1-1)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Mt. Vernon": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Mt. Vernon: we have 2 games (1-1), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Osborn with Stewartsville": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Osborn with Stewartsville: we have 2 games (0-2), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Salem": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Salem: we have 2 games (1-1), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Savannah": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Savannah: we have 2 games (1-1), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:School of the Ozarks": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "School of the Ozarks: we have 2 games (0-2), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:South Harrison": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "South Harrison: we have 3 games (2-1), MSHSAA has 2 (2-0)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:St. Dominic": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "St. Dominic: we have 2 games (1-1), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:St. James": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "St. James: we have 2 games (1-1), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:St. Joseph's Academy": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "St. Joseph's Academy: we have 3 games (2-1), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Truman": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Truman: we have 2 games (0-2), MSHSAA has 1 (0-1)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:University City": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "University City: we have 3 games (0-3), MSHSAA has 2 (0-2)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Ursuline Academy": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Ursuline Academy: we have 2 games (2-0), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Van Buren": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Van Buren: we have 4 games (2-2), MSHSAA has 2 (1-1)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Verona": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Verona: we have 4 games (0-4), MSHSAA has 3 (0-3)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Versailles": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Versailles: we have 3 games (2-1), MSHSAA has 2 (2-0)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Windsor (Imperial)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Windsor (Imperial): we have 2 games (2-0), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:girls_basketball:Worth County": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Worth County: we have 2 games (2-0), MSHSAA has 1 (1-0)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Affton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Affton: we have 27 games (10-17), MSHSAA has 26 (10-16)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Believe Acad Charter": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Believe Acad Charter: we have 11 games (0-11), MSHSAA has 9 (1-8)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Bell City": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Bell City: we have 32 games (20-11-1), MSHSAA has 31 (19-11-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Belle": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Belle: we have 33 games (11-18-4), MSHSAA has 32 (11-17-4)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Bloomfield": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Bloomfield: we have 30 games (4-23-3), MSHSAA has 29 (4-22-3)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Brentwood": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Brentwood: we have 31 games (21-7-3), MSHSAA has 27 (20-4-3)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Bronaugh": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Bronaugh: we have 27 games (0-27), MSHSAA has 16 (0-16)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Butler": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Butler: we have 34 games (24-8-2), MSHSAA has 33 (23-9-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Calvary Lutheran": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Calvary Lutheran: we have 30 games (18-9-3), MSHSAA has 29 (17-9-3)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Cardinal Ritter": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Cardinal Ritter: we have 27 games (8-19), MSHSAA has 21 (8-13)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Caruthersville": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Caruthersville: we have 20 games (7-13), MSHSAA has 19 (7-12)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Center": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Center: we have 29 games (16-9-4), MSHSAA has 28 (15-9-4)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Central (Cape Girardeau)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Central (Cape Girardeau): we have 38 games (11-22-5), MSHSAA has 33 (10-18-5)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Central (Springfield)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Central (Springfield): we have 36 games (5-28-3), MSHSAA has 32 (5-24-3)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Centralia": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Centralia: we have 32 games (9-20-3), MSHSAA has 31 (8-20-3)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Chamois": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Chamois: we have 15 games (2-13), MSHSAA has 14 (3-11)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Clarkton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Clarkton: we have 38 games (19-18-1), MSHSAA has 37 (18-18-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Columbia Independent": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Columbia Independent: we have 22 games (13-9), MSHSAA has 21 (12-9)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Crane": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Crane: we have 35 games (16-17-2), MSHSAA has 24 (11-13)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Cristo Rey": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Cristo Rey: we have 26 games (15-11), MSHSAA has 21 (13-8)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Dixon": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Dixon: we have 30 games (5-25), MSHSAA has 24 (5-19)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Ewing Marion Kauffman": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Ewing Marion Kauffman: we have 21 games (10-11), MSHSAA has 17 (10-7)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Farmington": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Farmington: we have 30 games (25-5), MSHSAA has 28 (21-7)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Fordland": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Fordland: we have 30 games (12-13-5), MSHSAA has 29 (11-13-5)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Fox": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Fox: we have 21 games (5-15-1), MSHSAA has 20 (5-14-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Francis Howell": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Francis Howell: we have 31 games (12-19), MSHSAA has 30 (12-18)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Ft. Zumwalt North": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Ft. Zumwalt North: we have 26 games (17-9), MSHSAA has 23 (15-8)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Ft. Zumwalt South": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Ft. Zumwalt South: we have 26 games (6-19-1), MSHSAA has 25 (5-19-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Gateway Science Charter": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Gateway Science Charter: we have 20 games (9-11), MSHSAA has 18 (9-9)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Gateway with Soldan International Studies": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Gateway with Soldan International Studies: we have 21 games (5-16), MSHSAA has 18 (3-15)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Gideon": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Gideon: we have 39 games (34-4-1), MSHSAA has 37 (33-3-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Grandview (Hillsboro)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Grandview (Hillsboro): we have 27 games (4-22-1), MSHSAA has 24 (4-19-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Hazelwood Central": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Hazelwood Central: we have 27 games (13-14), MSHSAA has 23 (11-12)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Hazelwood East": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Hazelwood East: we have 29 games (18-11), MSHSAA has 28 (17-11)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Hazelwood West": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Hazelwood West: we have 32 games (14-18), MSHSAA has 31 (14-17)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Hermann": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Hermann: we have 35 games (6-26-3), MSHSAA has 34 (6-25-3)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Hillsboro": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Hillsboro: we have 34 games (23-8-3), MSHSAA has 32 (22-8-2)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Holden": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Holden: we have 28 games (7-19-2), MSHSAA has 27 (6-19-2)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:KIPP KC Legacy": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "KIPP KC Legacy: we have 22 games (7-14-1), MSHSAA has 21 (7-13-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Kelly": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Kelly: we have 24 games (5-19), MSHSAA has 20 (5-15)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Kennett": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Kennett: we have 33 games (6-27), MSHSAA has 30 (6-24)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Kingsville": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Kingsville: we have 27 games (13-13-1), MSHSAA has 25 (13-11-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:La Monte": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "La Monte: we have 33 games (17-14-2), MSHSAA has 31 (16-13-2)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Ladue Horton Watkins": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Ladue Horton Watkins: we have 22 games (6-16), MSHSAA has 18 (4-14)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Lathrop": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Lathrop: we have 33 games (10-21-2), MSHSAA has 32 (10-20-2)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Leeton with Chilhowee": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Leeton with Chilhowee: we have 28 games (4-22-2), MSHSAA has 25 (4-21)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Leopold": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Leopold: we have 36 games (27-6-3), MSHSAA has 35 (27-6-2)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Liberty": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Liberty: we have 30 games (12-18), MSHSAA has 29 (11-18)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Liberty (Wentzville)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Liberty (Wentzville): we have 32 games (10-19-3), MSHSAA has 29 (8-18-3)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Lift for Life Academy Charter": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Lift for Life Academy Charter: we have 21 games (12-9), MSHSAA has 14 (10-4)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Lincoln College Prep": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Lincoln College Prep: we have 27 games (19-8), MSHSAA has 26 (19-7)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Lutheran North": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Lutheran North: we have 37 games (16-20-1), MSHSAA has 36 (16-19-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Lutheran South": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Lutheran South: we have 34 games (12-16-6), MSHSAA has 30 (11-14-5)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Lutheran St. Charles": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Lutheran St. Charles: we have 37 games (18-19), MSHSAA has 36 (18-18)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Marshall": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Marshall: we have 28 games (4-23-1), MSHSAA has 27 (4-22-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Maryville": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Maryville: we have 28 games (21-7), MSHSAA has 27 (20-7)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Maysville": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Maysville: we have 28 games (8-19-1), MSHSAA has 26 (7-18-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:McCluer": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "McCluer: we have 20 games (1-19), MSHSAA has 18 (1-17)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Miller Career Academy": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Miller Career Academy: we have 18 games (5-13), MSHSAA has 16 (5-11)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:New Bloomfield": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "New Bloomfield: we have 27 games (3-24), MSHSAA has 26 (3-23)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Niangua": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Niangua: we have 29 games (6-23), MSHSAA has 20 (5-15)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:North County": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "North County: we have 27 games (10-17), MSHSAA has 20 (9-11)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Northeast (Kansas City)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Northeast (Kansas City): we have 26 games (8-17-1), MSHSAA has 25 (8-16-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Northeast Vernon County": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Northeast Vernon County: we have 30 games (2-27-1), MSHSAA has 24 (2-22)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Northwest (Cedar Hill)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Northwest (Cedar Hill): we have 31 games (13-18), MSHSAA has 30 (13-17)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Notre Dame de Sion": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Notre Dame de Sion: we have 27 games (13-14), MSHSAA has 22 (10-12)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Odessa": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Odessa: we have 27 games (13-14), MSHSAA has 24 (12-12)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Orchard Farm": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Orchard Farm: we have 27 games (20-6-1), MSHSAA has 26 (19-6-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Orrick": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Orrick: we have 29 games (2-27), MSHSAA has 22 (2-20)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Owensville": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Owensville: we have 34 games (14-16-4), MSHSAA has 33 (14-15-4)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Park Hill": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Park Hill: we have 20 games (13-7), MSHSAA has 19 (12-7)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Park Hill South": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Park Hill South: we have 31 games (10-21), MSHSAA has 30 (10-20)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Pembroke Hill": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Pembroke Hill: we have 34 games (20-14), MSHSAA has 32 (18-14)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Penney": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Penney: we have 24 games (0-24), MSHSAA has 22 (0-22)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Poplar Bluff": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Poplar Bluff: we have 32 games (12-18-2), MSHSAA has 31 (12-17-2)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Puxico": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Puxico: we have 37 games (24-11-2), MSHSAA has 35 (24-9-2)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Raytown": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Raytown: we have 32 games (9-22-1), MSHSAA has 20 (5-15)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Richland (Essex)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Richland (Essex): we have 25 games (7-17-1), MSHSAA has 22 (7-14-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Russellville": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Russellville: we have 28 games (13-13-2), MSHSAA has 26 (12-12-2)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:STEAM Academy": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "STEAM Academy: we have 35 games (19-16), MSHSAA has 30 (19-11)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Scott City": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Scott City: we have 39 games (24-12-3), MSHSAA has 38 (23-12-3)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Southland": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Southland: we have 27 games (1-26), MSHSAA has 25 (1-24)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:St. Vincent": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "St. Vincent: we have 31 games (8-22-1), MSHSAA has 23 (7-15-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Tipton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Tipton: we have 36 games (17-19), MSHSAA has 30 (15-14-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Trenton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Trenton: we have 34 games (7-23-4), MSHSAA has 32 (6-22-4)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Troy Buchanan": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Troy Buchanan: we have 28 games (7-19-2), MSHSAA has 27 (7-18-2)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Truman": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Truman: we have 35 games (9-26), MSHSAA has 30 (8-22)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Twin Rivers": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Twin Rivers: we have 29 games (9-20), MSHSAA has 25 (7-18)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:University Academy Charter": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "University Academy Charter: we have 29 games (12-14-3), MSHSAA has 24 (12-9-3)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:University City": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "University City: we have 31 games (15-16), MSHSAA has 28 (14-14)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Valley": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Valley: we have 33 games (12-20-1), MSHSAA has 26 (10-15-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Valley Park": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Valley Park: we have 22 games (6-15-1), MSHSAA has 21 (6-14-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Van Horn": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Van Horn: we have 31 games (4-25-2), MSHSAA has 29 (5-22-2)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Vashon": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Vashon: we have 22 games (10-12), MSHSAA has 19 (9-10)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Versailles": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Versailles: we have 26 games (9-13-4), MSHSAA has 22 (9-11-2)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Viburnum": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Viburnum: we have 28 games (3-24-1), MSHSAA has 25 (3-21-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Villa Duchesne": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Villa Duchesne: we have 30 games (9-19-2), MSHSAA has 23 (7-16)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Visitation Academy": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Visitation Academy: we have 19 games (2-17), MSHSAA has 8 (2-6)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Warrenton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Warrenton: we have 34 games (14-16-4), MSHSAA has 33 (12-16-5)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Washington": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Washington: we have 36 games (18-15-3), MSHSAA has 34 (17-14-3)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Waynesville": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Waynesville: we have 28 games (3-25), MSHSAA has 26 (3-23)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Wellington-Napoleon": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Wellington-Napoleon: we have 30 games (7-20-3), MSHSAA has 26 (7-17-2)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:West County": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "West County: we have 27 games (9-17-1), MSHSAA has 26 (9-16-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:West Plains": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "West Plains: we have 58 games (37-20-1), MSHSAA has 39 (32-6-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Wheaton": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Wheaton: we have 30 games (9-20-1), MSHSAA has 26 (9-16-1)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Windsor": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Windsor: we have 24 games (5-19), MSHSAA has 22 (3-19)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Windsor (Imperial)": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Windsor (Imperial): we have 34 games (17-13-4), MSHSAA has 33 (18-11-4)",
+   "visible": false
+  },
+  "extra_games:girls_volleyball:Zalma": {
+   "check": "extra_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Zalma: we have 25 games (1-24), MSHSAA has 23 (1-22)",
+   "visible": false
+  },
+  "impossible_score:girls_basketball:2026-11-19:Northeast (Kansas City):Cristo Rey": {
+   "check": "impossible_score",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-19 Northeast (Kansas City) vs Cristo Rey 56-2",
+   "visible": true
+  },
+  "impossible_score:girls_basketball:2026-11-21:Believe Acad Charter:STEAM Academy": {
+   "check": "impossible_score",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-21 Believe Acad Charter vs STEAM Academy 1-63",
+   "visible": true
+  },
+  "missing_games:fall_softball:Cassville": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Cassville: MSHSAA has 33 games (15-18), we have 32 (14-18)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Centralia": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Centralia: MSHSAA has 37 games (31-6), we have 35 (29-6)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Cor Jesu Academy": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Cor Jesu Academy: MSHSAA has 30 games (23-7), we have 29 (22-7)",
+   "visible": true
+  },
+  "missing_games:fall_softball:DeKalb": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "DeKalb: MSHSAA has 16 games (7-9), we have 14 (6-8)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Doniphan": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Doniphan: MSHSAA has 26 games (18-7-1), we have 24 (17-6-1)",
+   "visible": true
+  },
+  "missing_games:fall_softball:East Buchanan": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "East Buchanan: MSHSAA has 22 games (5-17), we have 21 (5-16)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Festus": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Festus: MSHSAA has 32 games (24-8), we have 31 (23-8)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Francis Howell": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Francis Howell: MSHSAA has 33 games (25-8), we have 32 (24-8)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Grain Valley": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Grain Valley: MSHSAA has 30 games (29-1), we have 29 (28-1)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Helias Catholic": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Helias Catholic: MSHSAA has 32 games (26-6), we have 31 (26-5)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Jackson": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Jackson: MSHSAA has 34 games (18-16), we have 33 (18-15)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Kearney": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Kearney: MSHSAA has 32 games (21-11), we have 30 (19-11)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Kickapoo": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Kickapoo: MSHSAA has 33 games (19-14), we have 32 (18-14)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Kirksville": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Kirksville: MSHSAA has 24 games (14-10), we have 23 (13-10)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Lawson": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Lawson: MSHSAA has 24 games (11-13), we have 23 (10-13)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Lee's Summit North": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Lee's Summit North: MSHSAA has 29 games (20-9), we have 28 (19-9)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Mark Twain": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Mark Twain: MSHSAA has 34 games (22-12), we have 33 (21-12)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Nevada": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Nevada: MSHSAA has 18 games (1-17), we have 17 (1-16)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Northeast Nodaway": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Northeast Nodaway: MSHSAA has 14 games (5-9), we have 13 (4-9)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Orchard Farm": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Orchard Farm: MSHSAA has 19 games (5-13-1), we have 18 (5-12-1)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Park Hill South": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Park Hill South: MSHSAA has 30 games (12-18), we have 28 (11-17)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Parkway South": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Parkway South: MSHSAA has 27 games (11-15-1), we have 26 (11-14-1)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Perryville": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Perryville: MSHSAA has 22 games (8-14), we have 21 (8-13)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Platte County": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Platte County: MSHSAA has 33 games (24-9), we have 32 (23-9)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Raytown": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Raytown: MSHSAA has 19 games (8-11), we have 18 (8-10)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Ruskin": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Ruskin: MSHSAA has 24 games (1-23), we have 22 (1-21)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Salisbury": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Salisbury: MSHSAA has 26 games (20-6), we have 25 (20-5)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Saxony Lutheran with St. Vincent": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Saxony Lutheran with St. Vincent: MSHSAA has 20 games (12-8), we have 19 (11-8)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Smithville": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Smithville: MSHSAA has 34 games (20-14), we have 33 (19-14)",
+   "visible": true
+  },
+  "missing_games:fall_softball:South Shelby": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "South Shelby: MSHSAA has 23 games (5-18), we have 22 (4-18)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Stewartsville with Osborn": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Stewartsville with Osborn: MSHSAA has 20 games (6-14), we have 19 (5-14)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Sturgeon": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Sturgeon: MSHSAA has 23 games (9-14), we have 22 (9-13)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Trenton": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Trenton: MSHSAA has 24 games (12-12), we have 23 (11-12)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Twin Rivers": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Twin Rivers: MSHSAA has 18 games (9-9), we have 17 (9-8)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Winfield": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Winfield: MSHSAA has 23 games (21-2), we have 22 (20-2)",
+   "visible": true
+  },
+  "missing_games:fall_softball:Winnetonka": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Winnetonka: MSHSAA has 26 games (11-15), we have 24 (9-15)",
+   "visible": true
+  },
+  "missing_games:football:Hogan Prep Academy Charter": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Hogan Prep Academy Charter: MSHSAA has 10 games (5-5), we have 9 (4-5)",
+   "visible": true
+  },
+  "missing_games:football:Kirkwood": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Kirkwood: MSHSAA has 11 games (9-2), we have 10 (8-2)",
+   "visible": true
+  },
+  "missing_games:football:Webster Groves": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Webster Groves: MSHSAA has 10 games (3-6-1), we have 9 (3-6)",
+   "visible": true
+  },
+  "missing_games:girls_basketball:Ewing Marion Kauffman": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Ewing Marion Kauffman: MSHSAA has 4 games (1-3), we have 2 (0-2)",
+   "visible": true
+  },
+  "missing_games:girls_basketball:Greenville": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Greenville: MSHSAA has 5 games (2-3), we have 4 (1-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Adrian": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Adrian: MSHSAA has 37 games (26-9-2), we have 36 (26-8-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Appleton City with Montrose": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Appleton City with Montrose: MSHSAA has 30 games (11-16-3), we have 29 (11-15-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Archie": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Archie: MSHSAA has 32 games (18-10-4), we have 29 (16-10-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Ash Grove": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Ash Grove: MSHSAA has 34 games (24-9-1), we have 33 (23-9-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Ava": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Ava: MSHSAA has 32 games (13-14-5), we have 31 (13-13-5)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Battle": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Battle: MSHSAA has 36 games (25-9-2), we have 32 (23-7-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Benton": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Benton: MSHSAA has 45 games (27-18), we have 42 (24-18)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Billings": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Billings: MSHSAA has 39 games (33-5-1), we have 38 (32-5-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Bishop LeBlond": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Bishop LeBlond: MSHSAA has 37 games (21-13-3), we have 33 (19-11-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Blair Oaks": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Blair Oaks: MSHSAA has 37 games (25-12), we have 36 (24-12)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Blue Springs South": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Blue Springs South: MSHSAA has 38 games (19-19), we have 37 (18-19)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Boonville": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Boonville: MSHSAA has 30 games (17-8-5), we have 29 (17-8-4)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Bourbon": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Bourbon: MSHSAA has 33 games (10-18-5), we have 31 (10-16-5)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Bowling Green": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Bowling Green: MSHSAA has 24 games (7-14-3), we have 23 (7-13-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Branson": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Branson: MSHSAA has 36 games (24-10-2), we have 34 (22-10-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Bunker": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Bunker: MSHSAA has 26 games (7-18-1), we have 25 (6-18-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Cabool": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Cabool: MSHSAA has 34 games (26-7-1), we have 33 (25-7-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Cameron": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Cameron: MSHSAA has 34 games (11-21-2), we have 33 (9-22-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Campbell": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Campbell: MSHSAA has 32 games (23-8-1), we have 31 (22-8-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Carl Junction": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Carl Junction: MSHSAA has 36 games (20-12-4), we have 35 (20-11-4)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Carthage": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Carthage: MSHSAA has 35 games (22-10-3), we have 34 (22-9-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Cassville": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Cassville: MSHSAA has 32 games (12-18-2), we have 31 (11-18-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Central (Kansas City)": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Central (Kansas City): MSHSAA has 25 games (8-15-2), we have 24 (8-14-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Chillicothe": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Chillicothe: MSHSAA has 31 games (14-17), we have 30 (14-16)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Clever": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Clever: MSHSAA has 38 games (24-13-1), we have 36 (24-11-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Clinton": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Clinton: MSHSAA has 35 games (29-4-2), we have 34 (28-4-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Concordia": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Concordia: MSHSAA has 35 games (21-13-1), we have 34 (21-12-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Conway": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Conway: MSHSAA has 36 games (16-15-5), we have 33 (15-13-5)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Couch": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Couch: MSHSAA has 33 games (20-12-1), we have 31 (19-11-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Crossroads Prep Charter": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Crossroads Prep Charter: MSHSAA has 23 games (11-11-1), we have 22 (10-11-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Cuba": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Cuba: MSHSAA has 30 games (19-9-2), we have 29 (19-8-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:DeSoto": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "DeSoto: MSHSAA has 25 games (3-21-1), we have 24 (3-20-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Diamond": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Diamond: MSHSAA has 34 games (8-22-4), we have 30 (6-20-4)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Duchesne": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Duchesne: MSHSAA has 32 games (17-15), we have 31 (17-14)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:East Buchanan": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "East Buchanan: MSHSAA has 35 games (25-7-3), we have 32 (23-6-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:East Newton": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "East Newton: MSHSAA has 34 games (20-10-4), we have 33 (20-9-4)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:El Dorado Springs": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "El Dorado Springs: MSHSAA has 30 games (6-24), we have 29 (6-23)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Ellington": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Ellington: MSHSAA has 37 games (23-12-2), we have 36 (23-11-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Eminence": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Eminence: MSHSAA has 32 games (18-13-1), we have 31 (17-13-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Everton": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Everton: MSHSAA has 38 games (24-13-1), we have 37 (24-12-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Fair Grove": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Fair Grove: MSHSAA has 32 games (12-16-4), we have 30 (12-14-4)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Faith Christian Academy": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Faith Christian Academy: MSHSAA has 31 games (14-14-3), we have 29 (13-13-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Festus": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Festus: MSHSAA has 32 games (20-11-1), we have 31 (19-11-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Forsyth": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Forsyth: MSHSAA has 35 games (7-21-7), we have 32 (6-19-7)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Fredericktown": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Fredericktown: MSHSAA has 32 games (19-13), we have 31 (18-13)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Ft. Zumwalt West": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Ft. Zumwalt West: MSHSAA has 30 games (24-6), we have 29 (23-6)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Glendale": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Glendale: MSHSAA has 25 games (14-9-2), we have 24 (14-8-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Green Ridge": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Green Ridge: MSHSAA has 35 games (14-18-3), we have 34 (14-17-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Greenfield": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Greenfield: MSHSAA has 37 games (23-13-1), we have 32 (20-11-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Greenwood": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Greenwood: MSHSAA has 26 games (13-12-1), we have 25 (13-11-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Hannibal": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Hannibal: MSHSAA has 38 games (33-5), we have 37 (32-5)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Hayti": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Hayti: MSHSAA has 20 games (3-17), we have 19 (3-16)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Hickman": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Hickman: MSHSAA has 32 games (13-14-5), we have 31 (12-14-5)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Hollister": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Hollister: MSHSAA has 37 games (33-3-1), we have 34 (29-3-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Houston": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Houston: MSHSAA has 30 games (18-11-1), we have 28 (17-10-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Hume": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Hume: MSHSAA has 28 games (8-19-1), we have 27 (8-18-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Hurley": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Hurley: MSHSAA has 28 games (11-16-1), we have 27 (11-15-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Jefferson (Festus)": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Jefferson (Festus): MSHSAA has 34 games (18-15-1), we have 32 (17-14-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Jennings": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Jennings: MSHSAA has 29 games (8-21), we have 28 (7-21)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Joplin": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Joplin: MSHSAA has 33 games (14-16-3), we have 32 (13-16-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Kearney": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Kearney: MSHSAA has 35 games (17-13-5), we have 34 (16-13-5)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Kickapoo": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Kickapoo: MSHSAA has 31 games (20-11), we have 30 (20-10)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Kirksville": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Kirksville: MSHSAA has 20 games (6-14), we have 19 (6-13)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Knob Noster": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Knob Noster: MSHSAA has 34 games (16-15-3), we have 33 (15-15-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Koshkonong": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Koshkonong: MSHSAA has 28 games (6-20-2), we have 27 (6-19-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Lakeland": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Lakeland: MSHSAA has 31 games (13-18), we have 30 (13-17)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Lamar": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Lamar: MSHSAA has 31 games (20-8-3), we have 29 (18-8-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Laquey": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Laquey: MSHSAA has 20 games (0-20), we have 19 (0-19)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Lawson": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Lawson: MSHSAA has 33 games (16-16-1), we have 32 (16-15-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Lesterville": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Lesterville: MSHSAA has 38 games (22-12-4), we have 37 (22-11-4)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Liberty (Mountain View)": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Liberty (Mountain View): MSHSAA has 37 games (22-11-4), we have 34 (22-8-4)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Licking": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Licking: MSHSAA has 39 games (23-11-5), we have 38 (22-11-5)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Lockwood": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Lockwood: MSHSAA has 36 games (29-5-2), we have 35 (28-5-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Logan-Rogersville": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Logan-Rogersville: MSHSAA has 34 games (16-16-2), we have 33 (16-15-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Lone Jack": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Lone Jack: MSHSAA has 33 games (24-7-2), we have 31 (23-6-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Lutheran (Kansas City)": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Lutheran (Kansas City): MSHSAA has 27 games (11-14-2), we have 25 (11-12-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Maplewood-Richmond Hts.": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Maplewood-Richmond Hts.: MSHSAA has 36 games (25-8-3), we have 34 (23-8-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Marionville": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Marionville: MSHSAA has 31 games (13-15-3), we have 30 (12-15-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Marshfield": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Marshfield: MSHSAA has 38 games (27-8-3), we have 36 (25-8-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:McAuley Catholic": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "McAuley Catholic: MSHSAA has 29 games (10-18-1), we have 28 (9-18-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:McCluer North": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "McCluer North: MSHSAA has 29 games (9-20), we have 27 (7-20)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:McKinley Classical Leadership": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "McKinley Classical Leadership: MSHSAA has 35 games (20-15), we have 33 (19-14)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Mid-Buchanan": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Mid-Buchanan: MSHSAA has 41 games (38-3), we have 38 (35-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Midway": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Midway: MSHSAA has 32 games (19-12-1), we have 29 (18-10-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Miller": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Miller: MSHSAA has 35 games (21-12-2), we have 33 (20-11-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Monett": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Monett: MSHSAA has 35 games (16-16-3), we have 34 (15-16-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Mound City": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Mound City: MSHSAA has 35 games (26-7-2), we have 34 (26-6-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Mountain Grove": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Mountain Grove: MSHSAA has 34 games (23-11), we have 33 (22-11)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Mt. Vernon": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Mt. Vernon: MSHSAA has 32 games (18-9-5), we have 30 (17-8-5)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Nevada": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Nevada: MSHSAA has 36 games (26-7-3), we have 34 (25-6-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:New Covenant Academy": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "New Covenant Academy: MSHSAA has 37 games (35-1-1), we have 34 (32-1-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:New Haven": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "New Haven: MSHSAA has 32 games (11-18-3), we have 31 (10-18-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Notre Dame (Cape Girardeau)": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Notre Dame (Cape Girardeau): MSHSAA has 36 games (20-13-3), we have 35 (19-13-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Notre Dame (St. Louis)": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Notre Dame (St. Louis): MSHSAA has 32 games (17-15), we have 30 (15-15)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Osceola": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Osceola: MSHSAA has 35 games (26-7-2), we have 34 (25-7-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Parkway Central": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Parkway Central: MSHSAA has 36 games (22-13-1), we have 34 (20-13-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Parkway West": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Parkway West: MSHSAA has 29 games (10-15-4), we have 28 (10-14-4)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Pattonville": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Pattonville: MSHSAA has 27 games (11-16), we have 26 (11-15)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Pierce City": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Pierce City: MSHSAA has 30 games (10-14-6), we have 29 (9-14-6)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Pleasant Hill": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Pleasant Hill: MSHSAA has 32 games (20-10-2), we have 30 (18-10-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Pleasant Hope": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Pleasant Hope: MSHSAA has 32 games (14-15-3), we have 31 (13-15-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Potosi": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Potosi: MSHSAA has 41 games (39-1-1), we have 38 (36-1-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Principia": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Principia: MSHSAA has 24 games (10-11-3), we have 23 (8-11-4)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Purdy": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Purdy: MSHSAA has 31 games (18-12-1), we have 30 (18-11-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Raymore-Peculiar": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Raymore-Peculiar: MSHSAA has 34 games (21-13), we have 33 (21-12)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Reeds Spring": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Reeds Spring: MSHSAA has 27 games (11-14-2), we have 25 (9-14-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Ritenour": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Ritenour: MSHSAA has 29 games (16-13), we have 27 (14-13)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Rock Port": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Rock Port: MSHSAA has 42 games (37-4-1), we have 40 (35-4-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Rockwood Summit": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Rockwood Summit: MSHSAA has 38 games (26-11-1), we have 37 (25-11-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Rolla": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Rolla: MSHSAA has 31 games (12-19), we have 30 (12-18)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Rosati-Kain": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Rosati-Kain: MSHSAA has 22 games (5-17), we have 20 (4-16)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Ruskin": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Ruskin: MSHSAA has 23 games (4-19), we have 22 (3-19)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Salem": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Salem: MSHSAA has 36 games (17-16-3), we have 33 (16-15-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Savannah": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Savannah: MSHSAA has 31 games (18-12-1), we have 28 (16-11-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:School of the Ozarks": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "School of the Ozarks: MSHSAA has 34 games (22-9-3), we have 33 (23-8-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Seckman": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Seckman: MSHSAA has 32 games (19-10-3), we have 31 (19-9-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Seymour": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Seymour: MSHSAA has 30 games (10-19-1), we have 28 (9-18-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Sheldon": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Sheldon: MSHSAA has 31 games (13-15-3), we have 30 (13-14-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Smithton": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Smithton: MSHSAA has 32 games (17-15), we have 31 (16-15)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:South Harrison": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "South Harrison: MSHSAA has 29 games (16-11-2), we have 28 (16-10-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Sparta": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Sparta: MSHSAA has 31 games (4-24-3), we have 30 (4-23-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Spokane": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Spokane: MSHSAA has 34 games (22-10-2), we have 31 (21-8-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:St. James": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "St. James: MSHSAA has 30 games (3-26-1), we have 29 (2-26-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:St. Joseph Christian": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "St. Joseph Christian: MSHSAA has 34 games (23-9-2), we have 33 (23-8-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:St. Paul Lutheran (Concordia)": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "St. Paul Lutheran (Concordia): MSHSAA has 32 games (14-14-4), we have 30 (13-13-4)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:St. Teresa's Academy": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "St. Teresa's Academy: MSHSAA has 30 games (17-13), we have 29 (16-13)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Steelville": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Steelville: MSHSAA has 28 games (17-8-3), we have 27 (16-8-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Stockton": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Stockton: MSHSAA has 36 games (15-16-5), we have 34 (15-14-5)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Strafford": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Strafford: MSHSAA has 34 games (26-5-3), we have 33 (25-5-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Summit Christian Academy": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Summit Christian Academy: MSHSAA has 32 games (13-15-4), we have 31 (14-13-4)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Sweet Springs": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Sweet Springs: MSHSAA has 31 games (20-9-2), we have 30 (19-9-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Thayer": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Thayer: MSHSAA has 27 games (11-15-1), we have 25 (10-14-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Thomas Jefferson Independent Day": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Thomas Jefferson Independent Day: MSHSAA has 30 games (24-4-2), we have 28 (22-4-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Verona": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Verona: MSHSAA has 32 games (17-12-3), we have 31 (17-11-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Warsaw": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Warsaw: MSHSAA has 30 games (23-6-1), we have 28 (21-6-1)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:West Platte": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "West Platte: MSHSAA has 30 games (15-11-4), we have 28 (15-9-4)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Willard": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Willard: MSHSAA has 36 games (17-16-3), we have 35 (17-15-3)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Willow Springs": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Willow Springs: MSHSAA has 26 games (4-20-2), we have 25 (3-20-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Winnetonka": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Winnetonka: MSHSAA has 27 games (4-21-2), we have 26 (4-20-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Winona": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Winona: MSHSAA has 41 games (30-9-2), we have 40 (29-9-2)",
+   "visible": true
+  },
+  "missing_games:girls_volleyball:Wright City": {
+   "check": "missing_games",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Wright City: MSHSAA has 28 games (19-9), we have 27 (19-8)",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-19:Francis Howell:North Point": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-19 Francis Howell vs North Point",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-19:Lutie:Missouri Warriors Basketball HSA": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-19 Lutie vs Missouri Warriors Basketball HSA",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-19:Naylor:Piggott(Piggott, AR)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-19 Naylor vs Piggott(Piggott, AR)",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-20:Santa Fe:Otterville": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-20 Santa Fe vs Otterville",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-23:Cainsville with Ridgeway:Princeton": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-23 Cainsville with Ridgeway vs Princeton",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-23:Grundy County with Newtown-Harris:Linn County": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-23 Grundy County with Newtown-Harris vs Linn County",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-23:Macon County with Bucklin:Marceline": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-23 Macon County with Bucklin vs Marceline",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-23:Ritenour:Collinsville(Colinsville, IL)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-23 Ritenour vs Collinsville(Colinsville, IL)",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-24:Couch:Naylor": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-24 Couch vs Naylor",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-24:Hazelwood East:Northwest (Cedar Hill)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-24 Hazelwood East vs Northwest (Cedar Hill)",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-24:Macon County with Bucklin:Keytesville": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-24 Macon County with Bucklin vs Keytesville",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-24:Mercer:Worth County": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-24 Mercer vs Worth County",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-24:New Heights Christian:RUSH Sr. Home School": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-24 New Heights Christian vs RUSH Sr. Home School",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-24:Parkway North:Parkway South": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-24 Parkway North vs Parkway South",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-24:Perryville:Kingston": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-24 Perryville vs Kingston",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-24:STEAM Academy:Maryville Christian(Maryville, IL)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-24 STEAM Academy vs Maryville Christian(Maryville, IL)",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-24:Stanberry:Mound City": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-24 Stanberry vs Mound City",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-24:Versailles:Eldon": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-24 Versailles vs Eldon",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-24:Viola(Viola, AR):Lutie": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-24 Viola(Viola, AR) vs Lutie",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-25:Ritenour:Alton(Alton, IL)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-25 Ritenour vs Alton(Alton, IL)",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-25:Sumner:Mascoutah(Mascoutah, IL)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-25 Sumner vs Mascoutah(Mascoutah, IL)",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-25:West County:Bunker": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-25 West County vs Bunker",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-27:Ritenour:O'Fallon(O'Fallon , IL)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-27 Ritenour vs O'Fallon(O'Fallon , IL)",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-27:Sumner:Alton High(Alton, IL)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-27 Sumner vs Alton High(Alton, IL)",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-28:Gateway:Qunciy Notre Dame(Qunicy, IL)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-28 Gateway vs Qunciy Notre Dame(Qunicy, IL)",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-28:Ritenour:Mascoutah(Mascoutah, IL)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-28 Ritenour vs Mascoutah(Mascoutah, IL)",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-28:Russellville:Greenville": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-28 Russellville vs Greenville",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-28:Sumner:Collinsville(Collinsville, IL)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-28 Sumner vs Collinsville(Collinsville, IL)",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-28:Sumner:O'Fallon(O'Fallon, IL)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-28 Sumner vs O'Fallon(O'Fallon, IL)",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-29:Gateway:Qunciy Notre Dame(Qunicy, IL)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-29 Gateway vs Qunciy Notre Dame(Qunicy, IL)",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-29:Ritenour:Mascoutah(Mascoutah, IL)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-29 Ritenour vs Mascoutah(Mascoutah, IL)",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-29:Russellville:Greenville": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-29 Russellville vs Greenville",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-29:Sumner:Collinsville(Collinsville, IL)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-29 Sumner vs Collinsville(Collinsville, IL)",
+   "visible": true
+  },
+  "missing_result:boys_basketball:2026-11-29:Sumner:O'Fallon(O'Fallon, IL)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "2026-11-29 Sumner vs O'Fallon(O'Fallon, IL)",
+   "visible": true
+  },
+  "missing_result:boys_soccer:2026-09-03:Maranatha Baptist:Crocker": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "2026-09-03 Maranatha Baptist vs Crocker",
+   "visible": true
+  },
+  "missing_result:boys_soccer:2026-09-17:Cardinal Ritter:KIPP St. Louis Sr.": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "2026-09-17 Cardinal Ritter vs KIPP St. Louis Sr.",
+   "visible": true
+  },
+  "missing_result:boys_soccer:2026-09-21:Liberty Christian Sr.:Warrenton": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "2026-09-21 Liberty Christian Sr. vs Warrenton",
+   "visible": true
+  },
+  "missing_result:boys_soccer:2026-10-01:Marshall:Kirksville": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "2026-10-01 Marshall vs Kirksville",
+   "visible": true
+  },
+  "missing_result:boys_soccer:2026-10-01:Sunnydale Adventist Acad HS:La Monte": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "2026-10-01 Sunnydale Adventist Acad HS vs La Monte",
+   "visible": true
+  },
+  "missing_result:boys_soccer:2026-10-13:Cardinal Ritter:KIPP St. Louis Sr.": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "2026-10-13 Cardinal Ritter vs KIPP St. Louis Sr.",
+   "visible": true
+  },
+  "missing_result:boys_soccer:2026-10-15:KIPP St. Louis Sr.:Cardinal Ritter": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "2026-10-15 KIPP St. Louis Sr. vs Cardinal Ritter",
+   "visible": true
+  },
+  "missing_result:boys_soccer:2026-10-15:Smith-Cotton:Marshall": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "2026-10-15 Smith-Cotton vs Marshall",
+   "visible": true
+  },
+  "missing_result:boys_soccer:2026-10-19:Festus:North County": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "2026-10-19 Festus vs North County",
+   "visible": true
+  },
+  "missing_result:boys_soccer:2026-10-19:Gateway Science Charter:Bishop DuBourg": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "2026-10-19 Gateway Science Charter vs Bishop DuBourg",
+   "visible": true
+  },
+  "missing_result:boys_soccer:2026-10-22:Elsberry:Winfield": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "2026-10-22 Elsberry vs Winfield",
+   "visible": true
+  },
+  "missing_result:boys_soccer:2026-10-22:Northland Christian:Kansas City Christian(Kansas City, KS)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "2026-10-22 Northland Christian vs Kansas City Christian(Kansas City, KS)",
+   "visible": true
+  },
+  "missing_result:boys_soccer:2026-10-24:Greenwood:Barstow": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "2026-10-24 Greenwood vs Barstow",
+   "visible": true
+  },
+  "missing_result:boys_soccer:2026-10-27:Smithville:Winnetonka": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "2026-10-27 Smithville vs Winnetonka",
+   "visible": true
+  },
+  "missing_result:football:2026-11-26:Kirkwood:Webster Groves": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "2026-11-26 Kirkwood vs Webster Groves",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-19:Piggott(Piggott, AR):Holcomb": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-19 Piggott(Piggott, AR) vs Holcomb",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-20:Ash Grove:Spokane": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-20 Ash Grove vs Spokane",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-20:Believe Acad Charter:Providence Academy Sr.": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-20 Believe Acad Charter vs Providence Academy Sr.",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-20:Crossroads Prep Charter:University Academy Charter": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-20 Crossroads Prep Charter vs University Academy Charter",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-20:John Burroughs:Ladue Horton Watkins": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-20 John Burroughs vs Ladue Horton Watkins",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-20:Kennett:Paragould(Paragould, AR)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-20 Kennett vs Paragould(Paragould, AR)",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-20:Lincoln College Prep:Notre Dame de Sion": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-20 Lincoln College Prep vs Notre Dame de Sion",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-20:Monroe City:Hannibal": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-20 Monroe City vs Hannibal",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-20:Santa Fe:Otterville": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-20 Santa Fe vs Otterville",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-21:Vashon:Jennings": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-21 Vashon vs Jennings",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-22:Hazelwood Central:East St. Louis(East St. Louis, IL)": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-22 Hazelwood Central vs East St. Louis(East St. Louis, IL)",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-23:Bishop DuBourg:Bayless": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-23 Bishop DuBourg vs Bayless",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-23:Cainsville with Ridgeway:Princeton": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-23 Cainsville with Ridgeway vs Princeton",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-23:Grundy County with Newtown-Harris:Linn County": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-23 Grundy County with Newtown-Harris vs Linn County",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-23:Macon County with Bucklin:Marceline": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-23 Macon County with Bucklin vs Marceline",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-23:Sikeston:Farmington": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-23 Sikeston vs Farmington",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-24:Brentwood:McCluer North": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-24 Brentwood vs McCluer North",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-24:Crest Ridge:Adrian": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-24 Crest Ridge vs Adrian",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-24:Jennings:Rosati-Kain": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-24 Jennings vs Rosati-Kain",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-24:Parkway South:Parkway North": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-24 Parkway South vs Parkway North",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-24:Pleasant Hope:Dadeville": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-24 Pleasant Hope vs Dadeville",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-24:Polo:Orrick": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-24 Polo vs Orrick",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-24:Russellville:Blair Oaks": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-24 Russellville vs Blair Oaks",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-24:St. Charles:St. Charles West": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-24 St. Charles vs St. Charles West",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-24:Stanberry:Mound City": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-24 Stanberry vs Mound City",
+   "visible": true
+  },
+  "missing_result:girls_basketball:2026-11-25:Metro:Visitation Academy": {
+   "check": "missing_result",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "2026-11-25 Metro vs Visitation Academy",
+   "visible": true
+  },
+  "missing_team:boys_basketball:Francis Howell": {
+   "check": "missing_team",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Francis Howell: MSHSAA shows 1-0 but there are no games for this name in our data",
+   "visible": true
+  },
+  "missing_team:boys_soccer:Elsberry with Silex": {
+   "check": "missing_team",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Elsberry with Silex: MSHSAA shows 3-14 but there are no games for this name in our data",
+   "visible": true
+  },
+  "record_mismatch:boys_basketball:Benton": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Benton: points ours 66-33 vs MSHSAA 64-35",
+   "visible": true
+  },
+  "record_mismatch:boys_basketball:Columbia Independent": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Columbia Independent: points ours 127-98 vs MSHSAA 126-97",
+   "visible": true
+  },
+  "record_mismatch:boys_basketball:Concordia": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Concordia: record ours 0-3 vs MSHSAA 0-2-1; points ours 118-194 vs MSHSAA 88-149",
+   "visible": true
+  },
+  "record_mismatch:boys_basketball:Hurley": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Hurley: points ours 118-209 vs MSHSAA 119-208",
+   "visible": true
+  },
+  "record_mismatch:boys_basketball:Kirksville": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Kirksville: points ours 96-117 vs MSHSAA 98-112",
+   "visible": true
+  },
+  "record_mismatch:boys_basketball:Liberal": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Liberal: points ours 160-189 vs MSHSAA 160-188",
+   "visible": true
+  },
+  "record_mismatch:boys_basketball:Lincoln": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Lincoln: points ours 110-74 vs MSHSAA 110-73",
+   "visible": true
+  },
+  "record_mismatch:boys_basketball:Marion County": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Marion County: points ours 29-137 vs MSHSAA 56-128",
+   "visible": true
+  },
+  "record_mismatch:boys_basketball:Mark Twain": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Mark Twain: points ours 61-130 vs MSHSAA 61-128",
+   "visible": true
+  },
+  "record_mismatch:boys_basketball:Pacific": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Pacific: points ours 122-193 vs MSHSAA 122-191",
+   "visible": true
+  },
+  "record_mismatch:boys_basketball:Silex": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_basketball",
+   "text": "Silex: points ours 146-105 vs MSHSAA 147-104",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:Blue Springs South": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Blue Springs South: points ours 77-16 vs MSHSAA 75-14",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:Eureka": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Eureka: record ours 12-10-1 vs MSHSAA 13-9-1; points ours 57-40 vs MSHSAA 58-39",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:Festus": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Festus: points ours 21-54 vs MSHSAA 27-60",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:Fredericktown": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Fredericktown: points ours 56-66 vs MSHSAA 55-66",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:Gateway Science Charter": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Gateway Science Charter: points ours 40-41 vs MSHSAA 38-37",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:Gateway with Soldan International Studies": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Gateway with Soldan International Studies: points ours 22-70 vs MSHSAA 22-69",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:John Burroughs": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "John Burroughs: points ours 62-24 vs MSHSAA 60-23",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:Logan-Rogersville": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Logan-Rogersville: points ours 122-20 vs MSHSAA 124-21",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:New Heights Christian with McAuley Catholic": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "New Heights Christian with McAuley Catholic: points ours 31-30 vs MSHSAA 32-31",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:North Point": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "North Point: points ours 94-27 vs MSHSAA 95-27",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:Odessa": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Odessa: points ours 36-86 vs MSHSAA 37-87",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:Perryville": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Perryville: points ours 88-52 vs MSHSAA 88-51",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:Smithville": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Smithville: points ours 44-58 vs MSHSAA 44-57",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:St. Mary's South Side": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "St. Mary's South Side: points ours 90-60 vs MSHSAA 92-61",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:St. Pius X (Kansas City)": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "St. Pius X (Kansas City): points ours 65-55 vs MSHSAA 62-53",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:Troy Buchanan": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Troy Buchanan: points ours 51-22 vs MSHSAA 50-21",
+   "visible": true
+  },
+  "record_mismatch:boys_soccer:Truman": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "boys_soccer",
+   "text": "Truman: points ours 32-77 vs MSHSAA 31-76",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Bolivar": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Bolivar: points ours 306-197 vs MSHSAA 310-200",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Branson": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Branson: points ours 214-199 vs MSHSAA 214-198",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Canton": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Canton: points ours 113-159 vs MSHSAA 114-158",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Carl Junction": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Carl Junction: points ours 227-194 vs MSHSAA 227-193",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Carrollton": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Carrollton: points ours 162-212 vs MSHSAA 162-210",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Climax Springs": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Climax Springs: points ours 127-292 vs MSHSAA 129-293",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Cuba": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Cuba: points ours 83-354 vs MSHSAA 84-354",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Dadeville with Everton": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Dadeville with Everton: points ours 244-88 vs MSHSAA 248-88",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Eldon": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Eldon: record ours 19-8 vs MSHSAA 18-9; points ours 160-86 vs MSHSAA 155-96",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Eureka": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Eureka: points ours 247-64 vs MSHSAA 246-64",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Excelsior Springs": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Excelsior Springs: record ours 10-11 vs MSHSAA 9-12; points ours 133-118 vs MSHSAA 126-129",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Fair Play": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Fair Play: points ours 56-251 vs MSHSAA 58-253",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Fayette": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Fayette: points ours 153-77 vs MSHSAA 154-77",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Fort Osage": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Fort Osage: points ours 114-87 vs MSHSAA 113-87",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Ft. Zumwalt South": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Ft. Zumwalt South: points ours 196-238 vs MSHSAA 195-237",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Ft. Zumwalt West": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Ft. Zumwalt West: points ours 288-109 vs MSHSAA 287-109",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Gallatin": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Gallatin: points ours 164-133 vs MSHSAA 163-133",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Glendale": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Glendale: points ours 187-284 vs MSHSAA 187-282",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Hancock": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Hancock: points ours 236-178 vs MSHSAA 232-179",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Hannibal": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Hannibal: points ours 116-191 vs MSHSAA 116-196",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Hermann with New Haven": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Hermann with New Haven: points ours 251-255 vs MSHSAA 251-256",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Humansville": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Humansville: points ours 231-295 vs MSHSAA 232-295",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Iberia": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Iberia: points ours 217-149 vs MSHSAA 218-149",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Jefferson City": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Jefferson City: points ours 125-281 vs MSHSAA 125-282",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Joplin": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Joplin: points ours 208-155 vs MSHSAA 208-154",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Liberty (Wentzville)": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Liberty (Wentzville): points ours 203-257 vs MSHSAA 203-256",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Lindbergh": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Lindbergh: points ours 185-104 vs MSHSAA 185-103",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Logan-Rogersville": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Logan-Rogersville: points ours 225-154 vs MSHSAA 228-154",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Macon": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Macon: points ours 154-217 vs MSHSAA 155-216",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:McDonald County": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "McDonald County: points ours 289-170 vs MSHSAA 290-171",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Metro": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Metro: record ours 0-9 vs MSHSAA 1-8",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Milan": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Milan: points ours 79-283 vs MSHSAA 79-285",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Neelyville": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Neelyville: points ours 95-191 vs MSHSAA 95-190",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Norborne with Hardin-Central": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Norborne with Hardin-Central: points ours 65-190 vs MSHSAA 63-188",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:North Kansas City": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "North Kansas City: points ours 122-388 vs MSHSAA 123-387",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Notre Dame (Cape Girardeau)": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Notre Dame (Cape Girardeau): points ours 215-146 vs MSHSAA 215-148",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Oak Grove": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Oak Grove: points ours 289-66 vs MSHSAA 288-66",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Osage": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Osage: points ours 221-106 vs MSHSAA 220-106",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Owensville": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Owensville: points ours 254-265 vs MSHSAA 255-265",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Parkway Central": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Parkway Central: points ours 278-151 vs MSHSAA 278-149",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Pleasant Hill": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Pleasant Hill: points ours 258-70 vs MSHSAA 256-70",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Putnam County": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Putnam County: points ours 126-110 vs MSHSAA 127-110",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Seneca": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Seneca: points ours 111-139 vs MSHSAA 111-138",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Southern Boone": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Southern Boone: points ours 270-105 vs MSHSAA 270-104",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:St. Dominic": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "St. Dominic: points ours 165-158 vs MSHSAA 161-155",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Summit Christian Academy": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Summit Christian Academy: points ours 137-119 vs MSHSAA 137-118",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Timberland": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Timberland: points ours 186-45 vs MSHSAA 186-46",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Van-Far": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Van-Far: points ours 183-258 vs MSHSAA 184-258",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Warrenton": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Warrenton: points ours 162-148 vs MSHSAA 163-148",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Waynesville": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Waynesville: points ours 106-355 vs MSHSAA 105-354",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Webb City": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Webb City: points ours 241-147 vs MSHSAA 242-147",
+   "visible": true
+  },
+  "record_mismatch:fall_softball:Willard": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "fall_softball",
+   "text": "Willard: points ours 358-119 vs MSHSAA 358-120",
+   "visible": true
+  },
+  "record_mismatch:football:Central (Cape Girardeau)": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Central (Cape Girardeau): record ours 5-6 vs MSHSAA 6-5; points ours 240-246 vs MSHSAA 251-204",
+   "visible": true
+  },
+  "record_mismatch:football:Confluence Prep Academy Charter": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Confluence Prep Academy Charter: record ours 0-9 vs MSHSAA 1-8; points ours 76-469 vs MSHSAA 76-471",
+   "visible": true
+  },
+  "record_mismatch:football:Farmington": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Farmington: record ours 11-2 vs MSHSAA 7-6; points ours 524-167 vs MSHSAA 331-214",
+   "visible": true
+  },
+  "record_mismatch:football:Fayette": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Fayette: points ours 136-389 vs MSHSAA 134-391",
+   "visible": true
+  },
+  "record_mismatch:football:Gallatin with Tri-County": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Gallatin with Tri-County: points ours 305-193 vs MSHSAA 305-192",
+   "visible": true
+  },
+  "record_mismatch:football:John Burroughs": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "John Burroughs: points ours 247-219 vs MSHSAA 251-220",
+   "visible": true
+  },
+  "record_mismatch:football:Lutheran St. Charles": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Lutheran St. Charles: points ours 108-496 vs MSHSAA 108-494",
+   "visible": true
+  },
+  "record_mismatch:football:Mark Twain": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Mark Twain: points ours 99-421 vs MSHSAA 99-422",
+   "visible": true
+  },
+  "record_mismatch:football:Milan": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Milan: points ours 51-405 vs MSHSAA 50-405",
+   "visible": true
+  },
+  "record_mismatch:football:North Callaway": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "North Callaway: points ours 636-351 vs MSHSAA 637-351",
+   "visible": true
+  },
+  "record_mismatch:football:North County": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "North County: record ours 5-5 vs MSHSAA 6-4; points ours 305-325 vs MSHSAA 315-277",
+   "visible": true
+  },
+  "record_mismatch:football:Perryville": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Perryville: points ours 267-304 vs MSHSAA 269-302",
+   "visible": true
+  },
+  "record_mismatch:football:Poplar Bluff": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Poplar Bluff: record ours 2-8 vs MSHSAA 3-7; points ours 138-383 vs MSHSAA 151-335",
+   "visible": true
+  },
+  "record_mismatch:football:Principia": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Principia: record ours 2-7 vs MSHSAA 3-6; points ours 322-420 vs MSHSAA 322-414",
+   "visible": true
+  },
+  "record_mismatch:football:Priory": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Priory: points ours 221-413 vs MSHSAA 224-417",
+   "visible": true
+  },
+  "record_mismatch:football:Russellville": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Russellville: points ours 384-176 vs MSHSAA 386-174",
+   "visible": true
+  },
+  "record_mismatch:football:St. Pius X (Festus)": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "St. Pius X (Festus): points ours 577-271 vs MSHSAA 575-271",
+   "visible": true
+  },
+  "record_mismatch:football:Sullivan": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "football",
+   "text": "Sullivan: record ours 8-4 vs MSHSAA 9-3; points ours 436-270 vs MSHSAA 449-215",
+   "visible": true
+  },
+  "record_mismatch:girls_basketball:Belton": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Belton: points ours 56-25 vs MSHSAA 58-22",
+   "visible": true
+  },
+  "record_mismatch:girls_basketball:Everton": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Everton: points ours 206-171 vs MSHSAA 206-169",
+   "visible": true
+  },
+  "record_mismatch:girls_basketball:Excelsior Springs": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Excelsior Springs: points ours 23-58 vs MSHSAA 23-60",
+   "visible": true
+  },
+  "record_mismatch:girls_basketball:Fatima": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Fatima: points ours 110-125 vs MSHSAA 110-126",
+   "visible": true
+  },
+  "record_mismatch:girls_basketball:Holcomb": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Holcomb: points ours 28-62 vs MSHSAA 26-62",
+   "visible": true
+  },
+  "record_mismatch:girls_basketball:Iberia": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Iberia: points ours 213-122 vs MSHSAA 215-122",
+   "visible": true
+  },
+  "record_mismatch:girls_basketball:Kirksville": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Kirksville: points ours 119-101 vs MSHSAA 117-106",
+   "visible": true
+  },
+  "record_mismatch:girls_basketball:Lutheran South": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Lutheran South: points ours 142-140 vs MSHSAA 144-140",
+   "visible": true
+  },
+  "record_mismatch:girls_basketball:Nerinx Hall": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Nerinx Hall: record ours 1-3 vs MSHSAA 2-2; points ours 156-178 vs MSHSAA 187-147",
+   "visible": true
+  },
+  "record_mismatch:girls_basketball:Osage": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Osage: points ours 176-161 vs MSHSAA 175-161",
+   "visible": true
+  },
+  "record_mismatch:girls_basketball:Pembroke Hill": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Pembroke Hill: points ours 38-8 vs MSHSAA 36-8",
+   "visible": true
+  },
+  "record_mismatch:girls_basketball:Rockwood Summit": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Rockwood Summit: points ours 102-91 vs MSHSAA 102-90",
+   "visible": true
+  },
+  "record_mismatch:girls_basketball:Weaubleau": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_basketball",
+   "text": "Weaubleau: points ours 39-58 vs MSHSAA 39-57",
+   "visible": true
+  },
+  "record_mismatch:girls_volleyball:Academie Lafayette": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Academie Lafayette: record ours 6-13 vs MSHSAA 5-14",
+   "visible": true
+  },
+  "record_mismatch:girls_volleyball:Bishop DuBourg": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Bishop DuBourg: record ours 7-12 vs MSHSAA 6-13",
+   "visible": true
+  },
+  "record_mismatch:girls_volleyball:Chadwick": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Chadwick: record ours 6-20-1 vs MSHSAA 7-20",
+   "visible": true
+  },
+  "record_mismatch:girls_volleyball:Francis Howell North": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Francis Howell North: record ours 11-17-2 vs MSHSAA 12-16-2",
+   "visible": true
+  },
+  "record_mismatch:girls_volleyball:Grandview": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Grandview: record ours 15-13-3 vs MSHSAA 14-14-3",
+   "visible": true
+  },
+  "record_mismatch:girls_volleyball:Guadalupe Centers Charter": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Guadalupe Centers Charter: record ours 10-18-1 vs MSHSAA 11-18",
+   "visible": true
+  },
+  "record_mismatch:girls_volleyball:KIPP St. Louis Sr.": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "KIPP St. Louis Sr.: record ours 2-5 vs MSHSAA 3-4",
+   "visible": true
+  },
+  "record_mismatch:girls_volleyball:Miami (Amoret)": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Miami (Amoret): record ours 6-17-2 vs MSHSAA 7-16-2",
+   "visible": true
+  },
+  "record_mismatch:girls_volleyball:New Heights Christian": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "New Heights Christian: record ours 14-14-7 vs MSHSAA 15-13-7",
+   "visible": true
+  },
+  "record_mismatch:girls_volleyball:Paseo Academy": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Paseo Academy: record ours 13-13-2 vs MSHSAA 13-14-1",
+   "visible": true
+  },
+  "record_mismatch:girls_volleyball:Prairie Home": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Prairie Home: record ours 6-16 vs MSHSAA 7-15",
+   "visible": true
+  },
+  "record_mismatch:girls_volleyball:Raytown South": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Raytown South: record ours 9-15-2 vs MSHSAA 10-14-2",
+   "visible": true
+  },
+  "record_mismatch:girls_volleyball:St. Pius X (Festus)": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "St. Pius X (Festus): record ours 12-17 vs MSHSAA 13-16",
+   "visible": true
+  },
+  "record_mismatch:girls_volleyball:Webster Groves": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Webster Groves: record ours 9-15-1 vs MSHSAA 11-14",
+   "visible": true
+  },
+  "record_mismatch:girls_volleyball:Westminster Christian Academy": {
+   "check": "record_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Westminster Christian Academy: record ours 22-11-1 vs MSHSAA 23-10-1",
+   "visible": true
+  },
+  "schedule_mismatch:girls_volleyball:Joplin": {
+   "check": "schedule_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Joplin: games file only: 2026-09-28 vs None 0-2",
+   "visible": true
+  },
+  "schedule_mismatch:girls_volleyball:Pleasant Hill": {
+   "check": "schedule_mismatch",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sport": "girls_volleyball",
+   "text": "Pleasant Hill: games file only: 2026-10-10 vs None 0-2",
+   "visible": true
+  }
+ },
+ "last_run": "2026-12-02T14:00:53-06:00"
+}
