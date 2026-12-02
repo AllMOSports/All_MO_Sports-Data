@@ -157,6 +157,19 @@ def class_rank(teams, name):
 # Data that's shared by every school
 # ----------------------------------------------------------------------
 
+def updated_at(raw):
+    """A ratings file's last_updated ("November 30, 2026 at 02:17 PM") as a datetime, or None."""
+    if not isinstance(raw, dict):
+        return None
+    txt = str(raw.get("last_updated") or "").strip()
+    for fmt in ("%B %d, %Y at %I:%M %p", "%B %d, %Y", "%Y-%m-%dT%H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%d"):
+        try:
+            return dt.datetime.strptime(txt, fmt)
+        except ValueError:
+            pass
+    return None
+
+
 class Data:
     def __init__(self, settings, rcfg, out_dir, as_of, week_start, week_end):
         self.settings, self.rcfg = settings, rcfg
@@ -175,6 +188,7 @@ class Data:
         self.quads = load(rcfg.get("football", {}).get("quad_records_url"), None)
         self.seeds = load(rcfg.get("football", {}).get("seed_projections_url"), None)
         self._live, self._hist, self._official = {}, {}, {}
+        self.refresh_latest = False   # main() turns this on for the latest week
         self._sos, self._past = {}, {}
 
     # --- live sports -------------------------------------------------
@@ -191,6 +205,8 @@ class Data:
         cur, cur_date = self.snapshot(sport, on_or_before=self.as_of, max_age=1)
         if cur is None:
             cur, cur_date = fetch_json(cfg["ratings_url"]), "live"
+        elif self.refresh_latest:
+            cur = self.refresh_snapshot(sport, cfg, cur, cur_date)
         prev, prev_date = self.snapshot(sport, on_or_before=(d(self.as_of) - dt.timedelta(days=5)).isoformat(), max_age=9)
         try:
             if sport == "football" and self.fb_sched:
@@ -205,6 +221,31 @@ class Data:
                 "league_average": cur.get("league_average") if isinstance(cur, dict) else None}
         self._live[sport] = info
         return info
+
+    def refresh_snapshot(self, sport, cfg, cur, cur_date):
+        """The Monday snapshot is saved at 6 AM. If the sport's ratings were updated after that
+        (a late ratings run), use the newer ratings and rewrite that snapshot, so a re-run of
+        School reports shows them. Only for the latest week, never for back-tests."""
+        try:
+            live = fetch_json(cfg["ratings_url"])
+        except Exception as e:
+            print(f"[{sport}] couldn't check for newer ratings: {e}", file=sys.stderr)
+            return cur
+        old_t, new_t = updated_at(cur), updated_at(live)
+        if new_t is None:
+            return cur
+        if old_t is not None:
+            if new_t <= old_t:
+                return cur
+        if new_t.date().isoformat() > self.as_of:
+            return cur                                   # ratings from after this week's Monday
+        path = os.path.join(self.out_dir, "snapshots", cur_date, f"{sport}.json")
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(live, f, indent=1)
+        self._sos.pop(("snaps", sport), None)
+        print(f"[{sport}] ratings updated after the {cur_date} snapshot "
+              f"({old_t} -> {new_t}); snapshot refreshed", flush=True)
+        return live
 
     def snapshot(self, sport, on_or_before, max_age):
         root = os.path.join(self.out_dir, "snapshots")
@@ -1437,6 +1478,7 @@ def main():
         sys.exit("Give --follows FILE, --school SLUG, --all-schools or --pages.")
 
     data = Data(settings, rcfg, args.out, as_of, ws.isoformat(), we.isoformat())
+    data.refresh_latest = not args.week_ending
 
     # Which school-sport sections do we need? Build each one once.
     needed = {}
