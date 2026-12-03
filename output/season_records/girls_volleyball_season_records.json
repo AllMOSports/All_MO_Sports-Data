@@ -2,7 +2,7 @@
   "sport": "girls_volleyball",
   "schema": "VOLLEYBALL",
   "source_url": "https://www.mshsaa.org/Activities/SeasonRecords.aspx?alg=57",
-  "scraped_at": "2026-12-02T08:23:21+00:00",
+  "scraped_at": "2026-12-03T13:01:55+00:00",
   "teams": [
     {
       "school": "Potosi",
@@ -653,6 +653,24 @@
       "games_played": 34
     },
     {
+      "school": "Mound City",
+      "mshsaa_school_id": 136,
+      "classification_code": 1,
+      "classification_label": "1",
+      "district": 16,
+      "points_for": null,
+      "points_against": null,
+      "ppg": null,
+      "oppg": null,
+      "mov": 1.47,
+      "wins": 27,
+      "losses": 7,
+      "ties": 2,
+      "mshsaa_points": null,
+      "win_pct": 77.78,
+      "games_played": 36
+    },
+    {
       "school": "St. Michael the Archangel",
       "mshsaa_school_id": 1208,
       "classification_code": 5,
@@ -699,24 +717,6 @@
       "ppg": null,
       "oppg": null,
       "mov": 1.37,
-      "wins": 26,
-      "losses": 7,
-      "ties": 2,
-      "mshsaa_points": null,
-      "win_pct": 77.14,
-      "games_played": 35
-    },
-    {
-      "school": "Mound City",
-      "mshsaa_school_id": 136,
-      "classification_code": 1,
-      "classification_label": "1",
-      "district": 16,
-      "points_for": null,
-      "points_against": null,
-      "ppg": null,
-      "oppg": null,
-      "mov": 1.46,
       "wins": 26,
       "losses": 7,
       "ties": 2,
