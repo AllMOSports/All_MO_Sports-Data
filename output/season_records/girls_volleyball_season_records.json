@@ -2,7 +2,7 @@
   "sport": "girls_volleyball",
   "schema": "VOLLEYBALL",
   "source_url": "https://www.mshsaa.org/Activities/SeasonRecords.aspx?alg=57",
-  "scraped_at": "2026-12-03T13:01:55+00:00",
+  "scraped_at": "2026-12-04T19:32:00+00:00",
   "teams": [
     {
       "school": "Potosi",
@@ -5531,6 +5531,24 @@
       "games_played": 33
     },
     {
+      "school": "West County",
+      "mshsaa_school_id": 493,
+      "classification_code": 2,
+      "classification_label": "2",
+      "district": 3,
+      "points_for": null,
+      "points_against": null,
+      "ppg": null,
+      "oppg": null,
+      "mov": -0.68,
+      "wins": 10,
+      "losses": 17,
+      "ties": 1,
+      "mshsaa_points": null,
+      "win_pct": 37.5,
+      "games_played": 28
+    },
+    {
       "school": "Caruthersville",
       "mshsaa_school_id": 39,
       "classification_code": 2,
@@ -5559,24 +5577,6 @@
       "ppg": null,
       "oppg": null,
       "mov": -0.58,
-      "wins": 9,
-      "losses": 16,
-      "ties": 1,
-      "mshsaa_points": null,
-      "win_pct": 36.54,
-      "games_played": 26
-    },
-    {
-      "school": "West County",
-      "mshsaa_school_id": 493,
-      "classification_code": 2,
-      "classification_label": "2",
-      "district": 3,
-      "points_for": null,
-      "points_against": null,
-      "ppg": null,
-      "oppg": null,
-      "mov": -0.73,
       "wins": 9,
       "losses": 16,
       "ties": 1,
