@@ -1,0 +1,518 @@
+{
+ "football": {
+  "ratings_updated": "November 30, 2026 at 02:17 PM",
+  "games": []
+ },
+ "boys_soccer": {
+  "ratings_updated": "November 22, 2026 at 08:19 AM",
+  "games": []
+ },
+ "girls_volleyball": {
+  "ratings_updated": "November 19, 2026 at 10:44 AM",
+  "games": []
+ },
+ "fall_softball": {
+  "ratings_updated": "November 19, 2026 at 09:32 AM",
+  "games": []
+ },
+ "boys_basketball": {
+  "ratings_updated": "December 05, 2026 at 08:50 AM",
+  "games": [
+   {
+    "date": "2026-12-05",
+    "team1": "Stockton",
+    "team2": "Ash Grove",
+    "pick": "Stockton",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Green City",
+    "team2": "Atlanta",
+    "pick": "Green City",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Hartville",
+    "team2": "Aurora",
+    "pick": "Hartville",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Hollister",
+    "team2": "Ava",
+    "pick": "Ava",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Carl Junction",
+    "team2": "Bakersfield",
+    "pick": "Carl Junction",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Thomas Jefferson Independent Day",
+    "team2": "Billings",
+    "pick": "Billings",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Mexico",
+    "team2": "Bowling Green",
+    "pick": "Mexico",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Higbee",
+    "team2": "Brunswick",
+    "pick": "Brunswick",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Lebanon",
+    "team2": "Chadwick",
+    "pick": "Lebanon",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Mt. Vernon",
+    "team2": "Clever",
+    "pick": "Clever",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Marion C. Early",
+    "team2": "Dadeville",
+    "pick": "Dadeville",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Licking",
+    "team2": "Dixon",
+    "pick": "Dixon",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Crane",
+    "team2": "East Newton",
+    "pick": "Crane",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "McAuley Catholic",
+    "team2": "El Dorado Springs",
+    "pick": "McAuley Catholic",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Versailles",
+    "team2": "Eugene",
+    "pick": "Eugene",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Branson",
+    "team2": "Forsyth",
+    "pick": "Branson",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Maysville",
+    "team2": "Gallatin",
+    "pick": "Maysville",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Golden City",
+    "team2": "Greenfield",
+    "pick": "Golden City",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "La Plata",
+    "team2": "Grundy County with Newtown-Harris",
+    "pick": "La Plata",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "New Franklin",
+    "team2": "Harrisburg",
+    "pick": "New Franklin",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Lee's Summit West",
+    "team2": "Hillcrest",
+    "pick": "Hillcrest",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Macks Creek",
+    "team2": "Humansville",
+    "pick": "Macks Creek",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Pattonsburg",
+    "team2": "Jefferson (Conception) with South Nodaway",
+    "pick": "Jefferson (Conception) with South Nodaway",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Webster Groves",
+    "team2": "Lee's Summit",
+    "pick": "Lee's Summit",
+    "ranked": true
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Smith-Cotton",
+    "team2": "McCluer North",
+    "pick": "McCluer North",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "South Holt with Craig",
+    "team2": "Mound City",
+    "pick": "Mound City",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Sparta",
+    "team2": "Mountain Grove",
+    "pick": "Sparta",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "New Heights Christian",
+    "team2": "Pierce City",
+    "pick": "Pierce City",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Canton",
+    "team2": "Putnam County",
+    "pick": "Canton",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Bradleyville",
+    "team2": "Reeds Spring",
+    "pick": "Reeds Spring",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Iberia",
+    "team2": "Richland",
+    "pick": "Iberia",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Bishop LeBlond",
+    "team2": "Rock Port",
+    "pick": "Rock Port",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Ste. Genevieve",
+    "team2": "Seckman",
+    "pick": "Seckman",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Strafford",
+    "team2": "Seymour",
+    "pick": "Seymour",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Central (Cape Girardeau)",
+    "team2": "Sikeston",
+    "pick": "Sikeston",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Northeast (Cairo)",
+    "team2": "Slater",
+    "pick": "Slater",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Osage",
+    "team2": "Southern Boone",
+    "pick": "Southern Boone",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "North Harrison",
+    "team2": "Trenton",
+    "pick": "North Harrison",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "New Covenant Academy",
+    "team2": "Walnut Grove",
+    "pick": "Walnut Grove",
+    "ranked": false
+   }
+  ]
+ },
+ "girls_basketball": {
+  "ratings_updated": "December 05, 2026 at 09:10 AM",
+  "games": [
+   {
+    "date": "2026-12-05",
+    "team1": "Walnut Grove",
+    "team2": "Ash Grove",
+    "pick": "Ash Grove",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Stockton",
+    "team2": "Aurora",
+    "pick": "Aurora",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Tarkio with Fairfax",
+    "team2": "Benton",
+    "pick": "Benton",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "El Dorado Springs",
+    "team2": "Bolivar",
+    "pick": "Bolivar",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "South Iron",
+    "team2": "Bourbon",
+    "pick": "South Iron",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Higbee",
+    "team2": "Brunswick",
+    "pick": "Higbee",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Chadwick",
+    "team2": "Cassville",
+    "pick": "Chadwick",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Montgomery County",
+    "team2": "Clopton",
+    "pick": "Clopton",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Licking",
+    "team2": "Crocker",
+    "pick": "Crocker",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Kingston",
+    "team2": "Crystal City",
+    "pick": "Crystal City",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Iberia",
+    "team2": "Dixon",
+    "pick": "Iberia",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Potosi",
+    "team2": "Festus",
+    "pick": "Festus",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Hickman",
+    "team2": "Francis Howell Central",
+    "pick": "Hickman",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "North Harrison",
+    "team2": "Gilman City with Tri-County",
+    "pick": "Gilman City with Tri-County",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Northeast (Cairo)",
+    "team2": "Glasgow",
+    "pick": "Northeast (Cairo)",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Battle",
+    "team2": "Hazelwood Central",
+    "pick": "Battle",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Fatima",
+    "team2": "Hermann",
+    "pick": "Hermann",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Lockwood",
+    "team2": "Lamar",
+    "pick": "Lockwood",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "West County",
+    "team2": "Lesterville",
+    "pick": "West County",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "McAuley Catholic with Jasper",
+    "team2": "Liberal",
+    "pick": "Liberal",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Father Tolton",
+    "team2": "MICDS",
+    "pick": "MICDS",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Raytown",
+    "team2": "Paseo Academy",
+    "pick": "Raytown",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Wheaton",
+    "team2": "Purdy",
+    "pick": "Wheaton",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Clark County",
+    "team2": "Putnam County",
+    "pick": "Clark County",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Stoutland",
+    "team2": "Richland",
+    "pick": "Richland",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Pembroke Hill",
+    "team2": "Smith-Cotton",
+    "pick": "Smith-Cotton",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Osage",
+    "team2": "Southern Boone",
+    "pick": "Osage",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Stover",
+    "team2": "St. Elizabeth",
+    "pick": "St. Elizabeth",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Rock Bridge",
+    "team2": "Strafford",
+    "pick": "Strafford",
+    "ranked": true
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "St. Paul Lutheran (Farmington)",
+    "team2": "Valley with Bismarck",
+    "pick": "St. Paul Lutheran (Farmington)",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-05",
+    "team1": "Fayette",
+    "team2": "Westran",
+    "pick": "Westran",
+    "ranked": false
+   }
+  ]
+ }
+}
