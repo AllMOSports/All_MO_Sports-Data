@@ -1,11 +1,285 @@
 {
- "generated": "2026-12-06T23:30:47",
- "day": "2026-12-06",
+ "generated": "2026-12-07T06:08:35",
+ "day": "2026-12-07",
  "right_now": {
   "module": "games_tonight"
  },
  "playoffs": null,
  "games_tonight": [
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-07",
+   "teams": [
+    {
+     "name": "West Plains",
+     "slug": "west-plains",
+     "class": 5,
+     "class_rank": 3,
+     "class_size": 64,
+     "state_rank": 10,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/west-plains.png"
+    },
+    {
+     "name": "Nixa",
+     "slug": "nixa",
+     "class": 6,
+     "class_rank": 11,
+     "class_size": 64,
+     "state_rank": 23,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/nixa.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    62,
+    56
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.8985
+  },
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-07",
+   "teams": [
+    {
+     "name": "Marquette",
+     "slug": "marquette",
+     "class": 6,
+     "class_rank": 5,
+     "class_size": 64,
+     "state_rank": 13,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/marquette.png"
+    },
+    {
+     "name": "Lutheran St. Charles",
+     "slug": "lutheran-st-charles",
+     "class": 5,
+     "class_rank": 7,
+     "class_size": 64,
+     "state_rank": 30,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/lutheran-st-charles.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    56,
+    50
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.886
+  },
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-07",
+   "teams": [
+    {
+     "name": "Republic",
+     "slug": "republic",
+     "class": 6,
+     "class_rank": 13,
+     "class_size": 64,
+     "state_rank": 29,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/republic.png"
+    },
+    {
+     "name": "Hillcrest",
+     "slug": "hillcrest",
+     "class": 5,
+     "class_rank": 10,
+     "class_size": 64,
+     "state_rank": 43,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/hillcrest.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    48,
+    42
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.8426
+  },
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-07",
+   "teams": [
+    {
+     "name": "Father Tolton",
+     "slug": "father-tolton",
+     "class": 3,
+     "class_rank": 4,
+     "class_size": 91,
+     "state_rank": 60,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/father-tolton.png"
+    },
+    {
+     "name": "St. Pius X (Festus)",
+     "slug": "st-pius-x-festus",
+     "class": 3,
+     "class_rank": 6,
+     "class_size": 91,
+     "state_rank": 73,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/st-pius-x-festus.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    56,
+    53
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.7691
+  },
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-07",
+   "teams": [
+    {
+     "name": "Park Hill South",
+     "slug": "park-hill-south",
+     "class": 6,
+     "class_rank": 27,
+     "class_size": 64,
+     "state_rank": 64,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/park-hill-south.png"
+    },
+    {
+     "name": "Raymore-Peculiar",
+     "slug": "raymore-peculiar",
+     "class": 6,
+     "class_rank": 30,
+     "class_size": 64,
+     "state_rank": 78,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/raymore-peculiar.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    51,
+    48
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.7549
+  },
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-07",
+   "teams": [
+    {
+     "name": "Jackson",
+     "slug": "jackson",
+     "class": 6,
+     "class_rank": 2,
+     "class_size": 64,
+     "state_rank": 2,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/jackson.png"
+    },
+    {
+     "name": "Kennett",
+     "slug": "kennett",
+     "class": 4,
+     "class_rank": 13,
+     "class_size": 88,
+     "state_rank": 72,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/kennett.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    65,
+    31
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.7489
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-07",
+   "teams": [
+    {
+     "name": "Dexter",
+     "slug": "dexter",
+     "class": 4,
+     "class_rank": 9,
+     "class_size": 93,
+     "state_rank": 71,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/dexter.png"
+    },
+    {
+     "name": "Charleston",
+     "slug": "charleston",
+     "class": 3,
+     "class_rank": 5,
+     "class_size": 107,
+     "state_rank": 102,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/charleston.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    66,
+    61
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.6993
+  },
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-07",
+   "teams": [
+    {
+     "name": "Francis Howell",
+     "slug": "francis-howell",
+     "class": 6,
+     "class_rank": 31,
+     "class_size": 64,
+     "state_rank": 81,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/francis-howell.png"
+    },
+    {
+     "name": "Ft. Zumwalt South",
+     "slug": "ft-zumwalt-south",
+     "class": 5,
+     "class_rank": 24,
+     "class_size": 64,
+     "state_rank": 99,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/ft-zumwalt-south.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    43,
+    41
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.6966
+  }
+ ],
+ "games_last_night": [
   {
    "sport": "girls_basketball",
    "sport_label": "Girls basketball",
@@ -38,240 +312,9 @@
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.5539
-  }
- ],
- "games_last_night": [
-  {
-   "sport": "boys_basketball",
-   "sport_label": "Boys basketball",
-   "gender": "Boys",
-   "date": "2026-12-05",
-   "teams": [
-    {
-     "name": "Lee's Summit",
-     "slug": "lees-summit",
-     "class": 6,
-     "class_rank": 8,
-     "class_size": 64,
-     "state_rank": 11,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/lees-summit.png"
-    },
-    {
-     "name": "Webster Groves",
-     "slug": "webster-groves",
-     "class": 5,
-     "class_rank": 4,
-     "class_size": 64,
-     "state_rank": 14,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/webster-groves.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    66,
-    64
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.9503,
+   "score": 0.5539,
    "final": [
-    76,
-    70
-   ],
-   "correct": true
-  },
-  {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-05",
-   "teams": [
-    {
-     "name": "Strafford",
-     "slug": "strafford",
-     "class": 4,
-     "class_rank": 2,
-     "class_size": 88,
-     "state_rank": 10,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/strafford.png"
-    },
-    {
-     "name": "Rock Bridge",
-     "slug": "rock-bridge",
-     "class": 6,
-     "class_rank": 6,
-     "class_size": 64,
-     "state_rank": 15,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/rock-bridge.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    59,
-    56
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.9372,
-   "final": [
-    49,
-    53
-   ],
-   "correct": false
-  },
-  {
-   "sport": "boys_basketball",
-   "sport_label": "Boys basketball",
-   "gender": "Boys",
-   "date": "2026-12-05",
-   "teams": [
-    {
-     "name": "McCluer North",
-     "slug": "mccluer-north",
-     "class": 5,
-     "class_rank": 2,
-     "class_size": 64,
-     "state_rank": 10,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/mccluer-north.png"
-    },
-    {
-     "name": "Smith-Cotton",
-     "slug": "smith-cotton",
-     "class": 6,
-     "class_rank": 21,
-     "class_size": 64,
-     "state_rank": 31,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/smith-cotton.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    53,
-    41
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.8569,
-   "final": [
-    69,
-    39
-   ],
-   "correct": true
-  },
-  {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-05",
-   "teams": [
-    {
-     "name": "MICDS",
-     "slug": "micds",
-     "class": 5,
-     "class_rank": 11,
-     "class_size": 64,
-     "state_rank": 43,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/micds.png"
-    },
-    {
-     "name": "Father Tolton",
-     "slug": "father-tolton",
-     "class": 3,
-     "class_rank": 2,
-     "class_size": 91,
-     "state_rank": 45,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/father-tolton.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    59,
-    58
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.8525,
-   "final": [
-    53,
-    27
-   ],
-   "correct": true
-  },
-  {
-   "sport": "boys_basketball",
-   "sport_label": "Boys basketball",
-   "gender": "Boys",
-   "date": "2026-12-05",
-   "teams": [
-    {
-     "name": "Hillcrest",
-     "slug": "hillcrest",
-     "class": 5,
-     "class_rank": 14,
-     "class_size": 64,
-     "state_rank": 47,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/hillcrest.png"
-    },
-    {
-     "name": "Lee's Summit West",
-     "slug": "lees-summit-west",
-     "class": 6,
-     "class_rank": 40,
-     "class_size": 64,
-     "state_rank": 95,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/lees-summit-west.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    60,
-    52
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.7133,
-   "final": [
-    50,
-    76
-   ],
-   "correct": false
-  },
-  {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-05",
-   "teams": [
-    {
-     "name": "Iberia",
-     "slug": "iberia",
-     "class": 2,
-     "class_rank": 4,
-     "class_size": 102,
-     "state_rank": 34,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/iberia.png"
-    },
-    {
-     "name": "Dixon",
-     "slug": "dixon",
-     "class": 3,
-     "class_rank": 10,
-     "class_size": 91,
-     "state_rank": 95,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/dixon.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    64,
-    51
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.6885,
-   "final": [
-    61,
+    56,
     40
    ],
    "correct": true
@@ -288,7 +331,7 @@
   "boys_soccer": "November 22, 2026 at 08:19 AM",
   "girls_volleyball": "November 19, 2026 at 10:44 AM",
   "fall_softball": "November 19, 2026 at 09:32 AM",
-  "boys_basketball": "December 06, 2026 at 08:50 AM",
-  "girls_basketball": "December 06, 2026 at 09:10 AM"
+  "boys_basketball": "December 07, 2026 at 08:51 AM",
+  "girls_basketball": "December 07, 2026 at 09:10 AM"
  }
 }
