@@ -18,6 +18,12 @@
     "kind": "preseason",
     "sport": "girls_basketball",
     "headline": "St. Vincent girls basketball opens after a #5 finish in Class 3"
+   },
+   {
+    "week_end": "2026-12-06",
+    "kind": "wrapup",
+    "sport": "football",
+    "headline": "St. Vincent football wraps up at 9-3"
    }
   ],
   "st-vincent:football": [
@@ -125,6 +131,12 @@
     "kind": "nth_wins",
     "sport": "football",
     "headline": "Versailles football's 6 wins are its second-most since 2010"
+   },
+   {
+    "week_end": "2026-12-06",
+    "kind": "upset",
+    "sport": "boys_basketball",
+    "headline": "Summit Christian Academy boys basketball upsets #3 Logan-Rogersville"
    }
   ],
   "knob-noster:all": [
@@ -141,6 +153,12 @@
     "kind": "wrapup",
     "sport": "football",
     "headline": "Grain Valley football wraps up at 10-3"
+   },
+   {
+    "week_end": "2026-12-06",
+    "kind": "history",
+    "sport": "boys_basketball",
+    "headline": "This week in 2019: Grain Valley boys basketball beat Harrisonville 58\u201350"
    }
   ],
   "jackson:all": [
@@ -149,6 +167,12 @@
     "kind": "unbeaten",
     "sport": "football",
     "headline": "Jackson football is still unbeaten at 13-0"
+   },
+   {
+    "week_end": "2026-12-06",
+    "kind": "most_wins",
+    "sport": "football",
+    "headline": "Jackson football has its most wins in our records (14, back to 2010)"
    }
   ],
   "hannibal:all": [
@@ -157,6 +181,52 @@
     "kind": "wrapup",
     "sport": "football",
     "headline": "Hannibal football wraps up at 7-6"
+   },
+   {
+    "week_end": "2026-12-06",
+    "kind": "history",
+    "sport": "boys_basketball",
+    "headline": "This week in 2025: Hannibal boys basketball beat Bowling Green 58\u201333"
+   }
+  ],
+  "st-dominic:all": [
+   {
+    "week_end": "2026-12-06",
+    "kind": "best_win",
+    "sport": "boys_basketball",
+    "headline": "St. Dominic boys basketball beats #7 Battle for its best win of the season"
+   }
+  ],
+  "weaubleau:all": [
+   {
+    "week_end": "2026-12-06",
+    "kind": "history",
+    "sport": "boys_basketball",
+    "headline": "This week in 2015: Weaubleau boys basketball beat Macks Creek 67\u201343"
+   }
+  ],
+  "pacific:all": [
+   {
+    "week_end": "2026-12-06",
+    "kind": "wrapup",
+    "sport": "boys_soccer",
+    "headline": "Pacific boys soccer wraps up at 11-10"
+   }
+  ],
+  "northwest-cedar-hill:all": [
+   {
+    "week_end": "2026-12-06",
+    "kind": "most_wins",
+    "sport": "football",
+    "headline": "Northwest (Cedar Hill) football has its most wins in our records (8, back to 2010)"
+   }
+  ],
+  "northeast-vernon-county:all": [
+   {
+    "week_end": "2026-12-06",
+    "kind": "history",
+    "sport": "boys_basketball",
+    "headline": "This week in 2019: Northeast Vernon County boys basketball beat Montrose 46\u201345"
    }
   ]
  },
@@ -164,7 +234,8 @@
   "st-vincent:all": [
    "2026-11-15",
    "2026-11-22",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-12-06"
   ],
   "st-vincent:football": [
    "2026-11-15"
@@ -194,24 +265,45 @@
   ],
   "st-james:all": [
    "2026-11-15",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-12-06"
   ],
   "adrian:all|blair-oaks:all|crest-ridge:all|el-dorado-springs:all|sherwood:all|st-james:all|summit-christian-academy:all|versailles:all|warsaw:all|windsor:all": [
    "2026-11-15",
    "2026-11-22",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-12-06"
   ],
   "knob-noster:all": [
-   "2026-11-29"
+   "2026-11-29",
+   "2026-12-06"
   ],
   "grain-valley:all": [
-   "2026-11-29"
+   "2026-11-29",
+   "2026-12-06"
   ],
   "jackson:all": [
-   "2026-11-29"
+   "2026-11-29",
+   "2026-12-06"
   ],
   "hannibal:all": [
-   "2026-11-29"
+   "2026-11-29",
+   "2026-12-06"
+  ],
+  "st-dominic:all": [
+   "2026-12-06"
+  ],
+  "weaubleau:all": [
+   "2026-12-06"
+  ],
+  "pacific:all": [
+   "2026-12-06"
+  ],
+  "northwest-cedar-hill:all": [
+   "2026-12-06"
+  ],
+  "northeast-vernon-county:all": [
+   "2026-12-06"
   ]
  }
 }
