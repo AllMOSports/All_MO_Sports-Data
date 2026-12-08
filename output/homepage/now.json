@@ -1,45 +1,285 @@
 {
- "generated": "2026-12-07T23:30:51",
- "day": "2026-12-07",
+ "generated": "2026-12-08T06:08:50",
+ "day": "2026-12-08",
  "right_now": {
   "module": "games_tonight"
  },
  "playoffs": null,
  "games_tonight": [
   {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-07",
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-08",
    "teams": [
     {
-     "name": "Marquette",
-     "slug": "marquette",
-     "class": 6,
-     "class_rank": 6,
+     "name": "McCluer North",
+     "slug": "mccluer-north",
+     "class": 5,
+     "class_rank": 1,
      "class_size": 64,
-     "state_rank": 14,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/marquette.png"
+     "state_rank": 2,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/mccluer-north.png"
     },
     {
-     "name": "Lutheran St. Charles",
-     "slug": "lutheran-st-charles",
-     "class": 5,
-     "class_rank": 5,
+     "name": "Chaminade College Prep",
+     "slug": "chaminade-college-prep",
+     "class": 6,
+     "class_rank": 3,
      "class_size": 64,
-     "state_rank": 18,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/lutheran-st-charles.png"
+     "state_rank": 4,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/chaminade-college-prep.png"
     }
    ],
    "favored": 0,
    "proj": [
-    55,
+    61,
+    60
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.992
+  },
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-08",
+   "teams": [
+    {
+     "name": "Principia",
+     "slug": "principia",
+     "class": 5,
+     "class_rank": 2,
+     "class_size": 64,
+     "state_rank": 8,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/principia.png"
+    },
+    {
+     "name": "Cardinal Ritter",
+     "slug": "cardinal-ritter",
+     "class": 4,
+     "class_rank": 4,
+     "class_size": 88,
+     "state_rank": 22,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/cardinal-ritter.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    60,
     53
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.9387
+   "score": 0.8941
   },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-08",
+   "teams": [
+    {
+     "name": "Hillcrest",
+     "slug": "hillcrest",
+     "class": 5,
+     "class_rank": 9,
+     "class_size": 64,
+     "state_rank": 35,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/hillcrest.png"
+    },
+    {
+     "name": "Glendale",
+     "slug": "glendale",
+     "class": 5,
+     "class_rank": 10,
+     "class_size": 64,
+     "state_rank": 37,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/glendale.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    68,
+    67
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.8876
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-08",
+   "teams": [
+    {
+     "name": "Lincoln College Prep",
+     "slug": "lincoln-college-prep",
+     "class": 5,
+     "class_rank": 13,
+     "class_size": 64,
+     "state_rank": 47,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/lincoln-college-prep.png"
+    },
+    {
+     "name": "Benton",
+     "slug": "benton",
+     "class": 5,
+     "class_rank": 16,
+     "class_size": 64,
+     "state_rank": 59,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/benton.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    54,
+    52
+   ],
+   "district_game": true,
+   "postseason": false,
+   "score": 0.8461
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-08",
+   "teams": [
+    {
+     "name": "Staley",
+     "slug": "staley",
+     "class": 6,
+     "class_rank": 18,
+     "class_size": 64,
+     "state_rank": 27,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/staley.png"
+    },
+    {
+     "name": "Park Hill South",
+     "slug": "park-hill-south",
+     "class": 6,
+     "class_rank": 32,
+     "class_size": 64,
+     "state_rank": 51,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/park-hill-south.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    59,
+    51
+   ],
+   "district_game": true,
+   "postseason": false,
+   "score": 0.8378
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-08",
+   "teams": [
+    {
+     "name": "Eureka",
+     "slug": "eureka",
+     "class": 6,
+     "class_rank": 20,
+     "class_size": 64,
+     "state_rank": 30,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/eureka.png"
+    },
+    {
+     "name": "Francis Howell",
+     "slug": "francis-howell",
+     "class": 6,
+     "class_rank": 33,
+     "class_size": 64,
+     "state_rank": 56,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/francis-howell.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    51,
+    45
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.8174
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-08",
+   "teams": [
+    {
+     "name": "Francis Howell Central",
+     "slug": "francis-howell-central",
+     "class": 6,
+     "class_rank": 23,
+     "class_size": 64,
+     "state_rank": 36,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/francis-howell-central.png"
+    },
+    {
+     "name": "Kirkwood",
+     "slug": "kirkwood",
+     "class": 6,
+     "class_rank": 35,
+     "class_size": 64,
+     "state_rank": 62,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/kirkwood.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    65,
+    59
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.8048
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-08",
+   "teams": [
+    {
+     "name": "Winnetonka",
+     "slug": "winnetonka",
+     "class": 5,
+     "class_rank": 17,
+     "class_size": 64,
+     "state_rank": 63,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/winnetonka.png"
+    },
+    {
+     "name": "Center",
+     "slug": "center",
+     "class": 4,
+     "class_rank": 10,
+     "class_size": 93,
+     "state_rank": 69,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/center.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    56,
+    55
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.7958
+  }
+ ],
+ "games_last_night": [
   {
    "sport": "girls_basketball",
    "sport_label": "Girls basketball",
@@ -72,7 +312,12 @@
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.8981
+   "score": 0.8981,
+   "final": [
+    46,
+    64
+   ],
+   "correct": false
   },
   {
    "sport": "girls_basketball",
@@ -106,7 +351,12 @@
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.8541
+   "score": 0.8541,
+   "final": [
+    40,
+    35
+   ],
+   "correct": true
   },
   {
    "sport": "girls_basketball",
@@ -140,41 +390,12 @@
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.7645
-  },
-  {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-07",
-   "teams": [
-    {
-     "name": "Jackson",
-     "slug": "jackson",
-     "class": 6,
-     "class_rank": 2,
-     "class_size": 64,
-     "state_rank": 2,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/jackson.png"
-    },
-    {
-     "name": "Kennett",
-     "slug": "kennett",
-     "class": 4,
-     "class_rank": 11,
-     "class_size": 88,
-     "state_rank": 67,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/kennett.png"
-    }
+   "score": 0.7645,
+   "final": [
+    55,
+    57
    ],
-   "favored": 0,
-   "proj": [
-    66,
-    31
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.7592
+   "correct": false
   },
   {
    "sport": "girls_basketball",
@@ -208,116 +429,12 @@
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.7506
-  },
-  {
-   "sport": "boys_basketball",
-   "sport_label": "Boys basketball",
-   "gender": "Boys",
-   "date": "2026-12-07",
-   "teams": [
-    {
-     "name": "Dexter",
-     "slug": "dexter",
-     "class": 4,
-     "class_rank": 9,
-     "class_size": 93,
-     "state_rank": 71,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/dexter.png"
-    },
-    {
-     "name": "Charleston",
-     "slug": "charleston",
-     "class": 3,
-     "class_rank": 5,
-     "class_size": 107,
-     "state_rank": 102,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/charleston.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    66,
-    61
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.6993
-  },
-  {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-07",
-   "teams": [
-    {
-     "name": "Francis Howell",
-     "slug": "francis-howell",
-     "class": 6,
-     "class_rank": 32,
-     "class_size": 64,
-     "state_rank": 85,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/francis-howell.png"
-    },
-    {
-     "name": "Ft. Zumwalt South",
-     "slug": "ft-zumwalt-south",
-     "class": 5,
-     "class_rank": 24,
-     "class_size": 64,
-     "state_rank": 99,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/ft-zumwalt-south.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    43,
-    41
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.6944
-  }
- ],
- "games_last_night": [
-  {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-06",
-   "teams": [
-    {
-     "name": "MICDS",
-     "slug": "micds",
-     "class": 5,
-     "class_rank": 6,
-     "class_size": 64,
-     "state_rank": 22,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/micds.png"
-    },
-    {
-     "name": "Alton",
-     "slug": "alton",
-     "class": 2,
-     "class_rank": 23,
-     "class_size": 102,
-     "state_rank": 164,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/alton.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    60,
-    34
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.5539,
+   "score": 0.7506,
    "final": [
-    56,
-    40
+    44,
+    50
    ],
-   "correct": true
+   "correct": false
   }
  ],
  "up_next": [],
@@ -331,7 +448,7 @@
   "boys_soccer": "November 22, 2026 at 08:19 AM",
   "girls_volleyball": "November 19, 2026 at 10:44 AM",
   "fall_softball": "November 19, 2026 at 09:32 AM",
-  "boys_basketball": "December 07, 2026 at 08:51 AM",
-  "girls_basketball": "December 07, 2026 at 08:34 PM"
+  "boys_basketball": "December 08, 2026 at 08:51 AM",
+  "girls_basketball": "December 08, 2026 at 09:11 AM"
  }
 }
