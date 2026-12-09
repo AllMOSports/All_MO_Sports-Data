@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:08:50",
+ "generated": "2026-12-08T23:30:43",
  "day": "2026-12-08",
  "right_now": {
   "module": "games_tonight"
@@ -68,11 +68,11 @@
    "favored": 0,
    "proj": [
     60,
-    53
+    52
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.8941
+   "score": 0.8928
   },
   {
    "sport": "boys_basketball",
@@ -449,6 +449,6 @@
   "girls_volleyball": "November 19, 2026 at 10:44 AM",
   "fall_softball": "November 19, 2026 at 09:32 AM",
   "boys_basketball": "December 08, 2026 at 08:51 AM",
-  "girls_basketball": "December 08, 2026 at 09:11 AM"
+  "girls_basketball": "December 08, 2026 at 01:56 PM"
  }
 }
