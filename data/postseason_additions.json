@@ -1,0 +1,6 @@
+{
+  "_readme": "Placements to add on top of output/state_tournament_history.json. Use for seasons that finished after that file was built (e.g. 2026 fall sports). season uses the history file's format: fall/winter '2026-2027', spring '2027'. place: 1 champion, 2 runner-up, 3 third, 4 fourth, 5 Final Four (no 3rd place game). Delete the example row once you add real ones.",
+  "placements": [
+    {"sport": "example_sport", "season": "2026-2027", "class": "Class 1", "team": "Example School", "place": 1}
+  ]
+}
