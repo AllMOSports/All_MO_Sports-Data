@@ -1,0 +1,448 @@
+{
+ "football": {
+  "ratings_updated": "December 07, 2026 at 02:11 PM",
+  "games": []
+ },
+ "boys_soccer": {
+  "ratings_updated": "November 22, 2026 at 08:19 AM",
+  "games": []
+ },
+ "girls_volleyball": {
+  "ratings_updated": "November 19, 2026 at 10:44 AM",
+  "games": []
+ },
+ "fall_softball": {
+  "ratings_updated": "November 19, 2026 at 09:32 AM",
+  "games": []
+ },
+ "boys_basketball": {
+  "ratings_updated": "December 09, 2026 at 08:50 AM",
+  "games": [
+   {
+    "date": "2026-12-09",
+    "team1": "McKinley Classical Leadership",
+    "team2": "Bayless",
+    "pick": "Bayless",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Van Buren",
+    "team2": "Bismarck",
+    "pick": "Van Buren",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Metro",
+    "team2": "Brentwood",
+    "pick": "Brentwood",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Neelyville",
+    "team2": "Campbell",
+    "pick": "Neelyville",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Academie Lafayette",
+    "team2": "Crossroads Prep Charter",
+    "pick": "Academie Lafayette",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Lutheran (Kansas City)",
+    "team2": "Drexel",
+    "pick": "Drexel",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Gateway Science Charter",
+    "team2": "Duchesne",
+    "pick": "Duchesne",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "St. Mary's South Side",
+    "team2": "Farmington",
+    "pick": "St. Mary's South Side",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Ft. Zumwalt East",
+    "team2": "Ft. Zumwalt West",
+    "pick": "Ft. Zumwalt West",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Lift for Life Academy Charter",
+    "team2": "Helias Catholic",
+    "pick": "Helias Catholic",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Pilot Grove",
+    "team2": "Jamestown",
+    "pick": "Pilot Grove",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Windsor",
+    "team2": "Kingsville",
+    "pick": "Windsor",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Parkway West",
+    "team2": "Lafayette (Wildwood)",
+    "pick": "Lafayette (Wildwood)",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Rockwood Summit",
+    "team2": "Liberty (Wentzville)",
+    "pick": "Liberty (Wentzville)",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Highland",
+    "team2": "Monroe City",
+    "pick": "Monroe City",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Smithton",
+    "team2": "New Bloomfield",
+    "pick": "New Bloomfield",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Fayette",
+    "team2": "New Franklin",
+    "pick": "New Franklin",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Prairie Home",
+    "team2": "Northwest (Hughesville)",
+    "pick": "Northwest (Hughesville)",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Central (Kansas City)",
+    "team2": "Southeast",
+    "pick": "Central (Kansas City)",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "St. Francis Borgia",
+    "team2": "St. Charles West",
+    "pick": "St. Francis Borgia",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Kingston",
+    "team2": "St. Clair",
+    "pick": "St. Clair",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Sacred Heart",
+    "team2": "Sturgeon",
+    "pick": "Sturgeon",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Warrenton",
+    "team2": "Washington",
+    "pick": "Washington",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Riverview Gardens",
+    "team2": "Whitfield",
+    "pick": "Whitfield",
+    "ranked": false
+   }
+  ]
+ },
+ "girls_basketball": {
+  "ratings_updated": "December 09, 2026 at 09:10 AM",
+  "games": [
+   {
+    "date": "2026-12-09",
+    "team1": "Union",
+    "team2": "Battle",
+    "pick": "Battle",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Believe Acad Charter",
+    "team2": "Bishop DuBourg",
+    "pick": "Bishop DuBourg",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Smith-Cotton",
+    "team2": "Bolivar",
+    "pick": "Smith-Cotton",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Kirksville",
+    "team2": "Boonville",
+    "pick": "Boonville",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Veritas Christian Academy",
+    "team2": "Bowling Green",
+    "pick": "Veritas Christian Academy",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Richmond",
+    "team2": "Cameron",
+    "pick": "Richmond",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Branson",
+    "team2": "Central (Springfield)",
+    "pick": "Branson",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Liberty North",
+    "team2": "Central (St. Joseph)",
+    "pick": "Liberty North",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Knob Noster",
+    "team2": "Chillicothe",
+    "pick": "Chillicothe",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Westminster Christian Academy",
+    "team2": "Collegiate School of Med-Bio Science with Central Visual and Performing Arts",
+    "pick": "Westminster Christian Academy",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Orrick",
+    "team2": "Concordia",
+    "pick": "Concordia",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Wellington-Napoleon",
+    "team2": "Crest Ridge",
+    "pick": "Crest Ridge",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Fredericktown",
+    "team2": "DeSoto",
+    "pick": "Fredericktown",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Lakeland",
+    "team2": "Drexel with Miami (Amoret)",
+    "pick": "Lakeland",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "East (Kansas City)",
+    "team2": "Ewing Marion Kauffman",
+    "pick": "East (Kansas City)",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Ft. Zumwalt East",
+    "team2": "Ft. Zumwalt West",
+    "pick": "Ft. Zumwalt West",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Bayless",
+    "team2": "Gateway with Soldan International Studies",
+    "pick": "Bayless",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "St. Clair",
+    "team2": "Grandview (Hillsboro)",
+    "pick": "St. Clair",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Normandy Collaborative",
+    "team2": "Herculaneum",
+    "pick": "Herculaneum",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Midway",
+    "team2": "Kingsville",
+    "pick": "Midway",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Parkway West",
+    "team2": "Lafayette (Wildwood)",
+    "pick": "Lafayette (Wildwood)",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Odessa",
+    "team2": "Lafayette County",
+    "pick": "Odessa",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Penney",
+    "team2": "Lawson",
+    "pick": "Lawson",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Santa Fe",
+    "team2": "Lone Jack",
+    "pick": "Lone Jack",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Fayette",
+    "team2": "New Franklin",
+    "pick": "Fayette",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Dixon",
+    "team2": "Newburg",
+    "pick": "Dixon",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Plattsburg",
+    "team2": "North Platte",
+    "pick": "North Platte",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Confluence Prep Academy Charter with Grand Center Arts Charter",
+    "team2": "Notre Dame (St. Louis) with Miriam",
+    "pick": "Notre Dame (St. Louis) with Miriam",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Higbee",
+    "team2": "Oak Grove",
+    "pick": "Oak Grove",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Paris",
+    "team2": "Palmyra",
+    "pick": "Palmyra",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Rockwood Summit",
+    "team2": "Parkway South",
+    "pick": "Parkway South",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "St. Paul Lutheran (Concordia)",
+    "team2": "Sweet Springs",
+    "pick": "St. Paul Lutheran (Concordia)",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Marceline",
+    "team2": "Tipton",
+    "pick": "Tipton",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Cardinal Ritter",
+    "team2": "Webster Groves",
+    "pick": "Cardinal Ritter",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Festus",
+    "team2": "Windsor (Imperial)",
+    "pick": "Festus",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-09",
+    "team1": "Valley Park",
+    "team2": "Wright City",
+    "pick": "Wright City",
+    "ranked": false
+   }
+  ]
+ }
+}
