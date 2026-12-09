@@ -1,0 +1,515 @@
+{
+ "unmatched": [
+  {
+   "sport": "football",
+   "season": "2010-2011",
+   "class": "Class 5",
+   "issues": [
+    "Kirkwood's quarterfinal could not be confirmed",
+    "Webster Groves's quarterfinal could not be confirmed"
+   ]
+  },
+  {
+   "sport": "football",
+   "season": "2014-2015",
+   "class": "Class 6",
+   "issues": [
+    "no semifinal found for Francis Howell",
+    "no semifinal found for Kirkwood",
+    "no semifinal win found for Christian Brothers College",
+    "no semifinal win found for Rockhurst"
+   ]
+  },
+  {
+   "sport": "football",
+   "season": "2018-2019",
+   "class": "Class 4",
+   "issues": [
+    "no semifinal win found for MICDS"
+   ]
+  },
+  {
+   "sport": "football",
+   "season": "2025-2026",
+   "class": "Class 2",
+   "issues": [
+    "no semifinal win found for St. Pius X (Festus)"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2012-2013",
+   "class": "Class 1",
+   "issues": [
+    "no semifinal found for Osceola",
+    "no semifinal found for Santa Fe",
+    "no semifinal win found for Bernie",
+    "no semifinal win found for Winona"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2012-2013",
+   "class": "Class 2",
+   "issues": [
+    "no semifinal found for Bishop LeBlond",
+    "no semifinal found for Mountain Grove",
+    "no semifinal win found for Fatima",
+    "no semifinal win found for St. Pius X (Festus)"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2012-2013",
+   "class": "Class 3",
+   "issues": [
+    "no semifinal found for Perryville",
+    "no semifinal found for St. Pius X (Kansas City)",
+    "no semifinal win found for Pleasant Hill",
+    "no semifinal win found for Westminster Christian Academy"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2012-2013",
+   "class": "Class 4",
+   "issues": [
+    "no semifinal found for Francis Howell",
+    "no semifinal found for Ozark",
+    "no semifinal win found for Lafayette (Wildwood)",
+    "no semifinal win found for Lee's Summit West"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2013-2014",
+   "class": "Class 1",
+   "issues": [
+    "no semifinal found for Osceola",
+    "no semifinal found for Santa Fe",
+    "no semifinal win found for Leopold",
+    "no semifinal win found for Winona"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2013-2014",
+   "class": "Class 2",
+   "issues": [
+    "no semifinal found for Fair Grove",
+    "no semifinal found for Summit Christian Academy",
+    "no semifinal win found for Hermann",
+    "no semifinal win found for St. Pius X (Festus)"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2013-2014",
+   "class": "Class 3",
+   "issues": [
+    "no semifinal found for Lutheran South",
+    "no semifinal found for St. Pius X (Kansas City)",
+    "no semifinal win found for Carl Junction",
+    "no semifinal win found for St. Francis Borgia"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2013-2014",
+   "class": "Class 4",
+   "issues": [
+    "no semifinal found for Marquette",
+    "no semifinal found for Ozark",
+    "no semifinal win found for Lafayette (Wildwood)",
+    "no semifinal win found for Park Hill South"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2014-2015",
+   "class": "Class 1",
+   "issues": [
+    "no semifinal found for New Haven",
+    "no semifinal found for Santa Fe",
+    "no semifinal win found for St. Vincent",
+    "no semifinal win found for Winona"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2014-2015",
+   "class": "Class 2",
+   "issues": [
+    "no semifinal found for Bloomfield",
+    "no semifinal found for St. Paul Lutheran (Concordia)",
+    "no semifinal win found for Fatima",
+    "no semifinal win found for Liberty (Mountain View)"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2014-2015",
+   "class": "Class 3",
+   "issues": [
+    "no semifinal found for St. Pius X (Festus)",
+    "no semifinal found for St. Pius X (Kansas City)",
+    "no semifinal win found for Helias Catholic",
+    "no semifinal win found for Villa Duchesne"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2014-2015",
+   "class": "Class 4",
+   "issues": [
+    "no semifinal found for Liberty",
+    "no semifinal found for Ozark",
+    "no semifinal win found for Lafayette (Wildwood)",
+    "no semifinal win found for St. Joseph's Academy"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2015-2016",
+   "class": "Class 1",
+   "issues": [
+    "no semifinal found for Bernie",
+    "no semifinal found for Winona",
+    "no semifinal win found for New Haven",
+    "no semifinal win found for Santa Fe"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2015-2016",
+   "class": "Class 2",
+   "issues": [
+    "no semifinal found for Arcadia Valley",
+    "no semifinal found for Bishop LeBlond",
+    "no semifinal win found for Lutheran St. Charles",
+    "no semifinal win found for Strafford"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2015-2016",
+   "class": "Class 3",
+   "issues": [
+    "no semifinal found for Pleasant Hill",
+    "no semifinal found for St. Pius X (Kansas City)",
+    "no semifinal win found for St. Pius X (Festus)",
+    "no semifinal win found for Villa Duchesne"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2015-2016",
+   "class": "Class 4",
+   "issues": [
+    "no semifinal found for Ozark",
+    "no semifinal found for St. Joseph's Academy",
+    "no semifinal win found for Lafayette (Wildwood)",
+    "no semifinal win found for St. Teresa's Academy"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2016-2017",
+   "class": "Class 1",
+   "issues": [
+    "no semifinal found for Eminence",
+    "no semifinal found for New Haven",
+    "no semifinal win found for Northland Christian",
+    "no semifinal win found for Valle Catholic"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2016-2017",
+   "class": "Class 2",
+   "issues": [
+    "no semifinal found for Liberty (Mountain View)",
+    "no semifinal found for St. Paul Lutheran (Concordia)",
+    "no semifinal win found for Hermann",
+    "no semifinal win found for St. Pius X (Festus)"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2016-2017",
+   "class": "Class 3",
+   "issues": [
+    "no semifinal found for Logan-Rogersville",
+    "no semifinal found for St. Francis Borgia",
+    "no semifinal win found for Lutheran South",
+    "no semifinal win found for Pleasant Hill"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2016-2017",
+   "class": "Class 4",
+   "issues": [
+    "no semifinal found for Ozark",
+    "no semifinal found for St. Teresa's Academy",
+    "no semifinal win found for Francis Howell",
+    "no semifinal win found for Lafayette (Wildwood)"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2017-2018",
+   "class": "Class 1",
+   "issues": [
+    "no semifinal found for Valle Catholic",
+    "no semifinal found for Winona",
+    "no semifinal win found for New Haven",
+    "no semifinal win found for Northland Christian"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2017-2018",
+   "class": "Class 2",
+   "issues": [
+    "no semifinal found for Hermann",
+    "no semifinal found for St. Michael the Archangel",
+    "no semifinal win found for St. Pius X (Festus)",
+    "no semifinal win found for Strafford"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2017-2018",
+   "class": "Class 3",
+   "issues": [
+    "no semifinal found for Incarnate Word Academy",
+    "no semifinal found for Pleasant Hill",
+    "no semifinal win found for Helias Catholic",
+    "no semifinal win found for Lutheran South"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2017-2018",
+   "class": "Class 4",
+   "issues": [
+    "St. Dominic's quarterfinal could not be confirmed",
+    "no semifinal found for St. Teresa's Academy",
+    "no semifinal win found for Ozark"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2018-2019",
+   "class": "Class 1",
+   "issues": [
+    "no semifinal found for Billings",
+    "no semifinal found for West Platte",
+    "no semifinal win found for Advance",
+    "no semifinal win found for Calvary Lutheran"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2018-2019",
+   "class": "Class 2",
+   "issues": [
+    "no semifinal found for Liberty (Mountain View)",
+    "no semifinal found for St. Michael the Archangel",
+    "no semifinal win found for Arcadia Valley",
+    "no semifinal win found for Hermann"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2018-2019",
+   "class": "Class 3",
+   "issues": [
+    "no semifinal found for St. Francis Borgia",
+    "no semifinal win found for Lutheran South"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2018-2019",
+   "class": "Class 4",
+   "issues": [
+    "no semifinal found for St. Teresa's Academy",
+    "no semifinal found for Willard",
+    "no semifinal win found for Eureka",
+    "no semifinal win found for Lafayette (Wildwood)"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2019-2020",
+   "class": "Class 1",
+   "issues": [
+    "no 3rd place game found (3rd place team's win over the 4th place team)",
+    "no semifinal found for Billings",
+    "no semifinal found for Calvary Lutheran",
+    "no semifinal win found for Advance",
+    "no semifinal win found for Santa Fe"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2019-2020",
+   "class": "Class 2",
+   "issues": [
+    "no semifinal found for Licking",
+    "no semifinal found for St. Paul Lutheran (Concordia)",
+    "no semifinal win found for Hermann",
+    "no semifinal win found for St. Pius X (Festus)"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2019-2020",
+   "class": "Class 3",
+   "issues": [
+    "no semifinal found for St. Michael the Archangel",
+    "no semifinal found for Windsor (Imperial)",
+    "no semifinal win found for Logan-Rogersville",
+    "no semifinal win found for St. Francis Borgia"
+   ]
+  },
+  {
+   "sport": "girls_volleyball",
+   "season": "2019-2020",
+   "class": "Class 4",
+   "issues": [
+    "no semifinal found for Francis Howell Central",
+    "no semifinal found for Liberty",
+    "no semifinal win found for Lafayette (Wildwood)",
+    "no semifinal win found for Nixa",
+    "no title game found (champion's win over the runner-up)"
+   ]
+  },
+  {
+   "sport": "fall_softball",
+   "season": "2025-2026",
+   "class": "Class 1",
+   "issues": [
+    "no 3rd place game found (3rd place team's win over the 4th place team)",
+    "no semifinal found for Paris",
+    "no semifinal found for Stanberry",
+    "no semifinal win found for Gallatin",
+    "no semifinal win found for St. Elizabeth"
+   ]
+  },
+  {
+   "sport": "fall_softball",
+   "season": "2025-2026",
+   "class": "Class 2",
+   "issues": [
+    "no 3rd place game found (3rd place team's win over the 4th place team)",
+    "no semifinal found for Chaffee",
+    "no semifinal found for Linn",
+    "no semifinal win found for Highland",
+    "no semifinal win found for Mid-Buchanan",
+    "no title game found (champion's win over the runner-up)"
+   ]
+  },
+  {
+   "sport": "fall_softball",
+   "season": "2025-2026",
+   "class": "Class 3",
+   "issues": [
+    "no 3rd place game found (3rd place team's win over the 4th place team)",
+    "no semifinal found for Blair Oaks",
+    "no semifinal found for Sullivan",
+    "no semifinal win found for Centralia",
+    "no semifinal win found for Oak Grove",
+    "no title game found (champion's win over the runner-up)"
+   ]
+  },
+  {
+   "sport": "fall_softball",
+   "season": "2025-2026",
+   "class": "Class 4",
+   "issues": [
+    "no semifinal found for Cor Jesu Academy",
+    "no semifinal found for Westminster Christian Academy",
+    "no semifinal win found for Belton",
+    "no semifinal win found for Father Tolton Regional Catholic",
+    "no title game found (champion's win over the runner-up)"
+   ]
+  },
+  {
+   "sport": "fall_softball",
+   "season": "2025-2026",
+   "class": "Class 5",
+   "issues": [
+    "no 3rd place game found (3rd place team's win over the 4th place team)",
+    "no semifinal found for Liberty North",
+    "no semifinal win found for Raymore-Peculiar"
+   ]
+  },
+  {
+   "sport": "boys_basketball",
+   "season": "2019-2020",
+   "class": "Class 4",
+   "issues": [
+    "no semifinal found for Helias Catholic",
+    "no semifinal found for Notre Dame (Cape Girardeau)",
+    "no semifinal found for Raytown South",
+    "no semifinal found for Vashon"
+   ]
+  },
+  {
+   "sport": "boys_basketball",
+   "season": "2019-2020",
+   "class": "Class 5",
+   "issues": [
+    "no semifinal found for Chaminade College Prep",
+    "no semifinal found for Christian Brothers College",
+    "no semifinal found for Kickapoo",
+    "no semifinal found for Staley"
+   ]
+  },
+  {
+   "sport": "boys_basketball",
+   "season": "2020-2021",
+   "class": "Class 4",
+   "issues": [
+    "no 3rd place game found (3rd place team's win over the 4th place team)",
+    "no semifinal found for Barstow",
+    "no semifinal win found for Westminster Christian Academy"
+   ]
+  },
+  {
+   "sport": "girls_basketball",
+   "season": "2019-2020",
+   "class": "Class 4",
+   "issues": [
+    "no semifinal found for Carl Junction",
+    "no semifinal found for Incarnate Word Academy",
+    "no semifinal found for Lincoln College Prep",
+    "no semifinal found for Notre Dame (Cape Girardeau)"
+   ]
+  },
+  {
+   "sport": "girls_basketball",
+   "season": "2019-2020",
+   "class": "Class 5",
+   "issues": [
+    "no semifinal found for Blue Springs",
+    "no semifinal found for Hazelwood Central",
+    "no semifinal found for Kirkwood",
+    "no semifinal found for Rock Bridge"
+   ]
+  }
+ ],
+ "missing_schedules": [],
+ "additions_skipped": [
+  {
+   "sport": "example_sport",
+   "season": "2026-2027",
+   "class": "Class 1",
+   "team": "Example School",
+   "place": 1
+  }
+ ]
+}
