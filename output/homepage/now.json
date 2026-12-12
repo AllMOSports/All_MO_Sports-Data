@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T06:08:39",
+ "generated": "2026-12-11T23:30:56",
  "day": "2026-12-11",
  "right_now": {
   "module": "games_tonight"
@@ -52,7 +52,7 @@
      "class": 6,
      "class_rank": 7,
      "class_size": 64,
-     "state_rank": 17,
+     "state_rank": 16,
      "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/troy-buchanan.png"
     },
     {
@@ -61,7 +61,7 @@
      "class": 6,
      "class_rank": 11,
      "class_size": 64,
-     "state_rank": 26,
+     "state_rank": 25,
      "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/marquette.png"
     }
    ],
@@ -72,7 +72,7 @@
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.9158
+   "score": 0.9174
   },
   {
    "sport": "boys_basketball",
@@ -527,6 +527,6 @@
   "girls_volleyball": "November 19, 2026 at 10:44 AM",
   "fall_softball": "November 19, 2026 at 09:32 AM",
   "boys_basketball": "December 11, 2026 at 08:50 AM",
-  "girls_basketball": "December 11, 2026 at 09:10 AM"
+  "girls_basketball": "December 11, 2026 at 10:47 PM"
  }
 }
