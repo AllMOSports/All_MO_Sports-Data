@@ -24,6 +24,12 @@
     "kind": "wrapup",
     "sport": "football",
     "headline": "St. Vincent football wraps up at 9-3"
+   },
+   {
+    "week_end": "2026-12-13",
+    "kind": "history",
+    "sport": "boys_basketball",
+    "headline": "This week in 2022: St. Vincent boys basketball beat Jefferson (Festus) 70\u201346"
    }
   ],
   "st-vincent:football": [
@@ -111,6 +117,12 @@
     "kind": "preseason",
     "sport": "boys_basketball",
     "headline": "St. James boys basketball opens after a #23 finish in Class 4"
+   },
+   {
+    "week_end": "2026-12-13",
+    "kind": "rank_move",
+    "sport": "girls_basketball",
+    "headline": "St. James girls basketball climbs 17 spots to #19 in Class 4"
    }
   ],
   "adrian:all|blair-oaks:all|crest-ridge:all|el-dorado-springs:all|sherwood:all|st-james:all|summit-christian-academy:all|versailles:all|warsaw:all|windsor:all": [
@@ -137,6 +149,12 @@
     "kind": "upset",
     "sport": "boys_basketball",
     "headline": "Summit Christian Academy boys basketball upsets #3 Logan-Rogersville"
+   },
+   {
+    "week_end": "2026-12-13",
+    "kind": "rank_move",
+    "sport": "girls_basketball",
+    "headline": "St. James girls basketball climbs 17 spots to #19 in Class 4"
    }
   ],
   "knob-noster:all": [
@@ -145,6 +163,12 @@
     "kind": "history",
     "sport": "boys_basketball",
     "headline": "This week in 2023: Knob Noster boys basketball beat Cole Camp 49\u201330"
+   },
+   {
+    "week_end": "2026-12-13",
+    "kind": "rank_move",
+    "sport": "boys_basketball",
+    "headline": "Knob Noster boys basketball climbs 6 spots to #71 in Class 4"
    }
   ],
   "grain-valley:all": [
@@ -173,6 +197,12 @@
     "kind": "most_wins",
     "sport": "football",
     "headline": "Jackson football has its most wins in our records (14, back to 2010)"
+   },
+   {
+    "week_end": "2026-12-13",
+    "kind": "unbeaten",
+    "sport": "girls_basketball",
+    "headline": "Jackson girls basketball is still unbeaten at 5-0"
    }
   ],
   "hannibal:all": [
@@ -187,6 +217,12 @@
     "kind": "history",
     "sport": "boys_basketball",
     "headline": "This week in 2025: Hannibal boys basketball beat Bowling Green 58\u201333"
+   },
+   {
+    "week_end": "2026-12-13",
+    "kind": "unbeaten",
+    "sport": "boys_basketball",
+    "headline": "Hannibal boys basketball is still unbeaten at 5-0"
    }
   ],
   "st-dominic:all": [
@@ -195,6 +231,12 @@
     "kind": "best_win",
     "sport": "boys_basketball",
     "headline": "St. Dominic boys basketball beats #7 Battle for its best win of the season"
+   },
+   {
+    "week_end": "2026-12-13",
+    "kind": "top5",
+    "sport": "boys_basketball",
+    "headline": "St. Dominic boys basketball is ranked #4 in Class 5"
    }
   ],
   "weaubleau:all": [
@@ -211,6 +253,12 @@
     "kind": "wrapup",
     "sport": "boys_soccer",
     "headline": "Pacific boys soccer wraps up at 11-10"
+   },
+   {
+    "week_end": "2026-12-13",
+    "kind": "rank_move",
+    "sport": "girls_basketball",
+    "headline": "Pacific girls basketball climbs 13 spots to #38 in Class 5"
    }
   ],
   "northwest-cedar-hill:all": [
@@ -219,6 +267,12 @@
     "kind": "most_wins",
     "sport": "football",
     "headline": "Northwest (Cedar Hill) football has its most wins in our records (8, back to 2010)"
+   },
+   {
+    "week_end": "2026-12-13",
+    "kind": "wrapup",
+    "sport": "football",
+    "headline": "Northwest (Cedar Hill) football wraps up at 8-2"
    }
   ],
   "northeast-vernon-county:all": [
@@ -228,6 +282,150 @@
     "sport": "boys_basketball",
     "headline": "This week in 2019: Northeast Vernon County boys basketball beat Montrose 46\u201345"
    }
+  ],
+  "weaubleau:all|wheatland:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "rank_move",
+    "sport": "girls_basketball",
+    "headline": "Weaubleau girls basketball climbs 21 spots to #37 in Class 1"
+   }
+  ],
+  "rock-port:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "rank_move",
+    "sport": "boys_basketball",
+    "headline": "Rock Port boys basketball climbs 15 spots to #12 in Class 2"
+   }
+  ],
+  "charleston:all|cooter:all|naylor:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "rank_move",
+    "sport": "girls_basketball",
+    "headline": "Charleston girls basketball climbs 4 spots to #61 in Class 2"
+   }
+  ],
+  "harrisburg:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "history",
+    "sport": "boys_basketball",
+    "headline": "This week in 2022: Harrisburg boys basketball beat Elsberry 71\u201356"
+   }
+  ],
+  "lamar:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "rank_move",
+    "sport": "girls_basketball",
+    "headline": "Lamar girls basketball climbs 13 spots to #23 in Class 3"
+   }
+  ],
+  "carl-junction:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "wrapup",
+    "sport": "football",
+    "headline": "Carl Junction football wraps up at 6-5"
+   }
+  ],
+  "marceline:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "rank_move",
+    "sport": "boys_basketball",
+    "headline": "Marceline boys basketball climbs 6 spots to #62 in Class 2"
+   }
+  ],
+  "leeton:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "rank_move",
+    "sport": "boys_basketball",
+    "headline": "Leeton boys basketball climbs 8 spots to #48 in Class 1"
+   }
+  ],
+  "osage:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "beat_projection",
+    "sport": "girls_basketball",
+    "headline": "Osage girls basketball beats its projection by 14 in a 58\u201317 win over Waynesville"
+   }
+  ],
+  "van-buren:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "rank_move",
+    "sport": "girls_basketball",
+    "headline": "Van Buren girls basketball climbs 6 spots to #43 in Class 2"
+   }
+  ],
+  "leeton:all|warsaw:all|windsor:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "rank_move",
+    "sport": "boys_basketball",
+    "headline": "Windsor boys basketball climbs 18 spots to #58 in Class 3"
+   }
+  ],
+  "owensville:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "rank_move",
+    "sport": "boys_basketball",
+    "headline": "Owensville boys basketball climbs 40 spots to #31 in Class 4"
+   }
+  ],
+  "clopton:all|hannibal:all|kearney:all|monroe-city:all|palmyra:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "most_wins",
+    "sport": "football",
+    "headline": "Kearney football has its most wins in our records (14, back to 2010)"
+   }
+  ],
+  "westran:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "unbeaten",
+    "sport": "boys_basketball",
+    "headline": "Westran boys basketball is still unbeaten at 6-0"
+   }
+  ],
+  "sparta:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "rank_move",
+    "sport": "boys_basketball",
+    "headline": "Sparta boys basketball climbs 14 spots to #8 in Class 3"
+   }
+  ],
+  "skyline:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "top5",
+    "sport": "girls_basketball",
+    "headline": "Skyline girls basketball is ranked #1 in Class 3"
+   }
+  ],
+  "jefferson-festus:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "beat_projection",
+    "sport": "boys_basketball",
+    "headline": "Jefferson (Festus) boys basketball beats its projection by 14 in a 72\u201361 win over Festus"
+   }
+  ],
+  "hayti:all": [
+   {
+    "week_end": "2026-12-13",
+    "kind": "wrapup",
+    "sport": "football",
+    "headline": "Hayti football wraps up at 6-5"
+   }
   ]
  },
  "last_sent": {
@@ -235,7 +433,8 @@
    "2026-11-15",
    "2026-11-22",
    "2026-11-29",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-13"
   ],
   "st-vincent:football": [
    "2026-11-15"
@@ -266,44 +465,108 @@
   "st-james:all": [
    "2026-11-15",
    "2026-11-29",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-13"
   ],
   "adrian:all|blair-oaks:all|crest-ridge:all|el-dorado-springs:all|sherwood:all|st-james:all|summit-christian-academy:all|versailles:all|warsaw:all|windsor:all": [
    "2026-11-15",
    "2026-11-22",
    "2026-11-29",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-13"
   ],
   "knob-noster:all": [
    "2026-11-29",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-13"
   ],
   "grain-valley:all": [
    "2026-11-29",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-13"
   ],
   "jackson:all": [
    "2026-11-29",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-13"
   ],
   "hannibal:all": [
    "2026-11-29",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-13"
   ],
   "st-dominic:all": [
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-13"
   ],
   "weaubleau:all": [
    "2026-12-06"
   ],
   "pacific:all": [
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-13"
   ],
   "northwest-cedar-hill:all": [
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-13"
   ],
   "northeast-vernon-county:all": [
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-13"
+  ],
+  "weaubleau:all|wheatland:all": [
+   "2026-12-13"
+  ],
+  "rock-port:all": [
+   "2026-12-13"
+  ],
+  "charleston:all|cooter:all|naylor:all": [
+   "2026-12-13"
+  ],
+  "harrisburg:all": [
+   "2026-12-13"
+  ],
+  "lamar:all": [
+   "2026-12-13"
+  ],
+  "carl-junction:all": [
+   "2026-12-13"
+  ],
+  "marceline:all": [
+   "2026-12-13"
+  ],
+  "leeton:all": [
+   "2026-12-13"
+  ],
+  "osage:all": [
+   "2026-12-13"
+  ],
+  "van-buren:all": [
+   "2026-12-13"
+  ],
+  "leeton:all|warsaw:all|windsor:all": [
+   "2026-12-13"
+  ],
+  "owensville:all": [
+   "2026-12-13"
+  ],
+  "clopton:all|hannibal:all|kearney:all|monroe-city:all|palmyra:all": [
+   "2026-12-13"
+  ],
+  "westran:all": [
+   "2026-12-13"
+  ],
+  "sparta:all": [
+   "2026-12-13"
+  ],
+  "skyline:all": [
+   "2026-12-13"
+  ],
+  "jefferson-festus:all": [
+   "2026-12-13"
+  ],
+  "hayti:all": [
+   "2026-12-13"
   ]
  }
 }
