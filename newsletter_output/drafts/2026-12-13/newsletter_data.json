@@ -1,0 +1,1763 @@
+{
+ "generated": "2026-12-14 12:00",
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-13",
+ "sports": [
+  {
+   "sport": "football",
+   "label": "Football",
+   "unit": "points",
+   "rankings_page": "https://allmosports.com/football-rankings/",
+   "ratings_updated": "December 07, 2026 at 02:11 PM",
+   "previous_snapshot": "2026-12-07",
+   "games_this_week": 0,
+   "top": [
+    {
+     "rank": 1,
+     "school": "Jackson",
+     "class": 6,
+     "record": "13-0",
+     "ovr": 71.98,
+     "off": 39.2,
+     "def": 32.79,
+     "move": 2
+    },
+    {
+     "rank": 2,
+     "school": "Blue Springs",
+     "class": 6,
+     "record": "10-3",
+     "ovr": 70.27,
+     "off": 36.07,
+     "def": 34.19,
+     "move": 0
+    },
+    {
+     "rank": 3,
+     "school": "Kearney",
+     "class": 4,
+     "record": "13-0",
+     "ovr": 68.5,
+     "off": 31.64,
+     "def": 36.86,
+     "move": -2
+    },
+    {
+     "rank": 4,
+     "school": "North Kansas City",
+     "class": 6,
+     "record": "7-3",
+     "ovr": 66.94,
+     "off": 36.57,
+     "def": 30.37,
+     "move": 1
+    },
+    {
+     "rank": 5,
+     "school": "Rockhurst",
+     "class": 6,
+     "record": "9-4",
+     "ovr": 66.73,
+     "off": 26.83,
+     "def": 39.89,
+     "move": -1
+    }
+   ],
+   "results": [],
+   "number_one": {
+    "school": "Jackson",
+    "games": []
+   },
+   "upsets": [],
+   "unbeaten": [
+    {
+     "school": "Jackson",
+     "record": "13-0",
+     "rank": 1,
+     "class": 6
+    },
+    {
+     "school": "Kearney",
+     "record": "13-0",
+     "rank": 3,
+     "class": 4
+    },
+    {
+     "school": "Helias Catholic",
+     "record": "13-0",
+     "rank": 17,
+     "class": 5
+    },
+    {
+     "school": "Lamar",
+     "record": "13-0",
+     "rank": 19,
+     "class": 2
+    },
+    {
+     "school": "Centralia",
+     "record": "13-0",
+     "rank": 52,
+     "class": 2
+    },
+    {
+     "school": "Salisbury",
+     "record": "13-0",
+     "rank": 123,
+     "class": 1
+    }
+   ],
+   "watch": [],
+   "featured": [],
+   "class_leaders": [
+    {
+     "class": 1,
+     "school": "Tipton with Bunceton",
+     "record": "12-1",
+     "rank": 60
+    },
+    {
+     "class": 2,
+     "school": "Lamar",
+     "record": "13-0",
+     "rank": 19
+    },
+    {
+     "class": 3,
+     "school": "St. Pius X (Kansas City)",
+     "record": "11-2",
+     "rank": 13
+    },
+    {
+     "class": 4,
+     "school": "Kearney",
+     "record": "13-0",
+     "rank": 3
+    },
+    {
+     "class": 5,
+     "school": "Cardinal Ritter",
+     "record": "9-5",
+     "rank": 12
+    },
+    {
+     "class": 6,
+     "school": "Jackson",
+     "record": "13-0",
+     "rank": 1
+    }
+   ],
+   "movers": {
+    "up": [
+     {
+      "school": "Lift for Life Academy Charter",
+      "from": 45,
+      "to": 38,
+      "move": 7,
+      "games": []
+     },
+     {
+      "school": "Cardinal Ritter",
+      "from": 16,
+      "to": 12,
+      "move": 4,
+      "games": []
+     }
+    ],
+    "down": [
+     {
+      "school": "Helias Catholic",
+      "from": 14,
+      "to": 17,
+      "move": -3,
+      "games": []
+     },
+     {
+      "school": "Webb City",
+      "from": 33,
+      "to": 36,
+      "move": -3,
+      "games": []
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "kind": "offense",
+     "text": "Top-rated offense: Jackson (OFF 39.2)"
+    },
+    {
+     "kind": "defense",
+     "text": "Top-rated defense: Rockhurst (DEF 39.89)"
+    }
+   ],
+   "picks": {
+    "last_week": [
+     0,
+     0
+    ],
+    "season": [
+     242,
+     303
+    ],
+    "ranked_last_week": [
+     0,
+     0
+    ],
+    "season_since": "2026-10-08"
+   },
+   "history": {
+    "years_ago": 7,
+    "year": 2019,
+    "date": "2019-12-07",
+    "winner": "Carthage",
+    "loser": "Jackson",
+    "w_score": 27,
+    "l_score": 21,
+    "w_rank": 6,
+    "l_rank": 7,
+    "kind": "matchup"
+   }
+  },
+  {
+   "sport": "boys_soccer",
+   "label": "Boys Soccer",
+   "unit": "goals",
+   "rankings_page": "https://allmosports.com/boys-soccer-rankings/",
+   "ratings_updated": "November 22, 2026 at 08:19 AM",
+   "previous_snapshot": "2026-12-07",
+   "games_this_week": 0,
+   "top": [
+    {
+     "rank": 1,
+     "school": "Rockhurst",
+     "class": 4,
+     "record": "20-1-1",
+     "ovr": 7.78,
+     "off": 4.24,
+     "def": 3.55,
+     "move": 0
+    },
+    {
+     "rank": 2,
+     "school": "SLUH",
+     "class": 4,
+     "record": "21-2-4",
+     "ovr": 7.15,
+     "off": 3.27,
+     "def": 3.88,
+     "move": 0
+    },
+    {
+     "rank": 3,
+     "school": "Liberty North",
+     "class": 4,
+     "record": "20-4",
+     "ovr": 6.43,
+     "off": 3.13,
+     "def": 3.31,
+     "move": 0
+    },
+    {
+     "rank": 4,
+     "school": "Blue Springs South",
+     "class": 4,
+     "record": "17-3",
+     "ovr": 5.99,
+     "off": 2.91,
+     "def": 3.08,
+     "move": 0
+    },
+    {
+     "rank": 5,
+     "school": "Francis Howell Central",
+     "class": 4,
+     "record": "21-3-1",
+     "ovr": 5.99,
+     "off": 2.78,
+     "def": 3.2,
+     "move": 0
+    }
+   ],
+   "results": [],
+   "number_one": {
+    "school": "Rockhurst",
+    "games": []
+   },
+   "upsets": [],
+   "unbeaten": [],
+   "watch": [],
+   "featured": [],
+   "class_leaders": [
+    {
+     "class": 1,
+     "school": "Pembroke Hill",
+     "record": "13-7-2",
+     "rank": 35
+    },
+    {
+     "class": 2,
+     "school": "Notre Dame (Cape Girardeau)",
+     "record": "22-3",
+     "rank": 15
+    },
+    {
+     "class": 3,
+     "school": "Chaminade College Prep",
+     "record": "25-3-3",
+     "rank": 6
+    },
+    {
+     "class": 4,
+     "school": "Rockhurst",
+     "record": "20-1-1",
+     "rank": 1
+    }
+   ],
+   "movers": {
+    "up": [],
+    "down": []
+   },
+   "numbers": [
+    {
+     "kind": "streak",
+     "text": "Longest active win streak: Father Tolton (17 straight)"
+    },
+    {
+     "kind": "offense",
+     "text": "Top-rated offense: Rockhurst (OFF 4.24)"
+    },
+    {
+     "kind": "defense",
+     "text": "Top-rated defense: SLUH (DEF 3.88)"
+    }
+   ],
+   "picks": {
+    "last_week": [
+     0,
+     0
+    ],
+    "season": [
+     727,
+     895
+    ],
+    "ranked_last_week": [
+     0,
+     0
+    ],
+    "season_since": "2026-10-08"
+   },
+   "history": null
+  },
+  {
+   "sport": "girls_volleyball",
+   "label": "Girls Volleyball",
+   "unit": "sets",
+   "rankings_page": "https://allmosports.com/girls-volleyball-rankings/",
+   "ratings_updated": "November 19, 2026 at 10:44 AM",
+   "previous_snapshot": "2026-12-07",
+   "games_this_week": 0,
+   "top": [
+    {
+     "rank": 1,
+     "school": "Lafayette (Wildwood)",
+     "class": 5,
+     "record": "35-5",
+     "ovr": 7.1,
+     "off": 3.56,
+     "def": 3.54,
+     "move": 0
+    },
+    {
+     "rank": 2,
+     "school": "Lee's Summit West",
+     "class": 5,
+     "record": "32-4",
+     "ovr": 6.65,
+     "off": 3.36,
+     "def": 3.29,
+     "move": 0
+    },
+    {
+     "rank": 3,
+     "school": "Jackson",
+     "class": 5,
+     "record": "36-4",
+     "ovr": 6.19,
+     "off": 2.95,
+     "def": 3.24,
+     "move": 0
+    },
+    {
+     "rank": 4,
+     "school": "Lee's Summit North",
+     "class": 5,
+     "record": "34-5",
+     "ovr": 5.93,
+     "off": 3.0,
+     "def": 2.93,
+     "move": 0
+    },
+    {
+     "rank": 5,
+     "school": "Eureka",
+     "class": 5,
+     "record": "28-9",
+     "ovr": 5.63,
+     "off": 2.83,
+     "def": 2.8,
+     "move": 0
+    }
+   ],
+   "results": [],
+   "number_one": {
+    "school": "Lafayette (Wildwood)",
+    "games": []
+   },
+   "upsets": [],
+   "unbeaten": [],
+   "watch": [],
+   "featured": [],
+   "class_leaders": [
+    {
+     "class": 1,
+     "school": "Valle Catholic",
+     "record": "29-10-1",
+     "rank": 63
+    },
+    {
+     "class": 2,
+     "school": "New Covenant Academy",
+     "record": "32-1-1",
+     "rank": 35
+    },
+    {
+     "class": 3,
+     "school": "Oak Grove",
+     "record": "32-3",
+     "rank": 9
+    },
+    {
+     "class": 4,
+     "school": "St. Dominic",
+     "record": "25-9",
+     "rank": 7
+    },
+    {
+     "class": 5,
+     "school": "Lafayette (Wildwood)",
+     "record": "35-5",
+     "rank": 1
+    }
+   ],
+   "movers": {
+    "up": [],
+    "down": []
+   },
+   "numbers": [
+    {
+     "kind": "streak",
+     "text": "Longest active win streak: New Covenant Academy (27 straight)"
+    }
+   ],
+   "picks": {
+    "last_week": [
+     0,
+     0
+    ],
+    "season": [
+     1049,
+     1231
+    ],
+    "ranked_last_week": [
+     0,
+     0
+    ],
+    "season_since": "2026-10-08"
+   },
+   "history": null
+  },
+  {
+   "sport": "fall_softball",
+   "label": "Fall Softball",
+   "unit": "runs",
+   "rankings_page": "https://allmosports.com/fall-softball-rankings/",
+   "ratings_updated": "November 19, 2026 at 09:32 AM",
+   "previous_snapshot": "2026-12-07",
+   "games_this_week": 0,
+   "top": [
+    {
+     "rank": 1,
+     "school": "Blue Springs South",
+     "class": 5,
+     "record": "21-13",
+     "ovr": 15.01,
+     "off": 7.79,
+     "def": 7.22,
+     "move": 0
+    },
+    {
+     "rank": 2,
+     "school": "Grain Valley",
+     "class": 5,
+     "record": "28-1",
+     "ovr": 14.84,
+     "off": 5.82,
+     "def": 9.02,
+     "move": 0
+    },
+    {
+     "rank": 3,
+     "school": "Helias Catholic",
+     "class": 4,
+     "record": "26-5",
+     "ovr": 13.57,
+     "off": 5.6,
+     "def": 7.97,
+     "move": 0
+    },
+    {
+     "rank": 4,
+     "school": "Ft. Zumwalt West",
+     "class": 5,
+     "record": "29-6",
+     "ovr": 13.0,
+     "off": 5.68,
+     "def": 7.32,
+     "move": 0
+    },
+    {
+     "rank": 5,
+     "school": "Troy Buchanan",
+     "class": 5,
+     "record": "31-6",
+     "ovr": 12.98,
+     "off": 4.35,
+     "def": 8.63,
+     "move": 0
+    }
+   ],
+   "results": [],
+   "number_one": {
+    "school": "Blue Springs South",
+    "games": []
+   },
+   "upsets": [],
+   "unbeaten": [],
+   "watch": [],
+   "featured": [],
+   "class_leaders": [
+    {
+     "class": 1,
+     "school": "Silex",
+     "record": "27-5",
+     "rank": 43
+    },
+    {
+     "class": 2,
+     "school": "Chaffee",
+     "record": "30-4",
+     "rank": 17
+    },
+    {
+     "class": 3,
+     "school": "Chillicothe",
+     "record": "29-3",
+     "rank": 6
+    },
+    {
+     "class": 4,
+     "school": "Helias Catholic",
+     "record": "26-5",
+     "rank": 3
+    },
+    {
+     "class": 5,
+     "school": "Blue Springs South",
+     "record": "21-13",
+     "rank": 1
+    }
+   ],
+   "movers": {
+    "up": [],
+    "down": []
+   },
+   "numbers": [
+    {
+     "kind": "streak",
+     "text": "Longest active win streak: Mid-Buchanan (16 straight)"
+    },
+    {
+     "kind": "offense",
+     "text": "Top-rated offense: Blue Springs South (OFF 7.79)"
+    },
+    {
+     "kind": "defense",
+     "text": "Top-rated defense: Grain Valley (DEF 9.02)"
+    }
+   ],
+   "picks": {
+    "last_week": [
+     0,
+     0
+    ],
+    "season": [
+     461,
+     559
+    ],
+    "ranked_last_week": [
+     0,
+     0
+    ],
+    "season_since": "2026-10-08"
+   },
+   "history": null
+  },
+  {
+   "sport": "boys_basketball",
+   "label": "Boys Basketball",
+   "unit": "points",
+   "rankings_page": "https://allmosports.com/boys-basketball-rankings/",
+   "ratings_updated": "December 14, 2026 at 08:50 AM",
+   "previous_snapshot": "2026-12-07",
+   "games_this_week": 566,
+   "top": [
+    {
+     "rank": 1,
+     "school": "Principia",
+     "class": 6,
+     "record": "4-1",
+     "ovr": 54.96,
+     "off": 33.6,
+     "def": 21.37,
+     "move": 0
+    },
+    {
+     "rank": 2,
+     "school": "Chaminade College Prep",
+     "class": 6,
+     "record": "2-0",
+     "ovr": 52.47,
+     "off": 33.7,
+     "def": 18.77,
+     "move": 3
+    },
+    {
+     "rank": 3,
+     "school": "North Kansas City",
+     "class": 6,
+     "record": "5-0",
+     "ovr": 50.86,
+     "off": 25.06,
+     "def": 25.79,
+     "move": 5
+    },
+    {
+     "rank": 4,
+     "school": "McCluer North",
+     "class": 5,
+     "record": "3-1",
+     "ovr": 47.89,
+     "off": 19.27,
+     "def": 28.62,
+     "move": 0
+    },
+    {
+     "rank": 5,
+     "school": "Sikeston",
+     "class": 5,
+     "record": "6-0",
+     "ovr": 47.51,
+     "off": 33.9,
+     "def": 13.61,
+     "move": 12
+    }
+   ],
+   "results": [
+    {
+     "date": "2026-12-08",
+     "winner": "Chaminade College Prep",
+     "loser": "McCluer North",
+     "w_score": 60,
+     "l_score": 56,
+     "tie": false,
+     "overtime": false,
+     "forfeit": false,
+     "w_rank": 2,
+     "l_rank": 4,
+     "sort": 6
+    },
+    {
+     "date": "2026-12-10",
+     "winner": "North Kansas City",
+     "loser": "Kickapoo",
+     "w_score": 58,
+     "l_score": 40,
+     "tie": false,
+     "overtime": false,
+     "forfeit": false,
+     "w_rank": 3,
+     "l_rank": 6,
+     "sort": 9
+    },
+    {
+     "date": "2026-12-11",
+     "winner": "Sikeston",
+     "loser": "Jackson",
+     "w_score": 67,
+     "l_score": 44,
+     "tie": false,
+     "overtime": false,
+     "forfeit": false,
+     "w_rank": 5,
+     "l_rank": 16,
+     "sort": 21
+    },
+    {
+     "date": "2026-12-11",
+     "winner": "Nixa",
+     "loser": "Branson",
+     "w_score": 74,
+     "l_score": 72,
+     "tie": false,
+     "overtime": false,
+     "forfeit": false,
+     "w_rank": 17,
+     "l_rank": 21,
+     "sort": 38
+    }
+   ],
+   "number_one": {
+    "school": "Principia",
+    "games": [
+     {
+      "date": "2026-12-10",
+      "winner": "Principia",
+      "loser": "Archbishop Riordan(San Francisco, CA)",
+      "w_score": 62,
+      "l_score": 58,
+      "tie": false,
+      "overtime": false,
+      "forfeit": false,
+      "w_rank": 1,
+      "l_rank": null
+     },
+     {
+      "date": "2026-12-11",
+      "winner": "Principia",
+      "loser": "St. Joseph's(Santa Maria, CA)",
+      "w_score": 66,
+      "l_score": 56,
+      "tie": false,
+      "overtime": false,
+      "forfeit": false,
+      "w_rank": 1,
+      "l_rank": null
+     },
+     {
+      "date": "2026-12-12",
+      "winner": "Crespi Carmelite(Los Angeles, CA)",
+      "loser": "Principia",
+      "w_score": 61,
+      "l_score": 53,
+      "tie": false,
+      "overtime": false,
+      "forfeit": false,
+      "w_rank": null,
+      "l_rank": 1
+     }
+    ]
+   },
+   "upsets": [
+    {
+     "date": "2026-12-10",
+     "winner": "North Pemiscot",
+     "loser": "Richland (Essex)",
+     "w_score": 59,
+     "l_score": 56,
+     "tie": false,
+     "overtime": false,
+     "forfeit": false,
+     "w_rank": 547,
+     "l_rank": 489,
+     "gap": 43.03,
+     "gap_basis": "pre-game"
+    }
+   ],
+   "unbeaten": [
+    {
+     "school": "North Kansas City",
+     "record": "5-0",
+     "rank": 3,
+     "class": 6
+    },
+    {
+     "school": "Sikeston",
+     "record": "6-0",
+     "rank": 5,
+     "class": 5
+    },
+    {
+     "school": "Oak Park",
+     "record": "6-0",
+     "rank": 15,
+     "class": 6
+    },
+    {
+     "school": "Summit Christian Academy",
+     "record": "6-0",
+     "rank": 26,
+     "class": 5
+    },
+    {
+     "school": "Brunswick",
+     "record": "7-0",
+     "rank": 51,
+     "class": 1
+    },
+    {
+     "school": "East Carter",
+     "record": "5-0",
+     "rank": 59,
+     "class": 2
+    },
+    {
+     "school": "Clever",
+     "record": "6-0",
+     "rank": 63,
+     "class": 4
+    },
+    {
+     "school": "Leopold",
+     "record": "5-0",
+     "rank": 81,
+     "class": 1
+    },
+    {
+     "school": "Chaffee",
+     "record": "5-0",
+     "rank": 82,
+     "class": 2
+    },
+    {
+     "school": "Westran",
+     "record": "6-0",
+     "rank": 88,
+     "class": 2
+    },
+    {
+     "school": "West Nodaway with Nodaway-Holt",
+     "record": "7-0",
+     "rank": 93,
+     "class": 2
+    },
+    {
+     "school": "Lutheran South",
+     "record": "6-0",
+     "rank": 96,
+     "class": 4
+    },
+    {
+     "school": "South Iron",
+     "record": "5-0",
+     "rank": 123,
+     "class": 1
+    },
+    {
+     "school": "Liberty (Wentzville)",
+     "record": "5-0",
+     "rank": 149,
+     "class": 6
+    },
+    {
+     "school": "New Heights Christian",
+     "record": "5-0",
+     "rank": 177,
+     "class": 3
+    },
+    {
+     "school": "Blue Eye",
+     "record": "6-0",
+     "rank": 184,
+     "class": 2
+    },
+    {
+     "school": "Macks Creek",
+     "record": "7-0",
+     "rank": 205,
+     "class": 2
+    },
+    {
+     "school": "Hannibal",
+     "record": "5-0",
+     "rank": 209,
+     "class": 5
+    },
+    {
+     "school": "Canton",
+     "record": "6-0",
+     "rank": 223,
+     "class": 2
+    },
+    {
+     "school": "Silex",
+     "record": "5-0",
+     "rank": 242,
+     "class": 2
+    },
+    {
+     "school": "Weaubleau",
+     "record": "5-0",
+     "rank": 251,
+     "class": 1
+    },
+    {
+     "school": "Drexel",
+     "record": "5-0",
+     "rank": 291,
+     "class": 1
+    },
+    {
+     "school": "Christian Fellowship Sr.",
+     "record": "5-0",
+     "rank": 319,
+     "class": 1
+    },
+    {
+     "school": "Bevier",
+     "record": "5-0",
+     "rank": 480,
+     "class": 1
+    }
+   ],
+   "watch": [
+    {
+     "date": "2026-12-15",
+     "team1": "North Kansas City",
+     "team2": "Oak Park",
+     "rank1": 3,
+     "rank2": 15,
+     "favorite": "North Kansas City",
+     "sort": 18
+    },
+    {
+     "date": "2026-12-14",
+     "team1": "Lee's Summit North",
+     "team2": "Rockhurst",
+     "rank1": 19,
+     "rank2": 7,
+     "favorite": "Rockhurst",
+     "sort": 26
+    },
+    {
+     "date": "2026-12-18",
+     "team1": "Vianney",
+     "team2": "De Smet Jesuit",
+     "rank1": 12,
+     "rank2": 14,
+     "favorite": "Vianney",
+     "sort": 26
+    }
+   ],
+   "featured": [],
+   "class_leaders": [
+    {
+     "class": 1,
+     "school": "Brunswick",
+     "record": "7-0",
+     "rank": 51
+    },
+    {
+     "class": 2,
+     "school": "Bernie",
+     "record": "4-0",
+     "rank": 45
+    },
+    {
+     "class": 3,
+     "school": "Scott City",
+     "record": "4-0",
+     "rank": 31
+    },
+    {
+     "class": 4,
+     "school": "Vashon",
+     "record": "3-1",
+     "rank": 9
+    },
+    {
+     "class": 5,
+     "school": "McCluer North",
+     "record": "3-1",
+     "rank": 4
+    },
+    {
+     "class": 6,
+     "school": "Principia",
+     "record": "4-1",
+     "rank": 1
+    }
+   ],
+   "movers": {
+    "up": [
+     {
+      "school": "St. Charles West",
+      "from": 103,
+      "to": 33,
+      "move": 70,
+      "games": [
+       {
+        "date": "2026-12-09",
+        "winner": "St. Charles West",
+        "loser": "St. Francis Borgia",
+        "w_score": 61,
+        "l_score": 29,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 33,
+        "l_rank": 52
+       },
+       {
+        "date": "2026-12-11",
+        "winner": "St. Charles West",
+        "loser": "Christian Brothers College",
+        "w_score": 57,
+        "l_score": 52,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 33,
+        "l_rank": 13
+       }
+      ]
+     },
+     {
+      "school": "Harrisonville",
+      "from": 89,
+      "to": 46,
+      "move": 43,
+      "games": [
+       {
+        "date": "2026-12-07",
+        "winner": "Windsor",
+        "loser": "Harrisonville",
+        "w_score": 58,
+        "l_score": 49,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 339,
+        "l_rank": 46
+       },
+       {
+        "date": "2026-12-08",
+        "winner": "Harrisonville",
+        "loser": "Smith-Cotton",
+        "w_score": 65,
+        "l_score": 46,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 46,
+        "l_rank": 62
+       }
+      ]
+     }
+    ],
+    "down": [
+     {
+      "school": "Lincoln College Prep",
+      "from": 31,
+      "to": 78,
+      "move": -47,
+      "games": [
+       {
+        "date": "2026-12-08",
+        "winner": "Benton",
+        "loser": "Lincoln College Prep",
+        "w_score": 61,
+        "l_score": 58,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 57,
+        "l_rank": 78
+       },
+       {
+        "date": "2026-12-10",
+        "winner": "Lincoln College Prep",
+        "loser": "St. Pius X (Kansas City)",
+        "w_score": 59,
+        "l_score": 44,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 78,
+        "l_rank": 229
+       }
+      ]
+     },
+     {
+      "school": "Grain Valley",
+      "from": 33,
+      "to": 71,
+      "move": -38,
+      "games": [
+       {
+        "date": "2026-12-08",
+        "winner": "Grain Valley",
+        "loser": "Raytown",
+        "w_score": 57,
+        "l_score": 53,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 71,
+        "l_rank": 148
+       },
+       {
+        "date": "2026-12-11",
+        "winner": "Blue Springs South",
+        "loser": "Grain Valley",
+        "w_score": 65,
+        "l_score": 59,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 30,
+        "l_rank": 71
+       }
+      ]
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "kind": "high_score",
+     "text": "Highest-scoring game: Carrollton 101, Holden 93 (194 points)"
+    },
+    {
+     "kind": "margin",
+     "text": "Biggest margin: Cooter 86, Naylor 5"
+    },
+    {
+     "kind": "streak",
+     "text": "Longest active win streak: Brunswick, West Nodaway with Nodaway-Holt, Macks Creek (7 straight)"
+    },
+    {
+     "kind": "offense",
+     "text": "Top-rated offense: Sikeston (OFF 33.9)"
+    },
+    {
+     "kind": "defense",
+     "text": "Top-rated defense: McCluer North (DEF 28.62)"
+    }
+   ],
+   "picks": {
+    "last_week": [
+     338,
+     448
+    ],
+    "season": [
+     489,
+     671
+    ],
+    "ranked_last_week": [
+     2,
+     5
+    ],
+    "season_since": "2026-12-03"
+   },
+   "history": null
+  },
+  {
+   "sport": "girls_basketball",
+   "label": "Girls Basketball",
+   "unit": "points",
+   "rankings_page": "https://allmosports.com/girls-basketball-rankings/",
+   "ratings_updated": "December 14, 2026 at 09:22 AM",
+   "previous_snapshot": "2026-12-07",
+   "games_this_week": 469,
+   "top": [
+    {
+     "rank": 1,
+     "school": "Incarnate Word Academy",
+     "class": 6,
+     "record": "1-0",
+     "ovr": 70.5,
+     "off": 39.06,
+     "def": 31.44,
+     "move": 0
+    },
+    {
+     "rank": 2,
+     "school": "Jackson",
+     "class": 6,
+     "record": "5-0",
+     "ovr": 63.0,
+     "off": 36.05,
+     "def": 26.94,
+     "move": 0
+    },
+    {
+     "rank": 3,
+     "school": "Staley",
+     "class": 6,
+     "record": "3-1",
+     "ovr": 59.65,
+     "off": 33.06,
+     "def": 26.59,
+     "move": 0
+    },
+    {
+     "rank": 4,
+     "school": "Logan-Rogersville",
+     "class": 4,
+     "record": "5-0",
+     "ovr": 56.24,
+     "off": 33.21,
+     "def": 23.03,
+     "move": 1
+    },
+    {
+     "rank": 5,
+     "school": "Lee's Summit West",
+     "class": 6,
+     "record": "3-1",
+     "ovr": 54.77,
+     "off": 35.16,
+     "def": 19.61,
+     "move": -1
+    }
+   ],
+   "results": [
+    {
+     "date": "2026-12-10",
+     "winner": "Logan-Rogersville",
+     "loser": "Nixa",
+     "w_score": 70,
+     "l_score": 49,
+     "tie": false,
+     "overtime": false,
+     "forfeit": false,
+     "w_rank": 4,
+     "l_rank": 19,
+     "sort": 23
+    },
+    {
+     "date": "2026-12-11",
+     "winner": "Troy Buchanan",
+     "loser": "Marquette",
+     "w_score": 58,
+     "l_score": 53,
+     "tie": false,
+     "overtime": false,
+     "forfeit": false,
+     "w_rank": 13,
+     "l_rank": 21,
+     "sort": 34
+    }
+   ],
+   "number_one": {
+    "school": "Incarnate Word Academy",
+    "games": []
+   },
+   "upsets": [
+    {
+     "date": "2026-12-07",
+     "winner": "DeSoto",
+     "loser": "Festus",
+     "w_score": 59,
+     "l_score": 54,
+     "tie": false,
+     "overtime": false,
+     "forfeit": false,
+     "w_rank": 295,
+     "l_rank": 133,
+     "gap": 31.4,
+     "gap_basis": "pre-game"
+    }
+   ],
+   "unbeaten": [
+    {
+     "school": "Jackson",
+     "record": "5-0",
+     "rank": 2,
+     "class": 6
+    },
+    {
+     "school": "Logan-Rogersville",
+     "record": "5-0",
+     "rank": 4,
+     "class": 4
+    },
+    {
+     "school": "Rock Bridge",
+     "record": "5-0",
+     "rank": 7,
+     "class": 6
+    },
+    {
+     "school": "Marshfield",
+     "record": "6-0",
+     "rank": 8,
+     "class": 5
+    },
+    {
+     "school": "Centralia",
+     "record": "6-0",
+     "rank": 11,
+     "class": 4
+    },
+    {
+     "school": "Troy Buchanan",
+     "record": "5-0",
+     "rank": 13,
+     "class": 6
+    },
+    {
+     "school": "Clopton",
+     "record": "5-0",
+     "rank": 14,
+     "class": 2
+    },
+    {
+     "school": "Iberia",
+     "record": "7-0",
+     "rank": 16,
+     "class": 2
+    },
+    {
+     "school": "Greenwood",
+     "record": "8-0",
+     "rank": 24,
+     "class": 2
+    },
+    {
+     "school": "Arcadia Valley",
+     "record": "7-0",
+     "rank": 29,
+     "class": 3
+    },
+    {
+     "school": "Chadwick",
+     "record": "7-0",
+     "rank": 42,
+     "class": 1
+    },
+    {
+     "school": "Farmington",
+     "record": "5-0",
+     "rank": 51,
+     "class": 5
+    },
+    {
+     "school": "Ash Grove",
+     "record": "5-0",
+     "rank": 69,
+     "class": 2
+    },
+    {
+     "school": "St. Francis Borgia",
+     "record": "5-0",
+     "rank": 70,
+     "class": 4
+    },
+    {
+     "school": "Mountain Grove",
+     "record": "7-0",
+     "rank": 76,
+     "class": 4
+    },
+    {
+     "school": "Mid-Buchanan",
+     "record": "5-0",
+     "rank": 81,
+     "class": 3
+    },
+    {
+     "school": "Scotland County",
+     "record": "6-0",
+     "rank": 86,
+     "class": 2
+    },
+    {
+     "school": "Palmyra",
+     "record": "6-0",
+     "rank": 90,
+     "class": 3
+    },
+    {
+     "school": "Liberty (Wentzville)",
+     "record": "5-0",
+     "rank": 94,
+     "class": 6
+    },
+    {
+     "school": "Smith-Cotton",
+     "record": "7-0",
+     "rank": 100,
+     "class": 6
+    },
+    {
+     "school": "Stanberry",
+     "record": "5-0",
+     "rank": 134,
+     "class": 1
+    },
+    {
+     "school": "Lafayette County",
+     "record": "6-0",
+     "rank": 138,
+     "class": 3
+    },
+    {
+     "school": "Washington",
+     "record": "5-0",
+     "rank": 140,
+     "class": 5
+    },
+    {
+     "school": "Wheatland",
+     "record": "6-0",
+     "rank": 144,
+     "class": 1
+    },
+    {
+     "school": "St. Joseph Christian",
+     "record": "6-0",
+     "rank": 158,
+     "class": 2
+    },
+    {
+     "school": "Lone Jack",
+     "record": "5-0",
+     "rank": 218,
+     "class": 2
+    },
+    {
+     "school": "Liberal",
+     "record": "7-0",
+     "rank": 290,
+     "class": 1
+    }
+   ],
+   "watch": [
+    {
+     "date": "2026-12-17",
+     "team1": "Marshfield",
+     "team2": "Rolla",
+     "rank1": 8,
+     "rank2": 15,
+     "favorite": "Marshfield",
+     "sort": 23
+    },
+    {
+     "date": "2026-12-18",
+     "team1": "Nixa",
+     "team2": "Rock Bridge",
+     "rank1": 19,
+     "rank2": 7,
+     "favorite": "Rock Bridge",
+     "sort": 26
+    },
+    {
+     "date": "2026-12-14",
+     "team1": "Rolla",
+     "team2": "Nixa",
+     "rank1": 15,
+     "rank2": 19,
+     "favorite": "Rolla",
+     "sort": 34
+    }
+   ],
+   "featured": [],
+   "class_leaders": [
+    {
+     "class": 1,
+     "school": "Chadwick",
+     "record": "7-0",
+     "rank": 42
+    },
+    {
+     "class": 2,
+     "school": "Tipton",
+     "record": "3-2",
+     "rank": 6
+    },
+    {
+     "class": 3,
+     "school": "Skyline",
+     "record": "3-1",
+     "rank": 18
+    },
+    {
+     "class": 4,
+     "school": "Logan-Rogersville",
+     "record": "5-0",
+     "rank": 4
+    },
+    {
+     "class": 5,
+     "school": "Marshfield",
+     "record": "6-0",
+     "rank": 8
+    },
+    {
+     "class": 6,
+     "school": "Incarnate Word Academy",
+     "record": "1-0",
+     "rank": 1
+    }
+   ],
+   "movers": {
+    "up": [
+     {
+      "school": "Arcadia Valley",
+      "from": 57,
+      "to": 29,
+      "move": 28,
+      "games": [
+       {
+        "date": "2026-12-07",
+        "winner": "Arcadia Valley",
+        "loser": "Fredericktown",
+        "w_score": 74,
+        "l_score": 32,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 29,
+        "l_rank": 261
+       },
+       {
+        "date": "2026-12-10",
+        "winner": "Arcadia Valley",
+        "loser": "Potosi",
+        "w_score": 53,
+        "l_score": 46,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 29,
+        "l_rank": 57
+       }
+      ]
+     },
+     {
+      "school": "Hickman",
+      "from": 40,
+      "to": 22,
+      "move": 18,
+      "games": [
+       {
+        "date": "2026-12-08",
+        "winner": "Hickman",
+        "loser": "Camdenton",
+        "w_score": 74,
+        "l_score": 53,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 22,
+        "l_rank": 179
+       },
+       {
+        "date": "2026-12-11",
+        "winner": "Hickman",
+        "loser": "St. Pius X (Festus)",
+        "w_score": 72,
+        "l_score": 63,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 22,
+        "l_rank": 53
+       }
+      ]
+     }
+    ],
+    "down": [
+     {
+      "school": "Cardinal Ritter",
+      "from": 19,
+      "to": 95,
+      "move": -76,
+      "games": [
+       {
+        "date": "2026-12-08",
+        "winner": "Principia",
+        "loser": "Cardinal Ritter",
+        "w_score": 76,
+        "l_score": 36,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 12,
+        "l_rank": 95
+       },
+       {
+        "date": "2026-12-09",
+        "winner": "Webster Groves",
+        "loser": "Cardinal Ritter",
+        "w_score": 56,
+        "l_score": 19,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 105,
+        "l_rank": 95
+       }
+      ]
+     },
+     {
+      "school": "Benton",
+      "from": 46,
+      "to": 108,
+      "move": -62,
+      "games": [
+       {
+        "date": "2026-12-07",
+        "winner": "St. James",
+        "loser": "Benton",
+        "w_score": 67,
+        "l_score": 37,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 102,
+        "l_rank": 108
+       },
+       {
+        "date": "2026-12-08",
+        "winner": "Benton",
+        "loser": "Lincoln College Prep",
+        "w_score": 61,
+        "l_score": 52,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 108,
+        "l_rank": 20
+       },
+       {
+        "date": "2026-12-10",
+        "winner": "Benton",
+        "loser": "Olathe West(Olathe, KS)",
+        "w_score": 56,
+        "l_score": 47,
+        "tie": false,
+        "overtime": false,
+        "forfeit": false,
+        "w_rank": 108,
+        "l_rank": null
+       }
+      ]
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "kind": "high_score",
+     "text": "Highest-scoring game: Marionville 75, Springfield Catholic 69 (144 points)"
+    },
+    {
+     "kind": "margin",
+     "text": "Biggest margin: Osceola 84, Northeast Vernon County 6"
+    },
+    {
+     "kind": "streak",
+     "text": "Longest active win streak: Principia, Greenwood (8 straight)"
+    },
+    {
+     "kind": "offense",
+     "text": "Top-rated offense: Incarnate Word Academy (OFF 39.06)"
+    },
+    {
+     "kind": "defense",
+     "text": "Top-rated defense: Incarnate Word Academy (DEF 31.44)"
+    }
+   ],
+   "picks": {
+    "last_week": [
+     311,
+     387
+    ],
+    "season": [
+     440,
+     562
+    ],
+    "ranked_last_week": [
+     2,
+     3
+    ],
+    "season_since": "2026-12-03"
+   },
+   "history": null
+  }
+ ],
+ "lead_candidates": [
+  {
+   "type": "multi_sport_unbeaten",
+   "score": 120,
+   "headline": "Jackson is unbeaten in 2 sports",
+   "facts": [
+    "Football: 13-0",
+    "Girls Basketball: 5-0"
+   ]
+  },
+  {
+   "type": "multi_sport_unbeaten",
+   "score": 120,
+   "headline": "Centralia is unbeaten in 2 sports",
+   "facts": [
+    "Football: 13-0",
+    "Girls Basketball: 6-0"
+   ]
+  },
+  {
+   "type": "multi_sport_unbeaten",
+   "score": 120,
+   "headline": "Liberty (Wentzville) is unbeaten in 2 sports",
+   "facts": [
+    "Boys Basketball: 5-0",
+    "Girls Basketball: 5-0"
+   ]
+  },
+  {
+   "type": "new_number_one",
+   "score": 95,
+   "headline": "Football has a new No. 1: Jackson",
+   "facts": [
+    "Record 13-0"
+   ]
+  },
+  {
+   "type": "number_one_lost",
+   "score": 90,
+   "headline": "Boys Basketball: No. 1 Principia lost to Crespi Carmelite(Los Angeles, CA)",
+   "facts": [
+    "Crespi Carmelite(Los Angeles, CA) 61, Principia 53 (2026-12-12)"
+   ]
+  },
+  {
+   "type": "upset",
+   "score": 90,
+   "headline": "Boys Basketball upset: North Pemiscot over Richland (Essex)",
+   "facts": [
+    "North Pemiscot 59, Richland (Essex) 56 (2026-12-10)",
+    "No. 547 beat No. 489; rating gap 43.03 points"
+   ]
+  },
+  {
+   "type": "upset",
+   "score": 90,
+   "headline": "Girls Basketball upset: DeSoto over Festus",
+   "facts": [
+    "DeSoto 59, Festus 54 (2026-12-07)",
+    "No. 295 beat No. 133; rating gap 31.4 points"
+   ]
+  }
+ ]
+}
