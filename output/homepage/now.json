@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T06:08:48",
+ "generated": "2026-12-16T23:30:48",
  "day": "2026-12-16",
  "right_now": {
   "module": "games_tonight"
@@ -18,16 +18,16 @@
      "class": 4,
      "class_rank": 12,
      "class_size": 93,
-     "state_rank": 76,
+     "state_rank": 79,
      "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/blair-oaks.png"
     },
     {
      "name": "Jefferson City",
      "slug": "jefferson-city",
      "class": 5,
-     "class_rank": 21,
+     "class_rank": 23,
      "class_size": 64,
-     "state_rank": 85,
+     "state_rank": 91,
      "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/jefferson-city.png"
     }
    ],
@@ -38,7 +38,7 @@
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.7486
+   "score": 0.7354
   },
   {
    "sport": "boys_basketball",
@@ -52,7 +52,7 @@
      "class": 4,
      "class_rank": 9,
      "class_size": 93,
-     "state_rank": 70,
+     "state_rank": 67,
      "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/st-marys-south-side.png"
     },
     {
@@ -61,18 +61,18 @@
      "class": 4,
      "class_rank": 21,
      "class_size": 93,
-     "state_rank": 106,
+     "state_rank": 110,
      "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/father-tolton.png"
     }
    ],
    "favored": 0,
    "proj": [
-    70,
+    71,
     64
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.6887
+   "score": 0.6814
   },
   {
    "sport": "girls_basketball",
@@ -109,40 +109,6 @@
    "score": 0.6677
   },
   {
-   "sport": "boys_basketball",
-   "sport_label": "Boys basketball",
-   "gender": "Boys",
-   "date": "2026-12-16",
-   "teams": [
-    {
-     "name": "Seckman",
-     "slug": "seckman",
-     "class": 6,
-     "class_rank": 37,
-     "class_size": 64,
-     "state_rank": 75,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/seckman.png"
-    },
-    {
-     "name": "Parkway West",
-     "slug": "parkway-west",
-     "class": 5,
-     "class_rank": 34,
-     "class_size": 64,
-     "state_rank": 124,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/parkway-west.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    55,
-    48
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.645
-  },
-  {
    "sport": "girls_basketball",
    "sport_label": "Girls basketball",
    "gender": "Girls",
@@ -175,6 +141,40 @@
    "district_game": true,
    "postseason": false,
    "score": 0.6176
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-16",
+   "teams": [
+    {
+     "name": "Winnetonka",
+     "slug": "winnetonka",
+     "class": 5,
+     "class_rank": 18,
+     "class_size": 64,
+     "state_rank": 71,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/winnetonka.png"
+    },
+    {
+     "name": "Fort Osage",
+     "slug": "fort-osage",
+     "class": 6,
+     "class_rank": 49,
+     "class_size": 64,
+     "state_rank": 143,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/fort-osage.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    63,
+    54
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.6033
   },
   {
    "sport": "girls_basketball",
@@ -217,32 +217,32 @@
    "date": "2026-12-16",
    "teams": [
     {
-     "name": "Winnetonka",
-     "slug": "winnetonka",
-     "class": 5,
-     "class_rank": 19,
+     "name": "Seckman",
+     "slug": "seckman",
+     "class": 6,
+     "class_rank": 37,
      "class_size": 64,
-     "state_rank": 72,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/winnetonka.png"
+     "state_rank": 73,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/seckman.png"
     },
     {
-     "name": "Fort Osage",
-     "slug": "fort-osage",
-     "class": 6,
-     "class_rank": 52,
+     "name": "Parkway West",
+     "slug": "parkway-west",
+     "class": 5,
+     "class_rank": 38,
      "class_size": 64,
-     "state_rank": 163,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/fort-osage.png"
+     "state_rank": 159,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/parkway-west.png"
     }
    ],
    "favored": 0,
    "proj": [
-    63,
-    53
+    58,
+    48
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.5605
+   "score": 0.5679
   },
   {
    "sport": "girls_basketball",
@@ -526,7 +526,7 @@
   "boys_soccer": "November 22, 2026 at 08:19 AM",
   "girls_volleyball": "November 19, 2026 at 10:44 AM",
   "fall_softball": "November 19, 2026 at 09:32 AM",
-  "boys_basketball": "December 16, 2026 at 08:50 AM",
+  "boys_basketball": "December 16, 2026 at 05:51 PM",
   "girls_basketball": "December 16, 2026 at 09:10 AM"
  }
 }
