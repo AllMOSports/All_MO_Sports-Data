@@ -1,0 +1,616 @@
+{
+ "football": {
+  "ratings_updated": "December 07, 2026 at 02:11 PM",
+  "games": []
+ },
+ "boys_soccer": {
+  "ratings_updated": "November 22, 2026 at 08:19 AM",
+  "games": []
+ },
+ "girls_volleyball": {
+  "ratings_updated": "November 19, 2026 at 10:44 AM",
+  "games": []
+ },
+ "fall_softball": {
+  "ratings_updated": "November 19, 2026 at 09:32 AM",
+  "games": []
+ },
+ "boys_basketball": {
+  "ratings_updated": "December 19, 2026 at 02:50 AM",
+  "games": [
+   {
+    "date": "2026-12-19",
+    "team1": "Mid-Buchanan",
+    "team2": "Albany",
+    "pick": "Mid-Buchanan",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Miami (Amoret)",
+    "team2": "Archie",
+    "pick": "Archie",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Hollister",
+    "team2": "Ash Grove",
+    "pick": "Hollister",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Steelville",
+    "team2": "Aurora",
+    "pick": "Aurora",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Exeter",
+    "team2": "Bakersfield",
+    "pick": "Bakersfield",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Pacific",
+    "team2": "Bayless",
+    "pick": "Bayless",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Walnut Grove",
+    "team2": "Billings",
+    "pick": "Billings",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Norwood",
+    "team2": "Blue Eye",
+    "pick": "Blue Eye",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Tipton",
+    "team2": "Cassville",
+    "pick": "Cassville",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Marionville",
+    "team2": "Chadwick",
+    "pick": "Chadwick",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Skyline",
+    "team2": "Clinton",
+    "pick": "Skyline",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "St. Paul Lutheran (Concordia)",
+    "team2": "Cole Camp",
+    "pick": "St. Paul Lutheran (Concordia)",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Humansville",
+    "team2": "Crest Ridge",
+    "pick": "Crest Ridge",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "El Dorado Springs",
+    "team2": "Dadeville",
+    "pick": "Dadeville",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Rock Port",
+    "team2": "East Buchanan",
+    "pick": "Rock Port",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "St. Francis Borgia",
+    "team2": "Ft. Zumwalt West",
+    "pick": "St. Francis Borgia",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Green City",
+    "team2": "Gallatin",
+    "pick": "Gallatin",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Southwest (Livingston County) with Breckenridge",
+    "team2": "Gilman City with Tri-County",
+    "pick": "Gilman City with Tri-County",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Pierce City",
+    "team2": "Greenfield",
+    "pick": "Pierce City",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Waynesville",
+    "team2": "Hazelwood East",
+    "pick": "Hazelwood East",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "MICDS",
+    "team2": "Helias Catholic",
+    "pick": "MICDS",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Iberia",
+    "team2": "Hermitage",
+    "pick": "Hermitage",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Summit Christian Academy",
+    "team2": "Hickman",
+    "pick": "Summit Christian Academy",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "St. Charles West",
+    "team2": "Jackson",
+    "pick": "Jackson",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "St. Joseph Christian",
+    "team2": "Jefferson (Conception) with South Nodaway",
+    "pick": "Jefferson (Conception) with South Nodaway",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Northwestern (Mendon) with Bosworth",
+    "team2": "Kingsville",
+    "pick": "Northwestern (Mendon) with Bosworth",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Columbia Independent",
+    "team2": "La Monte",
+    "pick": "Columbia Independent",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "SLUH",
+    "team2": "Ladue Horton Watkins",
+    "pick": "Ladue Horton Watkins",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Marion C. Early",
+    "team2": "Lamar",
+    "pick": "Lamar",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Sacred Heart",
+    "team2": "Leeton",
+    "pick": "Sacred Heart",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Valle Catholic",
+    "team2": "Leopold",
+    "pick": "Leopold",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Weaubleau",
+    "team2": "Miller",
+    "pick": "Weaubleau",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Central (Cape Girardeau)",
+    "team2": "Miller Career Academy",
+    "pick": "Miller Career Academy",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Ste. Genevieve",
+    "team2": "Neelyville",
+    "pick": "Neelyville",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Houston",
+    "team2": "Newburg",
+    "pick": "Newburg",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Westminster Christian Academy",
+    "team2": "North Kansas City",
+    "pick": "North Kansas City",
+    "ranked": true
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Faith Christian Academy",
+    "team2": "North Platte",
+    "pick": "North Platte",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Platte County",
+    "team2": "Northeast (Kansas City)",
+    "pick": "Platte County",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Poplar Bluff",
+    "team2": "Northwest (Cedar Hill)",
+    "pick": "Poplar Bluff",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "California",
+    "team2": "Osage",
+    "pick": "Osage",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Union",
+    "team2": "Owensville",
+    "pick": "Owensville",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Higbee",
+    "team2": "Putnam County",
+    "pick": "Putnam County",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "KIPP KC Legacy",
+    "team2": "Richmond",
+    "pick": "Richmond",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Lincoln",
+    "team2": "Slater",
+    "pick": "Slater",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Marshall",
+    "team2": "Smith-Cotton",
+    "pick": "Smith-Cotton",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Tuscumbia",
+    "team2": "Smithton",
+    "pick": "Smithton",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "South Iron",
+    "team2": "St. Vincent",
+    "pick": "South Iron",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Confluence Prep Academy Charter",
+    "team2": "Washington",
+    "pick": "Washington",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Calvary Lutheran",
+    "team2": "Wheatland",
+    "pick": "Calvary Lutheran",
+    "ranked": false
+   }
+  ]
+ },
+ "girls_basketball": {
+  "ratings_updated": "December 19, 2026 at 03:10 AM",
+  "games": [
+   {
+    "date": "2026-12-19",
+    "team1": "Mid-Buchanan",
+    "team2": "Albany",
+    "pick": "Mid-Buchanan",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Midway",
+    "team2": "Archie",
+    "pick": "Archie",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Portageville",
+    "team2": "Central (New Madrid County)",
+    "pick": "Portageville",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Weaubleau",
+    "team2": "Clever",
+    "pick": "Weaubleau",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "St. Paul Lutheran (Concordia)",
+    "team2": "Cole Camp",
+    "pick": "Cole Camp",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "St. Joseph's Academy",
+    "team2": "Cor Jesu Academy",
+    "pick": "Cor Jesu Academy",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "East Carter",
+    "team2": "Dexter",
+    "pick": "East Carter",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Billings",
+    "team2": "Dora",
+    "pick": "Dora",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Rock Port",
+    "team2": "East Buchanan",
+    "pick": "Rock Port",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Galena",
+    "team2": "Fair Play",
+    "pick": "Fair Play",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Green City",
+    "team2": "Gallatin",
+    "pick": "Gallatin",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Marion C. Early",
+    "team2": "Greenfield",
+    "pick": "Greenfield",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Pierce City",
+    "team2": "Halfway",
+    "pick": "Pierce City",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Principia",
+    "team2": "Highland",
+    "pick": "Principia",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Calvary Lutheran",
+    "team2": "Humansville",
+    "pick": "Calvary Lutheran",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Visitation Academy",
+    "team2": "Incarnate Word Academy",
+    "pick": "Incarnate Word Academy",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "St. Joseph Christian",
+    "team2": "Jefferson (Conception) with South Nodaway",
+    "pick": "St. Joseph Christian",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Northwestern (Mendon) with Keytesville",
+    "team2": "Kingsville",
+    "pick": "Kingsville",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Columbia Independent",
+    "team2": "La Monte",
+    "pick": "La Monte",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "El Dorado Springs",
+    "team2": "Lamar",
+    "pick": "Lamar",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Sacred Heart",
+    "team2": "Leeton",
+    "pick": "Sacred Heart",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Cameron",
+    "team2": "Lexington",
+    "pick": "Cameron",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Puxico",
+    "team2": "Malden",
+    "pick": "Puxico",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "St. Pius X (Festus)",
+    "team2": "Mehlville",
+    "pick": "St. Pius X (Festus)",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Houston",
+    "team2": "Newburg",
+    "pick": "Newburg",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Verona",
+    "team2": "Niangua",
+    "pick": "Niangua",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Faith Christian Academy",
+    "team2": "North Platte",
+    "pick": "North Platte",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Prairie Home",
+    "team2": "Otterville",
+    "pick": "Otterville",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Higbee",
+    "team2": "Putnam County",
+    "pick": "Higbee",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Stover",
+    "team2": "Skyline",
+    "pick": "Skyline",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Hermitage",
+    "team2": "Slater with Malta Bend",
+    "pick": "Hermitage",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Marshall",
+    "team2": "Smith-Cotton",
+    "pick": "Smith-Cotton",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "St. Michael the Archangel",
+    "team2": "Tipton",
+    "pick": "Tipton",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Naylor",
+    "team2": "Twin Rivers",
+    "pick": "Twin Rivers",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-19",
+    "team1": "Wheatland",
+    "team2": "Warsaw",
+    "pick": "Wheatland",
+    "ranked": false
+   }
+  ]
+ }
+}
