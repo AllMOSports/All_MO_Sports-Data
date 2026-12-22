@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T06:08:48",
+ "generated": "2026-12-21T23:30:54",
  "day": "2026-12-21",
  "right_now": {
   "module": "games_tonight"
@@ -16,9 +16,9 @@
      "name": "Lee's Summit North",
      "slug": "lees-summit-north",
      "class": 6,
-     "class_rank": 11,
+     "class_rank": 13,
      "class_size": 64,
-     "state_rank": 20,
+     "state_rank": 24,
      "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/lees-summit-north.png"
     },
     {
@@ -27,18 +27,18 @@
      "class": 6,
      "class_rank": 19,
      "class_size": 64,
-     "state_rank": 32,
+     "state_rank": 33,
      "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/lees-summit-west.png"
     }
    ],
    "favored": 0,
    "proj": [
-    60,
+    59,
     56
    ],
    "district_game": true,
    "postseason": false,
-   "score": 0.9206
+   "score": 0.9142
   },
   {
    "sport": "girls_basketball",
@@ -93,9 +93,9 @@
      "name": "Bolivar",
      "slug": "bolivar",
      "class": 4,
-     "class_rank": 6,
+     "class_rank": 5,
      "class_size": 93,
-     "state_rank": 53,
+     "state_rank": 52,
      "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/bolivar.png"
     }
    ],
@@ -152,29 +152,29 @@
      "name": "Smith-Cotton",
      "slug": "smith-cotton",
      "class": 6,
-     "class_rank": 33,
+     "class_rank": 34,
      "class_size": 64,
-     "state_rank": 54,
+     "state_rank": 55,
      "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/smith-cotton.png"
     },
     {
      "name": "Hickman",
      "slug": "hickman",
      "class": 6,
-     "class_rank": 39,
+     "class_rank": 38,
      "class_size": 64,
-     "state_rank": 82,
+     "state_rank": 84,
      "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/hickman.png"
     }
    ],
    "favored": 0,
    "proj": [
     64,
-    58
+    59
    ],
    "district_game": true,
    "postseason": false,
-   "score": 0.7745
+   "score": 0.7677
   },
   {
    "sport": "girls_basketball",
@@ -256,16 +256,16 @@
      "class": 3,
      "class_rank": 9,
      "class_size": 107,
-     "state_rank": 96,
+     "state_rank": 92,
      "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/sparta.png"
     },
     {
      "name": "Strafford",
      "slug": "strafford",
      "class": 4,
-     "class_rank": 17,
+     "class_rank": 16,
      "class_size": 93,
-     "state_rank": 97,
+     "state_rank": 94,
      "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/strafford.png"
     }
    ],
@@ -276,7 +276,7 @@
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.7142
+   "score": 0.7233
   }
  ],
  "games_last_night": [
@@ -331,7 +331,7 @@
   "boys_soccer": "November 22, 2026 at 08:19 AM",
   "girls_volleyball": "November 19, 2026 at 10:44 AM",
   "fall_softball": "November 19, 2026 at 09:32 AM",
-  "boys_basketball": "December 21, 2026 at 02:50 AM",
+  "boys_basketball": "December 21, 2026 at 08:20 AM",
   "girls_basketball": "December 21, 2026 at 03:10 AM"
  }
 }
