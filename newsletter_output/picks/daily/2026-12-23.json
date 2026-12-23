@@ -1,0 +1,105 @@
+{
+ "football": {
+  "ratings_updated": "December 07, 2026 at 02:11 PM",
+  "games": []
+ },
+ "boys_soccer": {
+  "ratings_updated": "November 22, 2026 at 08:19 AM",
+  "games": []
+ },
+ "girls_volleyball": {
+  "ratings_updated": "November 19, 2026 at 10:44 AM",
+  "games": []
+ },
+ "fall_softball": {
+  "ratings_updated": "November 19, 2026 at 09:32 AM",
+  "games": []
+ },
+ "boys_basketball": {
+  "ratings_updated": "December 23, 2026 at 02:50 AM",
+  "games": [
+   {
+    "date": "2026-12-23",
+    "team1": "MICDS",
+    "team2": "Duchesne",
+    "pick": "MICDS",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-23",
+    "team1": "Pleasant Hill",
+    "team2": "East Newton",
+    "pick": "East Newton",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-23",
+    "team1": "Ladue Horton Watkins",
+    "team2": "Ft. Zumwalt North",
+    "pick": "Ladue Horton Watkins",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-23",
+    "team1": "SLUH",
+    "team2": "Hazelwood East",
+    "pick": "SLUH",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-23",
+    "team1": "Christian Brothers College",
+    "team2": "Parkway Central",
+    "pick": "Christian Brothers College",
+    "ranked": false
+   }
+  ]
+ },
+ "girls_basketball": {
+  "ratings_updated": "December 23, 2026 at 03:10 AM",
+  "games": [
+   {
+    "date": "2026-12-23",
+    "team1": "Dixon",
+    "team2": "Alton",
+    "pick": "Dixon",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-23",
+    "team1": "Willow Springs",
+    "team2": "Ava",
+    "pick": "Ava",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-23",
+    "team1": "Puxico",
+    "team2": "Dexter",
+    "pick": "Puxico",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-23",
+    "team1": "Portageville",
+    "team2": "East Carter",
+    "pick": "East Carter",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-23",
+    "team1": "Van Buren",
+    "team2": "Licking",
+    "pick": "Licking",
+    "ranked": false
+   },
+   {
+    "date": "2026-12-23",
+    "team1": "Norwood",
+    "team2": "Mountain Grove",
+    "pick": "Mountain Grove",
+    "ranked": false
+   }
+  ]
+ }
+}
