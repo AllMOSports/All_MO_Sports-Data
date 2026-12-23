@@ -1,11 +1,285 @@
 {
- "generated": "2026-12-22T23:30:52",
- "day": "2026-12-22",
+ "generated": "2026-12-23T06:08:53",
+ "day": "2026-12-23",
  "right_now": {
   "module": "games_tonight"
  },
  "playoffs": null,
  "games_tonight": [
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-23",
+   "teams": [
+    {
+     "name": "SLUH",
+     "slug": "sluh",
+     "class": 6,
+     "class_rank": 31,
+     "class_size": 64,
+     "state_rank": 52,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/sluh.png"
+    },
+    {
+     "name": "Hazelwood East",
+     "slug": "hazelwood-east",
+     "class": 5,
+     "class_rank": 30,
+     "class_size": 64,
+     "state_rank": 125,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/hazelwood-east.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    58,
+    46
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.6415
+  },
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-23",
+   "teams": [
+    {
+     "name": "Mountain Grove",
+     "slug": "mountain-grove",
+     "class": 4,
+     "class_rank": 15,
+     "class_size": 88,
+     "state_rank": 83,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/mountain-grove.png"
+    },
+    {
+     "name": "Norwood",
+     "slug": "norwood",
+     "class": 1,
+     "class_rank": 7,
+     "class_size": 104,
+     "state_rank": 131,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/norwood.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    58,
+    49
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.5969
+  },
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-23",
+   "teams": [
+    {
+     "name": "Dixon",
+     "slug": "dixon",
+     "class": 3,
+     "class_rank": 6,
+     "class_size": 91,
+     "state_rank": 64,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/dixon.png"
+    },
+    {
+     "name": "Alton",
+     "slug": "alton",
+     "class": 2,
+     "class_rank": 16,
+     "class_size": 102,
+     "state_rank": 136,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/alton.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    53,
+    38
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.5832
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-23",
+   "teams": [
+    {
+     "name": "Ladue Horton Watkins",
+     "slug": "ladue-horton-watkins",
+     "class": 6,
+     "class_rank": 22,
+     "class_size": 64,
+     "state_rank": 39,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/ladue-horton-watkins.png"
+    },
+    {
+     "name": "Ft. Zumwalt North",
+     "slug": "ft-zumwalt-north",
+     "class": 6,
+     "class_rank": 57,
+     "class_size": 64,
+     "state_rank": 191,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/ft-zumwalt-north.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    74,
+    52
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.5202
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-23",
+   "teams": [
+    {
+     "name": "Christian Brothers College",
+     "slug": "christian-brothers-college",
+     "class": 6,
+     "class_rank": 8,
+     "class_size": 64,
+     "state_rank": 15,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/christian-brothers-college.png"
+    },
+    {
+     "name": "Parkway Central",
+     "slug": "parkway-central",
+     "class": 5,
+     "class_rank": 45,
+     "class_size": 64,
+     "state_rank": 201,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/parkway-central.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    80,
+    48
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.5192
+  },
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-23",
+   "teams": [
+    {
+     "name": "Puxico",
+     "slug": "puxico",
+     "class": 2,
+     "class_rank": 11,
+     "class_size": 102,
+     "state_rank": 116,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/puxico.png"
+    },
+    {
+     "name": "Dexter",
+     "slug": "dexter",
+     "class": 4,
+     "class_rank": 31,
+     "class_size": 88,
+     "state_rank": 172,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/dexter.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    54,
+    47
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.5066
+  },
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-23",
+   "teams": [
+    {
+     "name": "East Carter",
+     "slug": "east-carter",
+     "class": 2,
+     "class_rank": 19,
+     "class_size": 102,
+     "state_rank": 152,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/east-carter.png"
+    },
+    {
+     "name": "Portageville",
+     "slug": "portageville",
+     "class": 3,
+     "class_rank": 33,
+     "class_size": 91,
+     "state_rank": 191,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/portageville.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    60,
+    55
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.4617
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-23",
+   "teams": [
+    {
+     "name": "East Newton",
+     "slug": "east-newton",
+     "class": 4,
+     "class_rank": 31,
+     "class_size": 93,
+     "state_rank": 140,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/east-newton.png"
+    },
+    {
+     "name": "Pleasant Hill",
+     "slug": "pleasant-hill",
+     "class": 4,
+     "class_rank": 47,
+     "class_size": 93,
+     "state_rank": 215,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/pleasant-hill.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    61,
+    54
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.4441
+  }
+ ],
+ "games_last_night": [
   {
    "sport": "boys_basketball",
    "sport_label": "Boys basketball",
@@ -38,75 +312,12 @@
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.9883
-  },
-  {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-22",
-   "teams": [
-    {
-     "name": "Rolla",
-     "slug": "rolla",
-     "class": 5,
-     "class_rank": 3,
-     "class_size": 64,
-     "state_rank": 18,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/rolla.png"
-    },
-    {
-     "name": "Nixa",
-     "slug": "nixa",
-     "class": 6,
-     "class_rank": 15,
-     "class_size": 64,
-     "state_rank": 31,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/nixa.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
+   "score": 0.9883,
+   "final": [
     54,
-    48
+    56
    ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.8846
-  },
-  {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-22",
-   "teams": [
-    {
-     "name": "Lincoln College Prep",
-     "slug": "lincoln-college-prep",
-     "class": 5,
-     "class_rank": 5,
-     "class_size": 64,
-     "state_rank": 23,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/lincoln-college-prep.png"
-    },
-    {
-     "name": "Park Hill",
-     "slug": "park-hill",
-     "class": 6,
-     "class_rank": 22,
-     "class_size": 64,
-     "state_rank": 42,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/park-hill.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    51,
-    47
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.8663
+   "correct": false
   },
   {
    "sport": "boys_basketball",
@@ -140,41 +351,12 @@
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.8171
-  },
-  {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-22",
-   "teams": [
-    {
-     "name": "Maryville",
-     "slug": "maryville",
-     "class": 4,
-     "class_rank": 9,
-     "class_size": 88,
-     "state_rank": 62,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/maryville.png"
-    },
-    {
-     "name": "Blue Springs",
-     "slug": "blue-springs",
-     "class": 6,
-     "class_rank": 29,
-     "class_size": 64,
-     "state_rank": 74,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/blue-springs.png"
-    }
+   "score": 0.8171,
+   "final": [
+    64,
+    71
    ],
-   "favored": 0,
-   "proj": [
-    45,
-    42
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.7663
+   "correct": false
   },
   {
    "sport": "girls_basketball",
@@ -208,7 +390,12 @@
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.7472
+   "score": 0.7472,
+   "final": [
+    77,
+    61
+   ],
+   "correct": true
   },
   {
    "sport": "girls_basketball",
@@ -242,7 +429,12 @@
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.7253
+   "score": 0.7253,
+   "final": [
+    48,
+    36
+   ],
+   "correct": true
   },
   {
    "sport": "boys_basketball",
@@ -276,202 +468,10 @@
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.7114
-  }
- ],
- "games_last_night": [
-  {
-   "sport": "boys_basketball",
-   "sport_label": "Boys basketball",
-   "gender": "Boys",
-   "date": "2026-12-21",
-   "teams": [
-    {
-     "name": "Lee's Summit North",
-     "slug": "lees-summit-north",
-     "class": 6,
-     "class_rank": 13,
-     "class_size": 64,
-     "state_rank": 24,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/lees-summit-north.png"
-    },
-    {
-     "name": "Lee's Summit West",
-     "slug": "lees-summit-west",
-     "class": 6,
-     "class_rank": 19,
-     "class_size": 64,
-     "state_rank": 33,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/lees-summit-west.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    59,
-    56
-   ],
-   "district_game": true,
-   "postseason": false,
-   "score": 0.9142,
-   "final": [
-    58,
-    60
-   ],
-   "correct": false
-  },
-  {
-   "sport": "boys_basketball",
-   "sport_label": "Boys basketball",
-   "gender": "Boys",
-   "date": "2026-12-21",
-   "teams": [
-    {
-     "name": "Republic",
-     "slug": "republic",
-     "class": 6,
-     "class_rank": 25,
-     "class_size": 64,
-     "state_rank": 42,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/republic.png"
-    },
-    {
-     "name": "Bolivar",
-     "slug": "bolivar",
-     "class": 4,
-     "class_rank": 5,
-     "class_size": 93,
-     "state_rank": 52,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/bolivar.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    51,
-    48
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.8381,
-   "final": [
-    53,
-    55
-   ],
-   "correct": false
-  },
-  {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-21",
-   "teams": [
-    {
-     "name": "Blue Springs",
-     "slug": "blue-springs",
-     "class": 6,
-     "class_rank": 31,
-     "class_size": 64,
-     "state_rank": 83,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/blue-springs.png"
-    },
-    {
-     "name": "Blue Springs South",
-     "slug": "blue-springs-south",
-     "class": 6,
-     "class_rank": 32,
-     "class_size": 64,
-     "state_rank": 86,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/blue-springs-south.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    30,
-    29
-   ],
-   "district_game": true,
-   "postseason": false,
-   "score": 0.7486,
-   "final": [
-    39,
-    20
-   ],
-   "correct": true
-  },
-  {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-21",
-   "teams": [
-    {
-     "name": "Centralia",
-     "slug": "centralia",
-     "class": 4,
-     "class_rank": 3,
-     "class_size": 88,
-     "state_rank": 19,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/centralia.png"
-    },
-    {
-     "name": "Battle",
-     "slug": "battle",
-     "class": 6,
-     "class_rank": 30,
-     "class_size": 64,
-     "state_rank": 79,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/battle.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    48,
-    33
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.7363,
+   "score": 0.7114,
    "final": [
     62,
-    26
-   ],
-   "correct": true
-  },
-  {
-   "sport": "boys_basketball",
-   "sport_label": "Boys basketball",
-   "gender": "Boys",
-   "date": "2026-12-21",
-   "teams": [
-    {
-     "name": "Sparta",
-     "slug": "sparta",
-     "class": 3,
-     "class_rank": 9,
-     "class_size": 107,
-     "state_rank": 92,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/sparta.png"
-    },
-    {
-     "name": "Strafford",
-     "slug": "strafford",
-     "class": 4,
-     "class_rank": 16,
-     "class_size": 93,
-     "state_rank": 94,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/strafford.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    51,
-    50
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.7233,
-   "final": [
-    60,
-    54
+    53
    ],
    "correct": true
   }
@@ -487,7 +487,7 @@
   "boys_soccer": "November 22, 2026 at 08:19 AM",
   "girls_volleyball": "November 19, 2026 at 10:44 AM",
   "fall_softball": "November 19, 2026 at 09:32 AM",
-  "boys_basketball": "December 22, 2026 at 02:50 AM",
-  "girls_basketball": "December 22, 2026 at 03:10 AM"
+  "boys_basketball": "December 23, 2026 at 02:50 AM",
+  "girls_basketball": "December 23, 2026 at 03:10 AM"
  }
 }
