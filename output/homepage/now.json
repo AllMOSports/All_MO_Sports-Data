@@ -1,11 +1,284 @@
 {
- "generated": "2026-12-25T23:30:45",
- "day": "2026-12-25",
+ "generated": "2026-12-26T06:08:47",
+ "day": "2026-12-26",
  "right_now": {
-  "module": "cup"
+  "module": "games_tonight"
  },
  "playoffs": null,
- "games_tonight": [],
+ "games_tonight": [
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-26",
+   "teams": [
+    {
+     "name": "Principia",
+     "slug": "principia",
+     "class": 5,
+     "class_rank": 3,
+     "class_size": 64,
+     "state_rank": 9,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/principia.png"
+    },
+    {
+     "name": "Cor Jesu Academy",
+     "slug": "cor-jesu-academy",
+     "class": 6,
+     "class_rank": 14,
+     "class_size": 64,
+     "state_rank": 29,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/cor-jesu-academy.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    57,
+    46
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.8689
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-26",
+   "teams": [
+    {
+     "name": "Christian Brothers College",
+     "slug": "christian-brothers-college",
+     "class": 6,
+     "class_rank": 9,
+     "class_size": 64,
+     "state_rank": 17,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/christian-brothers-college.png"
+    },
+    {
+     "name": "Kirkwood",
+     "slug": "kirkwood",
+     "class": 6,
+     "class_rank": 27,
+     "class_size": 64,
+     "state_rank": 46,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/kirkwood.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    67,
+    57
+   ],
+   "district_game": true,
+   "postseason": false,
+   "score": 0.8533
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-26",
+   "teams": [
+    {
+     "name": "Marquette",
+     "slug": "marquette",
+     "class": 6,
+     "class_rank": 26,
+     "class_size": 64,
+     "state_rank": 44,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/marquette.png"
+    },
+    {
+     "name": "Hickman",
+     "slug": "hickman",
+     "class": 6,
+     "class_rank": 38,
+     "class_size": 64,
+     "state_rank": 73,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/hickman.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    76,
+    68
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.7662
+  },
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-26",
+   "teams": [
+    {
+     "name": "Incarnate Word Academy",
+     "slug": "incarnate-word-academy",
+     "class": 6,
+     "class_rank": 1,
+     "class_size": 64,
+     "state_rank": 1,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/incarnate-word-academy.png"
+    },
+    {
+     "name": "Ft. Zumwalt South",
+     "slug": "ft-zumwalt-south",
+     "class": 5,
+     "class_rank": 17,
+     "class_size": 64,
+     "state_rank": 67,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/ft-zumwalt-south.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    68,
+    28
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.7603
+  },
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-26",
+   "teams": [
+    {
+     "name": "Dixon",
+     "slug": "dixon",
+     "class": 3,
+     "class_rank": 8,
+     "class_size": 91,
+     "state_rank": 69,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/dixon.png"
+    },
+    {
+     "name": "Mountain Grove",
+     "slug": "mountain-grove",
+     "class": 4,
+     "class_rank": 15,
+     "class_size": 88,
+     "state_rank": 83,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/mountain-grove.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    52,
+    49
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.738
+  },
+  {
+   "sport": "girls_basketball",
+   "sport_label": "Girls basketball",
+   "gender": "Girls",
+   "date": "2026-12-26",
+   "teams": [
+    {
+     "name": "Lafayette (Wildwood)",
+     "slug": "lafayette-wildwood",
+     "class": 6,
+     "class_rank": 30,
+     "class_size": 64,
+     "state_rank": 82,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/lafayette-wildwood.png"
+    },
+    {
+     "name": "Ft. Zumwalt West",
+     "slug": "ft-zumwalt-west",
+     "class": 6,
+     "class_rank": 37,
+     "class_size": 64,
+     "state_rank": 103,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/ft-zumwalt-west.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    48,
+    43
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.6789
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-26",
+   "teams": [
+    {
+     "name": "Clever",
+     "slug": "clever",
+     "class": 4,
+     "class_rank": 14,
+     "class_size": 93,
+     "state_rank": 86,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/clever.png"
+    },
+    {
+     "name": "Ava",
+     "slug": "ava",
+     "class": 4,
+     "class_rank": 26,
+     "class_size": 93,
+     "state_rank": 128,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/ava.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    50,
+    44
+   ],
+   "district_game": true,
+   "postseason": false,
+   "score": 0.6589
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-26",
+   "teams": [
+    {
+     "name": "Kickapoo",
+     "slug": "kickapoo",
+     "class": 6,
+     "class_rank": 10,
+     "class_size": 64,
+     "state_rank": 18,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/kickapoo.png"
+    },
+    {
+     "name": "West Plains",
+     "slug": "west-plains",
+     "class": 5,
+     "class_rank": 37,
+     "class_size": 64,
+     "state_rank": 151,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/west-plains.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    71,
+    45
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.6032
+  }
+ ],
  "games_last_night": [],
  "up_next": [],
  "cup": {
@@ -18,7 +291,7 @@
   "boys_soccer": "November 22, 2026 at 08:19 AM",
   "girls_volleyball": "November 19, 2026 at 10:44 AM",
   "fall_softball": "November 19, 2026 at 09:32 AM",
-  "boys_basketball": "December 25, 2026 at 02:50 AM",
-  "girls_basketball": "December 25, 2026 at 03:10 AM"
+  "boys_basketball": "December 26, 2026 at 02:50 AM",
+  "girls_basketball": "December 26, 2026 at 03:10 AM"
  }
 }
