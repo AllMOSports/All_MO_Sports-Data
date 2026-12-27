@@ -1,45 +1,285 @@
 {
- "generated": "2026-12-26T23:31:08",
- "day": "2026-12-26",
+ "generated": "2026-12-27T06:08:52",
+ "day": "2026-12-27",
  "right_now": {
   "module": "games_tonight"
  },
  "playoffs": null,
  "games_tonight": [
   {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-26",
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-27",
    "teams": [
     {
-     "name": "Principia",
-     "slug": "principia",
-     "class": 5,
-     "class_rank": 3,
+     "name": "Marquette",
+     "slug": "marquette",
+     "class": 6,
+     "class_rank": 27,
      "class_size": 64,
-     "state_rank": 9,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/principia.png"
+     "state_rank": 46,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/marquette.png"
     },
     {
-     "name": "Cor Jesu Academy",
-     "slug": "cor-jesu-academy",
+     "name": "Hickman",
+     "slug": "hickman",
      "class": 6,
-     "class_rank": 14,
+     "class_rank": 38,
      "class_size": 64,
-     "state_rank": 29,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/cor-jesu-academy.png"
+     "state_rank": 71,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/hickman.png"
     }
    ],
    "favored": 0,
    "proj": [
-    57,
-    46
+    75,
+    68
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.8689
+   "score": 0.7688
   },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-27",
+   "teams": [
+    {
+     "name": "Winnetonka",
+     "slug": "winnetonka",
+     "class": 5,
+     "class_rank": 20,
+     "class_size": 64,
+     "state_rank": 77,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/winnetonka.png"
+    },
+    {
+     "name": "Center",
+     "slug": "center",
+     "class": 4,
+     "class_rank": 12,
+     "class_size": 93,
+     "state_rank": 78,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/center.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    55,
+    54
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.7666
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-27",
+   "teams": [
+    {
+     "name": "Liberty North",
+     "slug": "liberty-north",
+     "class": 6,
+     "class_rank": 18,
+     "class_size": 64,
+     "state_rank": 32,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/liberty-north.png"
+    },
+    {
+     "name": "Park Hill",
+     "slug": "park-hill",
+     "class": 6,
+     "class_rank": 40,
+     "class_size": 64,
+     "state_rank": 88,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/park-hill.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    58,
+    45
+   ],
+   "district_game": true,
+   "postseason": false,
+   "score": 0.7404
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-27",
+   "teams": [
+    {
+     "name": "Rock Bridge",
+     "slug": "rock-bridge",
+     "class": 6,
+     "class_rank": 31,
+     "class_size": 64,
+     "state_rank": 51,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/rock-bridge.png"
+    },
+    {
+     "name": "Van Horn",
+     "slug": "van-horn",
+     "class": 5,
+     "class_rank": 23,
+     "class_size": 64,
+     "state_rank": 91,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/van-horn.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    58,
+    50
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.7257
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-27",
+   "teams": [
+    {
+     "name": "Lafayette (Wildwood)",
+     "slug": "lafayette-wildwood",
+     "class": 6,
+     "class_rank": 22,
+     "class_size": 64,
+     "state_rank": 39,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/lafayette-wildwood.png"
+    },
+    {
+     "name": "Liberty (Wentzville)",
+     "slug": "liberty-wentzville",
+     "class": 6,
+     "class_rank": 44,
+     "class_size": 64,
+     "state_rank": 97,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/liberty-wentzville.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    71,
+    58
+   ],
+   "district_game": true,
+   "postseason": false,
+   "score": 0.7198
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-27",
+   "teams": [
+    {
+     "name": "Battle",
+     "slug": "battle",
+     "class": 5,
+     "class_rank": 3,
+     "class_size": 64,
+     "state_rank": 8,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/battle.png"
+    },
+    {
+     "name": "St. Michael the Archangel",
+     "slug": "st-michael-the-archangel",
+     "class": 4,
+     "class_rank": 21,
+     "class_size": 93,
+     "state_rank": 116,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/st-michael-the-archangel.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    83,
+    55
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.6739
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-27",
+   "teams": [
+    {
+     "name": "Blue Springs South",
+     "slug": "blue-springs-south",
+     "class": 6,
+     "class_rank": 12,
+     "class_size": 64,
+     "state_rank": 22,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/blue-springs-south.png"
+    },
+    {
+     "name": "Belton",
+     "slug": "belton",
+     "class": 5,
+     "class_rank": 32,
+     "class_size": 64,
+     "state_rank": 121,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/belton.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    73,
+    51
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.6554
+  },
+  {
+   "sport": "boys_basketball",
+   "sport_label": "Boys basketball",
+   "gender": "Boys",
+   "date": "2026-12-27",
+   "teams": [
+    {
+     "name": "Raytown South",
+     "slug": "raytown-south",
+     "class": 5,
+     "class_rank": 15,
+     "class_size": 64,
+     "state_rank": 58,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/raytown-south.png"
+    },
+    {
+     "name": "Barstow",
+     "slug": "barstow",
+     "class": 3,
+     "class_rank": 15,
+     "class_size": 107,
+     "state_rank": 152,
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/barstow.png"
+    }
+   ],
+   "favored": 0,
+   "proj": [
+    60,
+    47
+   ],
+   "district_game": false,
+   "postseason": false,
+   "score": 0.5847
+  }
+ ],
+ "games_last_night": [
   {
    "sport": "boys_basketball",
    "sport_label": "Boys basketball",
@@ -72,75 +312,12 @@
    ],
    "district_game": true,
    "postseason": false,
-   "score": 0.8533
-  },
-  {
-   "sport": "boys_basketball",
-   "sport_label": "Boys basketball",
-   "gender": "Boys",
-   "date": "2026-12-26",
-   "teams": [
-    {
-     "name": "Marquette",
-     "slug": "marquette",
-     "class": 6,
-     "class_rank": 26,
-     "class_size": 64,
-     "state_rank": 44,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/marquette.png"
-    },
-    {
-     "name": "Hickman",
-     "slug": "hickman",
-     "class": 6,
-     "class_rank": 38,
-     "class_size": 64,
-     "state_rank": 73,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/hickman.png"
-    }
+   "score": 0.8533,
+   "final": [
+    64,
+    57
    ],
-   "favored": 0,
-   "proj": [
-    76,
-    68
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.7662
-  },
-  {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-26",
-   "teams": [
-    {
-     "name": "Incarnate Word Academy",
-     "slug": "incarnate-word-academy",
-     "class": 6,
-     "class_rank": 1,
-     "class_size": 64,
-     "state_rank": 1,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/incarnate-word-academy.png"
-    },
-    {
-     "name": "Ft. Zumwalt South",
-     "slug": "ft-zumwalt-south",
-     "class": 5,
-     "class_rank": 17,
-     "class_size": 64,
-     "state_rank": 67,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/ft-zumwalt-south.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    68,
-    28
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.7603
+   "correct": true
   },
   {
    "sport": "girls_basketball",
@@ -174,112 +351,14 @@
    ],
    "district_game": false,
    "postseason": false,
-   "score": 0.738
-  },
-  {
-   "sport": "girls_basketball",
-   "sport_label": "Girls basketball",
-   "gender": "Girls",
-   "date": "2026-12-26",
-   "teams": [
-    {
-     "name": "Lafayette (Wildwood)",
-     "slug": "lafayette-wildwood",
-     "class": 6,
-     "class_rank": 30,
-     "class_size": 64,
-     "state_rank": 82,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/lafayette-wildwood.png"
-    },
-    {
-     "name": "Ft. Zumwalt West",
-     "slug": "ft-zumwalt-west",
-     "class": 6,
-     "class_rank": 37,
-     "class_size": 64,
-     "state_rank": 103,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/ft-zumwalt-west.png"
-    }
+   "score": 0.738,
+   "final": [
+    45,
+    26
    ],
-   "favored": 0,
-   "proj": [
-    48,
-    43
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.6789
-  },
-  {
-   "sport": "boys_basketball",
-   "sport_label": "Boys basketball",
-   "gender": "Boys",
-   "date": "2026-12-26",
-   "teams": [
-    {
-     "name": "Clever",
-     "slug": "clever",
-     "class": 4,
-     "class_rank": 14,
-     "class_size": 93,
-     "state_rank": 86,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/clever.png"
-    },
-    {
-     "name": "Ava",
-     "slug": "ava",
-     "class": 4,
-     "class_rank": 26,
-     "class_size": 93,
-     "state_rank": 128,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/ava.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    50,
-    44
-   ],
-   "district_game": true,
-   "postseason": false,
-   "score": 0.6589
-  },
-  {
-   "sport": "boys_basketball",
-   "sport_label": "Boys basketball",
-   "gender": "Boys",
-   "date": "2026-12-26",
-   "teams": [
-    {
-     "name": "Kickapoo",
-     "slug": "kickapoo",
-     "class": 6,
-     "class_rank": 10,
-     "class_size": 64,
-     "state_rank": 18,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/kickapoo.png"
-    },
-    {
-     "name": "West Plains",
-     "slug": "west-plains",
-     "class": 5,
-     "class_rank": 37,
-     "class_size": 64,
-     "state_rank": 151,
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/west-plains.png"
-    }
-   ],
-   "favored": 0,
-   "proj": [
-    71,
-    45
-   ],
-   "district_game": false,
-   "postseason": false,
-   "score": 0.6032
+   "correct": true
   }
  ],
- "games_last_night": [],
  "up_next": [],
  "cup": {
   "released": false,
@@ -291,7 +370,7 @@
   "boys_soccer": "November 22, 2026 at 08:19 AM",
   "girls_volleyball": "November 19, 2026 at 10:44 AM",
   "fall_softball": "November 19, 2026 at 09:32 AM",
-  "boys_basketball": "December 26, 2026 at 02:50 AM",
-  "girls_basketball": "December 26, 2026 at 03:10 AM"
+  "boys_basketball": "December 27, 2026 at 02:50 AM",
+  "girls_basketball": "December 27, 2026 at 03:10 AM"
  }
 }
