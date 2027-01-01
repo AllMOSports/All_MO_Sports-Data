@@ -1,145 +1,168 @@
-# All MO Sports data audit - Thursday, December 31, 2026
+# All MO Sports data audit - Friday, January 01, 2027
 
-34 new, 934 still open, 108 fixed since last run.
+67 new, 936 still open, 32 fixed since last run.
 
 ## New since last run
 
-### [Fix first] Boys Basketball: Record or points differ from MSHSAA (3)
-- California: points ours 529-516 vs MSHSAA 515-483
-- Lamar: points ours 441-340 vs MSHSAA 441-342
-- Lincoln College Prep: points ours 552-471 vs MSHSAA 548-459
+### [Fix first] Boys Basketball: Record or points differ from MSHSAA (15)
+- Benton: points ours 764-651 vs MSHSAA 762-657
+- Boonville: points ours 464-401 vs MSHSAA 463-401
+- Cabool: points ours 578-544 vs MSHSAA 579-544
+- East Prairie: points ours 573-556 vs MSHSAA 573-554
+- Hazelwood East: record ours 3-4 vs MSHSAA 4-3; points ours 423-388 vs MSHSAA 428-383
+- Knob Noster: points ours 411-487 vs MSHSAA 412-487
+- Liberal: points ours 563-809 vs MSHSAA 563-808
+- Liberty (Mountain View): points ours 605-475 vs MSHSAA 595-465
+- Metro: points ours 378-726 vs MSHSAA 339-729
+- North Platte: points ours 558-457 vs MSHSAA 558-456
+- Raytown South: points ours 524-471 vs MSHSAA 525-471
+- Seneca: record ours 3-5 vs MSHSAA 4-4; points ours 360-446 vs MSHSAA 412-447
+- ...and 3 more (see output/audit/issues_latest.json)
 
-### [Fix first] Boys Basketball: Data not updating (1)
-- output/season_records/boys_basketball_season_records.json: last rebuilt 44 hours ago (Dec 29 12:26 PM); games since then on 2 days
+### [Fix first] Girls Basketball: Record or points differ from MSHSAA (21)
+- Adrian: points ours 562-422 vs MSHSAA 565-425
+- Bolivar: points ours 448-366 vs MSHSAA 447-366
+- Central (Cape Girardeau): points ours 511-528 vs MSHSAA 505-528
+- Eugene: points ours 523-459 vs MSHSAA 523-457
+- Faith Christian Academy: points ours 340-439 vs MSHSAA 340-430
+- Kirksville: points ours 510-436 vs MSHSAA 508-441
+- Macks Creek: points ours 429-536 vs MSHSAA 426-536
+- Montgomery County: points ours 605-397 vs MSHSAA 608-397
+- Neelyville: points ours 567-540 vs MSHSAA 566-540
+- North Point: points ours 417-474 vs MSHSAA 417-441
+- Northland Christian: record ours 1-7 vs MSHSAA 2-6; points ours 223-372 vs MSHSAA 248-347
+- Purdy: points ours 469-442 vs MSHSAA 469-444
+- ...and 9 more (see output/audit/issues_latest.json)
 
-### [Fix first] Girls Basketball: Data not updating (1)
-- output/season_records/girls_basketball_season_records.json: last rebuilt 44 hours ago (Dec 29 12:26 PM); games since then on 2 days
+### [Worth a look] Boys Basketball: MSHSAA has games we don't (1)
+- California: MSHSAA has 9 games (6-3), we have 8 (5-3)
 
-### [Worth a look] Girls Basketball: Unbelievable score (1)
-- 2026-12-29 Mt. Vernon vs Buffalo 60-3
+### [Worth a look] Girls Basketball: MSHSAA has games we don't (1)
+- Whitfield: MSHSAA has 10 games (9-1), we have 9 (8-1)
 
-### [FYI] Boys Basketball: We have games MSHSAA doesn't (yet) (10)
-- Bell City: we have 9 games (3-6), MSHSAA has 7 (3-4)
-- Central (Springfield): we have 11 games (2-9), MSHSAA has 10 (2-8)
-- Crane: we have 9 games (4-5), MSHSAA has 7 (4-3)
-- Everton: we have 8 games (0-8), MSHSAA has 6 (0-6)
-- Houston: we have 10 games (1-9), MSHSAA has 8 (1-7)
-- Lebanon: we have 6 games (1-5), MSHSAA has 4 (1-3)
-- Norwood: we have 10 games (4-6), MSHSAA has 7 (3-4)
-- Oran: we have 7 games (1-6), MSHSAA has 6 (1-5)
-- Steelville: we have 10 games (2-8), MSHSAA has 9 (2-7)
-- Woodland: we have 8 games (1-7), MSHSAA has 6 (1-5)
+### [FYI] Boys Basketball: We have games MSHSAA doesn't (yet) (4)
+- North County: we have 9 games (4-5), MSHSAA has 6 (3-3)
+- Raytown: we have 7 games (1-6), MSHSAA has 5 (1-4)
+- St. Michael the Archangel: we have 6 games (1-5), MSHSAA has 4 (1-3)
+- Winona: we have 11 games (4-7), MSHSAA has 8 (3-5)
 
 ### [FYI] Girls Basketball: We have games MSHSAA doesn't (yet) (2)
-- Everton: we have 10 games (4-6), MSHSAA has 8 (4-4)
-- Southwest (Washburn): we have 8 games (2-6), MSHSAA has 6 (2-4)
+- Greenville: we have 9 games (4-5), MSHSAA has 8 (4-4)
+- Lift for Life Academy Charter: we have 8 games (5-3), MSHSAA has 7 (5-2)
 
-### [FYI] Boys Basketball: Past game with no score (8)
-- 2026-12-28 Cardinal Ritter vs Jennings
-- 2026-12-28 Caruthersville vs East Ponisett County(Lepanto , AR)
-- 2026-12-28 De Smet Jesuit vs Hickman
-- 2026-12-28 Fox vs Central (St. Joseph)
-- 2026-12-28 Miller Career Academy vs Harding(Memphis, TN)
-- 2026-12-28 Monett vs Miami(Miami, OK)
-- 2026-12-28 Soldan International Studies vs Roosevelt
-- 2026-12-28 Timberland vs Hazelwood West
+### [FYI] Boys Basketball: Past game with no score (10)
+- 2026-12-28 Spokane vs Camdenton
+- 2026-12-29 Collegiate School of Med-Bio Science with Central Visual and Performing Arts vs Hancock
+- 2026-12-29 Fort Osage vs Lincoln College Prep
+- 2026-12-29 Gateway Science Charter vs Soldan International Studies
+- 2026-12-29 Neelyville vs Bloomfield
+- 2026-12-29 North MO Knights HSA vs Penney
+- 2026-12-29 Plattsburg vs Cameron
+- 2026-12-29 Poplar Bluff vs Urbana(Urbana, IL)
+- 2026-12-29 Roosevelt vs Affton
+- 2026-12-29 Winston with North Daviess vs Norborne
 
-### [FYI] Girls Basketball: Past game with no score (8)
-- 2026-12-28 Duchesne vs Granite City JV(Granite City, IL)
-- 2026-12-28 Hazelwood West vs Francis Howell Central
-- 2026-12-28 Humansville vs Crocker
-- 2026-12-28 Lutheran North vs Duchesne
-- 2026-12-28 South Callaway vs Wellsville-Middletown
-- 2026-12-28 South Shelby vs Blair Oaks
-- 2026-12-28 St. Paul Lutheran (Farmington) vs St. Clair
-- 2026-12-28 University Academy Charter vs Warrensburg
+### [FYI] Girls Basketball: Past game with no score (13)
+- 2026-12-29 Bishop LeBlond vs West Nodaway with Nodaway-Holt
+- 2026-12-29 Bradleyville vs Cabool
+- 2026-12-29 Fox vs Bayless
+- 2026-12-29 Lafayette County vs Kirksville
+- 2026-12-29 Liberty Christian Sr. vs Community
+- 2026-12-29 Maryville vs Skutt Catholic(Omaha, NE)
+- 2026-12-29 North Harrison vs Grundy County with Newtown-Harris
+- 2026-12-29 North MO Knights HSA vs Penney
+- 2026-12-29 Northland Christian vs Liberal
+- 2026-12-29 Palmyra vs Bowling Green
+- 2026-12-29 Poplar Bluff vs Lindbergh
+- 2026-12-29 Valley Park vs Grandview (Hillsboro)
+- ...and 1 more (see output/audit/issues_latest.json)
 
 ## Still open
 
-### [Fix first] Boys Basketball: Record or points differ from MSHSAA (29)
-- open; oldest 21 days
-
-### [Fix first] Girls Basketball: Record or points differ from MSHSAA (29)
+### [Fix first] Boys Basketball: Record or points differ from MSHSAA (30)
 - open; oldest 22 days
 
+### [Fix first] Girls Basketball: Record or points differ from MSHSAA (28)
+- open; oldest 23 days
+
 ### [Fix first] Boys Soccer: MSHSAA team not in our data (1)
-- open; oldest 29 days
+- open; oldest 30 days
 
 ### [Fix first] Boys Soccer: Record or points differ from MSHSAA (17)
-- open; oldest 29 days
+- open; oldest 30 days
 
 ### [Fix first] Fall Softball: Record or points differ from MSHSAA (52)
-- open; oldest 29 days
+- open; oldest 30 days
 
 ### [Fix first] Football: Record or points differ from MSHSAA (18)
-- open; oldest 29 days
+- open; oldest 30 days
 
 ### [Fix first] Girls Volleyball: Record or points differ from MSHSAA (14)
-- open; oldest 29 days
+- open; oldest 30 days
 
 ### [Fix first] Girls Volleyball: Team schedule disagrees with games file (2)
-- open; oldest 29 days
+- open; oldest 30 days
 
 ### [Worth a look] Site-wide: Dead data link in code (1)
-- open; oldest 21 days
+- open; oldest 22 days
 
 ### [Worth a look] Boys Basketball: Unbelievable score (2)
-- open; oldest 20 days
+- open; oldest 21 days
 
-### [Worth a look] Girls Basketball: Unbelievable score (2)
-- open; oldest 29 days
+### [Worth a look] Girls Basketball: Unbelievable score (3)
+- open; oldest 30 days
 
 ### [Worth a look] Boys Basketball: MSHSAA has games we don't (7)
-- open; oldest 11 days
+- open; oldest 12 days
 
 ### [Worth a look] Girls Basketball: MSHSAA has games we don't (7)
-- open; oldest 20 days
+- open; oldest 21 days
 
 ### [Worth a look] Girls Volleyball: Game with a blank team name (2)
-- open; oldest 29 days
+- open; oldest 30 days
 
 ### [Worth a look] Fall Softball: MSHSAA has games we don't (36)
-- open; oldest 29 days
+- open; oldest 30 days
 
 ### [Worth a look] Football: MSHSAA has games we don't (3)
-- open; oldest 29 days
+- open; oldest 30 days
 
 ### [Worth a look] Girls Volleyball: MSHSAA has games we don't (143)
-- open; oldest 29 days
+- open; oldest 30 days
 
-### [FYI] Boys Basketball: We have games MSHSAA doesn't (yet) (79)
-- open; oldest 29 days
+### [FYI] Boys Basketball: We have games MSHSAA doesn't (yet) (84)
+- open; oldest 30 days
 
-### [FYI] Girls Basketball: We have games MSHSAA doesn't (yet) (75)
-- open; oldest 29 days
+### [FYI] Girls Basketball: We have games MSHSAA doesn't (yet) (71)
+- open; oldest 30 days
 
-### [FYI] Boys Basketball: Past game with no score (96)
-- open; oldest 29 days
+### [FYI] Boys Basketball: Past game with no score (97)
+- open; oldest 30 days
 
-### [FYI] Girls Basketball: Past game with no score (107)
-- open; oldest 29 days
+### [FYI] Girls Basketball: Past game with no score (106)
+- open; oldest 30 days
 
 ### [FYI] Boys Soccer: We have games MSHSAA doesn't (yet) (44)
-- open; oldest 29 days
+- open; oldest 30 days
 
 ### [FYI] Fall Softball: We have games MSHSAA doesn't (yet) (61)
-- open; oldest 29 days
+- open; oldest 30 days
 
 ### [FYI] Girls Volleyball: We have games MSHSAA doesn't (yet) (107)
-- open; oldest 29 days
+- open; oldest 30 days
 
 ## Fixed since last run
 
-- Boys Basketball: Advance: MSHSAA has 9 games (5-4), we have 7 (4-3)
-- Boys Basketball: Bishop DuBourg: MSHSAA has 10 games (0-10), we have 9 (0-9)
-- Boys Basketball: California: MSHSAA has 8 games (5-3), we have 7 (4-3)
-- Boys Basketball: Canton: MSHSAA has 9 games (9-0), we have 8 (8-0)
-- Boys Basketball: Greenfield: MSHSAA has 12 games (7-5), we have 11 (6-5)
-- Boys Basketball: Hancock: MSHSAA has 9 games (4-5), we have 8 (3-5)
-- Boys Basketball: Helias Catholic: MSHSAA has 9 games (7-2), we have 8 (6-2)
-- Boys Basketball: Lamar: MSHSAA has 7 games (5-2), we have 6 (4-2)
-- Boys Basketball: Lincoln College Prep: MSHSAA has 9 games (4-5), we have 8 (4-4)
-- Boys Basketball: Malden: MSHSAA has 9 games (3-6), we have 8 (3-5)
-- Boys Basketball: Marionville: MSHSAA has 10 games (2-8), we have 9 (2-7)
-- Boys Basketball: Marshfield: MSHSAA has 10 games (6-4), we have 8 (5-3)
+- Boys Basketball: Campbell: we have 12 games (3-9), MSHSAA has 9 (3-6)
+- Boys Basketball: Cassville: we have 10 games (6-4), MSHSAA has 4 (2-2)
+- Boys Basketball: Hazelwood East: we have 7 games (3-4), MSHSAA has 3 (1-2)
+- Boys Basketball: Meadow Heights: we have 9 games (3-6), MSHSAA has 2 (1-1)
+- Boys Basketball: Springfield Catholic: we have 11 games (4-7), MSHSAA has 6 (1-5)
+- Girls Basketball: Central (Cape Girardeau): we have 10 games (6-4), MSHSAA has 7 (4-3)
+- Girls Basketball: Mehlville: we have 8 games (4-4), MSHSAA has 2 (1-1)
+- Girls Basketball: Neelyville: we have 10 games (6-4), MSHSAA has 6 (4-2)
+- Girls Basketball: Northwest (Cedar Hill): we have 8 games (2-6), MSHSAA has 7 (2-5)
+- Girls Basketball: Senath-Hornersville: we have 7 games (5-2), MSHSAA has 4 (3-1)
+- Girls Basketball: Twin Rivers: we have 9 games (6-3), MSHSAA has 5 (3-2)
+- Boys Basketball: 2026-12-14 Brentwood vs McKinley Classical Leadership
 
