@@ -1,0 +1,182 @@
+{
+ "football": {
+  "ratings_updated": "December 07, 2026 at 02:11 PM",
+  "games": []
+ },
+ "boys_soccer": {
+  "ratings_updated": "November 22, 2026 at 08:19 AM",
+  "games": []
+ },
+ "girls_volleyball": {
+  "ratings_updated": "November 19, 2026 at 10:44 AM",
+  "games": []
+ },
+ "fall_softball": {
+  "ratings_updated": "November 19, 2026 at 09:32 AM",
+  "games": []
+ },
+ "boys_basketball": {
+  "ratings_updated": "January 02, 2027 at 02:51 AM",
+  "games": [
+   {
+    "date": "2027-01-02",
+    "team1": "Brunswick",
+    "team2": "Billings",
+    "pick": "Brunswick",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "Fatima",
+    "team2": "Blair Oaks",
+    "pick": "Blair Oaks",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "Tipton",
+    "team2": "Boonville",
+    "pick": "Boonville",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "Vienna",
+    "team2": "Bourbon",
+    "pick": "Vienna",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "North Callaway",
+    "team2": "Hallsville",
+    "pick": "Hallsville",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "Clopton",
+    "team2": "Hannibal",
+    "pick": "Hannibal",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "Warsaw",
+    "team2": "Lawson",
+    "pick": "Lawson",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "St. Elizabeth",
+    "team2": "Montgomery County",
+    "pick": "St. Elizabeth",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "Newburg",
+    "team2": "New Haven",
+    "pick": "New Haven",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "St. Joseph Christian",
+    "team2": "North Platte",
+    "pick": "North Platte",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "Wheatland",
+    "team2": "Sherwood",
+    "pick": "Wheatland",
+    "ranked": false
+   }
+  ]
+ },
+ "girls_basketball": {
+  "ratings_updated": "January 02, 2027 at 03:10 AM",
+  "games": [
+   {
+    "date": "2027-01-02",
+    "team1": "Fatima",
+    "team2": "Blair Oaks",
+    "pick": "Blair Oaks",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "Montgomery County",
+    "team2": "Brunswick",
+    "pick": "Montgomery County",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "Osceola",
+    "team2": "Eugene",
+    "pick": "Osceola",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "North Callaway",
+    "team2": "Hallsville",
+    "pick": "Hallsville",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "Clopton",
+    "team2": "Hannibal",
+    "pick": "Clopton",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "Ewing Marion Kauffman",
+    "team2": "Higbee",
+    "pick": "Higbee",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "Tipton",
+    "team2": "Jackson",
+    "pick": "Jackson",
+    "ranked": true
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "St. Joseph Christian",
+    "team2": "North Platte",
+    "pick": "St. Joseph Christian",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "Eldon",
+    "team2": "Russellville",
+    "pick": "Eldon",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "Wheatland",
+    "team2": "Sherwood",
+    "pick": "Wheatland",
+    "ranked": false
+   },
+   {
+    "date": "2027-01-02",
+    "team1": "St. Pius X (Festus)",
+    "team2": "University City",
+    "pick": "St. Pius X (Festus)",
+    "ranked": false
+   }
+  ]
+ }
+}
